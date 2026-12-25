@@ -1,10 +1,10 @@
 # Denver restaurant POS: market research and long-term plan
 
-Dec 23, 2026
+Dec 24, 2026
 
 ## Bottom line: worth pursuing as a self-built side project, sushi restaurants first
 
-This is still worth pursuing, and your three answers make the plan smaller, slower and safer. Build it yourselves for your own sushi restaurant first, then for the two owners you already have. Keep it a side project until eight restaurants pay for it.
+This is still worth pursuing, and your answers make the plan smaller, slower and safer. Build it yourselves for your own sushi restaurant first, then for the two owners you already have. Keep it a side project until eight restaurants pay for it.
 
 ### What the research says
 
@@ -13,28 +13,31 @@ This is still worth pursuing, and your three answers make the plan smaller, slow
 - **Your network is the real asset.** Each restaurant is worth $1,000–$2,000 once as a referral, about $2,000 a year as an agent, or $3,200–$7,600 a year on your own system.
 - **The niche is real but small.** Open map data lists about 250–280 sushi and Japanese restaurants around Denver and Boulder. Chowbus, Toast and MenuSifu all pitch them by name.
 - **The prize depends on how far you take it.** Eight restaurants would bring in $26,000–$61,000 a year as a side business, and 50 would bring in $160,000–$380,000. Two recent sales valued such companies at $14,000 and $25,000 per location.
-- **Chowbus is the rival to watch.** It has $81M of fresh funding and has recruited in Denver. Its weak points are unpublished prices and on-site service that costs extra outside its covered areas.
+- **Chowbus is the system to beat.** Your restaurant and both owners use it. It has $81M of fresh funding, has recruited in Denver and is strong in all-you-can-eat. Its weak points are unpublished prices and on-site service that costs extra outside its covered areas.
 - **The biggest risks are not technical.** They are hours that do not appear, a thin payment margin and weekend support while you hold other jobs.
 
 ### The plan in five steps
 
 1. **January–March 2027: prove demand.** Check card statements for your restaurant and the two owners, get payment quotes and collect two deposits. Spend under $2,000.
-2. **April 2027–September 2028: pilot at home.** Build in slices: takeout first, then the dining room, then the whole restaurant.
-3. **October 2028–December 2029: the two owners.** Make the system installable, then switch each owner as their contract ends.
-4. **2030: up to eight, still part-time.** Grow by referral among sushi and Japanese owners.
-5. **2031–2032: go full-time, or stay small.** Past eight restaurants someone must work on this full-time. The target is then 25 restaurants, and 50 a year later.
+2. **April 2027–December 2028: pilot at home.** Build in slices: takeout first, then the dining room, then the whole restaurant.
+3. **January 2029–September 2030: the two owners.** Make the system installable, add all-you-can-eat, then switch each owner.
+4. **October 2030–September 2031: up to eight, still part-time.** Grow by referral among sushi and Japanese owners.
+5. **From October 2031: go full-time, or stay small.** Past eight restaurants someone must work on this full-time. The target is then 25 restaurants within a year, and 50 a year after that.
 
 A gate sits between each step, with a fallback if it fails. The cheapest fallback is to refer or resell another company’s system, which still pays.
 
 ### What your answers changed
 
-The first version of this plan rested on three assumptions. Your answers replaced all three.
+The first version of this plan rested on assumptions. Your answers, in two rounds, replaced them.
 
-- **You will build it yourselves.** Licensing drops to a fallback, and progress is counted in hours. The dates assume 25 building hours a week between you from April 2027.
+- **You will build it yourselves.** Licensing drops to a fallback, and progress is counted in hours.
+- **You can give about 20 hours a week.** Every date assumes 20 building hours a week from April 2027. I have read that as 20 in total. If you meant 20 each, Gate 2 moves to about April 2028 and Gate 3 to about April 2029.
 - **The niche is sushi and Japanese restaurants.** The product plan now starts from the sushi bar, and the market is a real list of restaurants, not an estimate.
+- **Both owners use Chowbus, as you do.** The first version is therefore a Chowbus replacement: one system to match, one to import from and one bill to beat.
+- **All-you-can-eat is in scope.** One restaurant is à la carte and the other is all-you-can-eat. That adds a seventh slice of about 400 hours, in the area where Chowbus is strongest.
 - **It is a side project for now.** Nobody quits a job before Gate 4, and the customer count holds at about eight until then. Cash at risk through the pilot is about $5,000–$10,000.
 
-Three things would sharpen the plan further: the hours each of you can give, the systems and contract dates of the two owners, and whether your restaurant is all-you-can-eat, à la carte or both.
+Two things are still open. The first is what your three Chowbus contracts say about leaving. The second is whether the à la carte and all-you-can-eat restaurants are your family’s two or the two owners’.
 
 The first step is free. Pull three months of your own card statements and work out what the restaurant really pays.
 
@@ -175,11 +178,15 @@ I found no Colorado page written for sushi rice, so ask your county inspector wh
 
 Do not compete with Toast on features. Compete on the three things owners say they cannot get: a published price, a contract they can leave and a person who shows up. Sell first to owner-run sushi and Japanese restaurants, starting with the two owners you already have.
 
-Your answers settle the niche: a sushi and Japanese restaurant, with two owners ready to follow. I have read “at least 2 people” as two owners who would take the system. If you meant two people on the building team, Gate 1 needs different wording.
+Your answers settle the niche and the first customers. Your family runs a sushi and Japanese restaurant, and two owners of sushi or Japanese restaurants are ready to follow. All three use Chowbus today.
+
+That makes Chowbus the system to beat, not Toast. Its owners already have tablet ordering, delivery orders in one place and support in their language. Chowbus also [says it requires no long-term contract](https://www.chowbus.com/pos-plans/pricing), so an easy exit is not an edge against it.
+
+Match those basics first. Then win on a published price, same-day local service and a better fit at the sushi bar.
 
 ### The reachable market
 
-The niche is small enough to know personally and large enough for the first eight customers. Open map data lists about 250–280 sushi and Japanese restaurants around Denver and Boulder, once chains and grocery counters are removed. It is a real list with names and phone numbers, sent to you as a spreadsheet.
+The niche is small enough to know personally and large enough for the first eight customers. Open map data lists about 250–280 sushi and Japanese restaurants around Denver and Boulder, once chains and grocery counters are removed. It is a real list with names and phone numbers, saved as a spreadsheet in your GitHub repository.
 
 | Group | Count | Basis |
 | --- | --- | --- |
@@ -188,8 +195,8 @@ The niche is small enough to know personally and large enough for the first eigh
 | Counter-service teriyaki, hibachi, poke and bowl shops | About 30 | Same data. Small tickets mean a thinner payment margin. |
 | Chain and out-of-state group locations | About 50 | Same data. Head office chooses the system. |
 | Asian-cuisine restaurants in Colorado | 775–1,550 | The wider pool for Phase 4. It is 6–12% of Colorado’s 12,909 restaurant locations, and the national share is [12%](https://www.pewresearch.org/short-reads/2023/05/23/71-of-asian-restaurants-in-the-u-s-serve-chinese-japanese-or-thai-food/). |
-| Goal for 2030 | 8 restaurants | About 3% of the target group |
-| Goal for 2032 | 50 restaurants | About one in five of the target group, which is too high for one niche. Phase 4 needs ramen shops or other Asian cuisines as well. |
+| Goal for 2031 | 8 restaurants | About 3% of the target group |
+| Goal for 2033 | 50 restaurants | About one in five of the target group, which is too high for one niche. Phase 4 needs ramen shops or other Asian cuisines as well. |
 
 The map area runs from Longmont to Castle Rock and takes in the built-up parts of the seven counties in the Census figures above. About 215–240 of the listings are on the Denver side, and the rest are in Boulder County. Several names appear at two to four addresses, so there are fewer owners than restaurants.
 
@@ -254,7 +261,7 @@ Hardware is a cost of winning customers, not a product. Toast’s loss on hardwa
 
 A full-service restaurant’s [wholesale card cost](https://usa.visa.com/content/dam/VCOM/download/merchants/visa-usa-interchange-reimbursement-fees.pdf) is about 1.9% of volume, and it pays 2.5–3.5% at list prices. That leaves 0.6–1.0 points to share between you and whoever processes the cards. Your choice of payment partner decides how much of it you keep.
 
-The table models one restaurant with $800,000 of yearly card volume and a $45 average ticket, charged Toast’s list rate.
+The table models one restaurant with $800,000 of yearly card volume and a $45 average ticket, charged Toast’s list rate. Your first three restaurants pay Chowbus, whose rates are unpublished, so their statements will replace this benchmark.
 
 | Payment setup | What you keep per restaurant per year | The catch |
 | --- | --- | --- |
@@ -327,7 +334,7 @@ You have chosen to build it yourselves, so hours are the scarce resource, not mo
 
 | Route | What it is | Time to a product you can sell | Cash needed | Role in this plan |
 | --- | --- | --- | --- | --- |
-| Build your own | A narrow register app that uses ready-made card terminals | About 2,600 working hours, or two years at 25 hours a week | $5,000–$10,000 through the pilot, mostly hardware (my estimate) | Your choice. It suits a side project because it costs hours, not cash. |
+| Build your own | A narrow register app that uses ready-made card terminals | About 3,000 working hours, or nearly three years at 20 hours a week | $5,000–$10,000 through the pilot, mostly hardware (my estimate) | Your choice. It suits a side project because it costs hours, not cash. |
 | License a white-label system | Your brand on another company’s software, such as [OrderPin](https://www.orderpin.co/white-label/) | Weeks to months | Unknown. No vendor publishes wholesale terms. | The fallback if Gate 2 fails twice |
 | Resell as an agent | Sell and service an existing brand | Immediate | Almost none | The fallback if Gate 1 fails |
 | Hire an agency | Pay a firm to write it | Agencies quote [12–16 weeks](https://www.raftlabs.com/blog/cost-to-build-app-like-toast-pos) | $15,000–$30,000 quoted, then $5,500–$13,000 a month | Avoid this route |
@@ -336,21 +343,22 @@ Treat agency quotes as the price of a demo. OrderPin says its full system took m
 
 ### Plan the build in hours
 
-A side project should be planned in hours, not months. My estimate is 500 working hours to the first slice that runs live, 1,400 to run your whole restaurant and 2,600 before another owner can rely on it. These are engineering judgments, not measured benchmarks.
+Plan a side project in hours, not months. My estimate is 500 working hours to the first live slice, 1,400 to run your whole restaurant and 2,600 before another owner can rely on it. All-you-can-eat adds about 400, and all four figures are engineering judgments, not measured benchmarks.
 
-| Building hours a week, between you | First live slice | Whole restaurant | Ready for other owners |
-| --- | --- | --- | --- |
-| 15 | 8 months | 22 months | 40 months |
-| 25 | 5 months | 13 months | 24 months |
-| 40 | 3 months | 8 months | 15 months |
+| Building hours a week, between you | First live slice | Whole restaurant | Ready for other owners | With all-you-can-eat |
+| --- | --- | --- | --- | --- |
+| 15 | 8 months | 22 months | 40 months | 46 months |
+| 20, your figure | 6 months | 16 months | 30 months | 35 months |
+| 30 | 4 months | 11 months | 20 months | 23 months |
+| 40 | 3 months | 8 months | 15 months | 17 months |
 
-The roadmap assumes 25 hours a week from April 2027. Count only building hours: design, code, testing and hardware. Log them every week, and reset the dates after two months of real numbers.
+The roadmap assumes 20 hours a week from April 2027. Count only building hours (design, code, testing and hardware), log them weekly and reset the dates after two months. Once the takeout counter is live, support comes out of the same hours.
 
 Small starts are normal in this industry. [Toast](https://www.cnbc.com/2021/09/25/toast-built-a-30-billion-business-by-defying-silicon-valley-vcs.html) built custom features for its first ten restaurants. [Arryved](https://www.brewbound.com/news/arryved-pos-secures-20m-investment-round) of Boulder launched with three local breweries and now serves about 1,500.
 
 Two cautions apply. The research found no verified case of a team this small supplying dozens of US restaurants. And AI coding tools speed up writing code, but not hardware testing, certification or weekend support.
 
-### Six slices, each proven on a real shift
+### Seven slices, each proven on a real shift
 
 Buyers now assume a long list of basics, so the product must be narrow in audience, not thin in function. Fit it to one restaurant first: your family’s. Each slice must run on a real shift before the next one starts.
 
@@ -361,9 +369,12 @@ Buyers now assume a long list of basics, so the product must be narrow in audien
 | 3. Takeout counter, live | Takeout orders, card payments, tips, refunds, offline mode and the day’s close | Two weeks of takeout, with every payment matched to the bank deposit |
 | 4. Dining room | Tables and seats, coursing, split checks, sushi bar tabs and handhelds | Slow shifts first, then every shift |
 | 5. Whole restaurant | Online and delivery orders, staff logins, tip-pool records and reports | 30 straight days without Chowbus, which is Gate 2 |
-| 6. Ready for other owners | Menu setup, data import, remote updates and monitoring that work without you in the room | The first owner goes live in under 20 hours of your time |
+| 6. Ready for other owners | Menu setup, a menu import from Chowbus, remote updates and monitoring that work without you in the room | The first owner goes live in under 20 hours of your time |
+| 7. All-you-can-eat | Prices per person by tier, ordering rounds from a tablet or QR code, limits per round, a wait between rounds and a table timer | The all-you-can-eat restaurant runs a full weekend on it |
 
 Slice 3 puts a second card reader beside Chowbus. Read your Chowbus contract first, because some payment contracts require every card sale to go through them.
+
+The order assumes your pilot restaurant is the à la carte one, so all-you-can-eat comes last. If the pilot restaurant is the all-you-can-eat one, build slice 7 before Gate 2. Gate 2 then moves to about May 2029, and Gate 3 stays where it is.
 
 ### What a sushi restaurant needs from its register
 
@@ -378,12 +389,14 @@ You know this floor better than any vendor. Treat this table as a first draft an
 | Allergies | Print shellfish, gluten and sesame flags in bold on both lines’ tickets. |
 | Happy hour and lunch prices | Switch prices by the clock, with no manager on hand. |
 | Takeout and party platters | Take orders ahead, with a pickup time and a warning to the sushi bar. |
-| All-you-can-eat, only if you need it | Price by person and tier, with ordering rounds, limits on premium items and a time limit. |
+| All-you-can-eat | Price by person and tier. Limit items per round, the wait between rounds and the total dining time. Cap premium items. |
 | Tip pools that include sushi chefs | Calculate the pool and store the records Colorado requires from January 1, 2027. |
 | A second language in the kitchen, if you use one | Hold two names per item and print the kitchen name on the ticket. |
 | Fish and rice logs, as an option | Record freezing and rice handling on the tablet. Ask your health inspector what they want to see before building it. |
 
 Rivals already advertise parts of this list. [Toast](https://pos.toasttab.com/restaurant-pos/sushi) advertises routing to the sushi bar, the hot kitchen or both, and modifiers for roll variations and omakase substitutions. [Chowbus](https://www.chowbus.com/business-types/sushi-ramen) advertises seat-based ordering, menu scheduling and a full set of [all-you-can-eat rules](https://www.chowbus.com/blog/ayce-pos-system). [Lavu](https://lavu.com/best-pos-for-sushi/) advertises fish inventory fields.
+
+All-you-can-eat is Chowbus’s home ground. Trade press describes its limits on [items per round, ordering interval and dining time](https://www.restaurantbusinessonline.com/technology/why-pos-company-dominates-market-asian-restaurants), and its rival [MenuSifu concedes the point](https://www.menusifu.com/blog/menusifu-vs-chowbus-vs-zbs-vs-beyondmenu). Match those three controls before asking the all-you-can-eat restaurant to switch.
 
 I found no vendor advertising prepaid omakase seatings or plate counting for conveyor belts. Ask your two owners whether either matters to them.
 
@@ -391,7 +404,7 @@ I found no vendor advertising prepaid omakase seatings or plate counting for con
 
 You know this system from the inside, so correct this list against your own experience.
 
-- **Match:** delivery orders in one place, QR ordering and payment at the table, all-you-can-eat ordering if your restaurants use it, and low upfront hardware cost.
+- **Match:** delivery orders in one place, QR ordering and payment at the table, all-you-can-eat ordering, and low upfront hardware cost.
 - **Fix:** unpublished prices, guest ordering pages that crash or add fees, a weak waitlist, one menu per QR code and limited kitchen tickets.
 
 ### Five technical rules
@@ -406,6 +419,8 @@ You know this system from the inside, so correct this list against your own expe
 
 For the pilot, your restaurant can use an ordinary Stripe account. It pays [Stripe’s public rate](https://stripe.com/us/payments/pricing) of 2.7% + 5¢ on each card payment, about 2.8% on a $45 ticket, with no platform fees. Compare that with your Chowbus statements before slice 3.
 
+One hardware question is worth settling early. [MenuSifu says](https://www.menusifu.com/blog/menusifu-vs-chowbus-vs-zbs-vs-beyondmenu) Chowbus runs only on Apple tablets, and you can confirm that at work. If the three restaurants own their tablets, an iPad app could reuse them and cut the cost of switching.
+
 ### If the build stalls
 
 The fallback is to license, not to push on without end. Ask one white-label vendor four questions now, so the fallback has a price: the fee per location, who holds the payment contract, whether customers can leave with you and whether data can be exported.
@@ -414,7 +429,7 @@ Protect the code as well. Keep it in a repository the company owns, with a writt
 
 ## Go-to-market: two owners first, then eight by referral
 
-Your first customers are the two owners you already have. Until the end of 2029 the goal is three restaurants that run well and will vouch for you, not volume. None of this needs advertising: one published test of cold calling needed 6,085 calls to reach 72 owners.
+Your first customers are the two owners you already have. Until late 2030 the goal is three restaurants that run well and will vouch for you, not volume. None of this needs advertising: one published test of cold calling needed 6,085 calls to reach 72 owners.
 
 ### The arithmetic of the first eight
 
@@ -428,7 +443,7 @@ Gate 4 also asks for ten further owners signed with deposits. At the same rate t
 2. **Run statement checks.** Offer the free one-page check described above. Aim for ten by the end of March, starting with your own restaurant and the two owners.
 3. **Sign the two owners.** Ask each for a letter of intent and a small deposit. In return they get a locked price, a direct line to you and a say in what gets built.
 4. **Use the pilot as a showroom.** Invite owners to watch a busy dinner service at your restaurant running on the new system.
-5. **Switch each owner at contract end.** Enter the menu yourselves, train the staff in their language and stand in the restaurant for the first two services.
+5. **Switch each owner when the product is ready.** Chowbus says it requires no long-term contract, so the product may set the date, not the contract. Enter the menu yourselves, train the staff in their language and stand in the restaurant for the first two services.
 6. **Pay for referrals.** Offer a credit to both sides. Incumbents pay owners $800–$1,500 per referral, so yours need not be the largest, only the most trusted.
 
 ### The offer
@@ -472,20 +487,20 @@ Go live in days, not weeks. Chowbus promises a few days and Toast typically take
 ### Milestones
 
 - **March 2027:** both owners signed, ten statement checks done and payment quotes in hand.
-- **September 2027:** the takeout counter runs live on the new system.
-- **September 2028:** your restaurant has run 30 days without Chowbus.
-- **December 2029:** three restaurants are live, each with 90 clean days.
-- **December 2030:** eight restaurants are paying and ten more owners have signed.
+- **October 2027:** the takeout counter runs live on the new system.
+- **December 2028:** your restaurant has run 30 days without Chowbus.
+- **September 2030:** three restaurants are live, each with 90 clean days, and all-you-can-eat is proven.
+- **September 2031:** eight restaurants are paying and ten more owners have signed.
 
 The founders should do all the selling until then. Toast pays its Denver field sellers [$129,000–$206,000 a year](https://www.builtincolorado.com/job/smb-field-account-executive-denver/7008513), so a sales hire only makes sense once the playbook is proven.
 
 ## Roadmap: five phases and four gates, paced for a side project
 
-The plan still runs in five phases, with a gate after each of the first four. What changed is the pace. The dates now assume about 25 hours a week between you, not a full-time team.
+The plan runs in five phases, with a gate after each of the first four. The dates assume 20 building hours a week between you. They include the all-you-can-eat slice before Gate 3.
 
 ![Each phase must pass a gate before the next one starts](assets/roadmap.svg)
 
-*Roadmap: 5 phases, 4 gates, 2027 to 2032. Bands are equal width, not to scale.*
+*Roadmap: 5 phases, 4 gates, 2027 to 2033. Bands are equal width, not to scale.*
 
 Each diamond is a gate. The two lines under it must be true before the next phase starts.
 
@@ -496,23 +511,23 @@ The money column uses my estimates from the business model section. They are pla
 | Phase | When | Main work | Restaurants at the end | Money |
 | --- | --- | --- | --- | --- |
 | 0. Prove demand | January–March 2027 | Statement checks, talks with your two owners and up to ten more, payment quotes, letters of intent | 0 | Under $2,000 at risk |
-| 1. Pilot at home | April 2027–September 2028 | Build in slices. The takeout counter goes live first, then the dining room, then the whole restaurant without Chowbus. | 1, your own | $5,000–$10,000 at risk |
-| 2. The two owners | October 2028–December 2029 | Make the system installable by someone other than its authors. Go live with each owner as their contract ends. | 3 | $10,000–$23,000 a year of revenue |
-| 3. Up to eight | 2030 | Referrals among sushi and Japanese owners. Build what the first three ask for. Measure support hours. | 8 | $26,000–$61,000 a year of revenue |
-| 4. Go full-time | 2031–2032 | One founder goes full-time, then a first support hire. Widen to nearby cuisines and the rest of the Front Range. | 25, then 50 | $80,000–$190,000 a year at 25; $160,000–$380,000 at 50 |
+| 1. Pilot at home | April 2027–December 2028 | Build in slices. The takeout counter goes live first, then the dining room, then the whole restaurant without Chowbus. | 1, your own | $5,000–$10,000 at risk |
+| 2. The two owners | January 2029–September 2030 | Make the system installable by someone other than its authors, and add all-you-can-eat. Switch each owner once the slice they need has passed. | 3 | $10,000–$23,000 a year of revenue |
+| 3. Up to eight | October 2030–September 2031 | Referrals among sushi and Japanese owners. Build what the first three ask for. Measure support hours. | 8 | $26,000–$61,000 a year of revenue |
+| 4. Go full-time | From October 2031 | One founder goes full-time, then a first support hire. Widen to nearby cuisines and the rest of the Front Range. | 25, then 50 | $80,000–$190,000 a year at 25; $160,000–$380,000 at 50 |
 
 Revenue counts your own restaurant as a paying customer, which keeps the books honest. At three restaurants, fixed platform fees can push the real figure below the range.
 
-Hours are the lever you control. With one of you full-time from April 2027, the two owners could be live by late 2028. At 15 hours a week, Gate 2 slips into 2029.
+Hours are the lever you control. At 30 hours a week, Gate 2 comes forward to mid-2028 and Gate 3 to late 2029. At 15, Gate 2 slips to mid-2029.
 
 ### The four gates
 
 | Gate | Pass if | If it fails |
 | --- | --- | --- |
 | 1. March 2027 | Both owners you already have sign a letter of intent and pay a deposit. The statement checks show you can save each of them money at your price. A payment partner quotes a margin of 0.30% or more. Each of you commits weekly hours in writing. | Refer owners to an incumbent for the bounty, or resell as an agent. Neither needs any code. |
-| 2. September 2028 | Your restaurant has run 30 straight days on the new system with no lost order or payment. The staff prefer it to Chowbus. | Extend once, by six months. After that, license a system, or shrink the product to an add-on that runs beside Chowbus. |
-| 3. December 2029 | Three restaurants are live: yours and the two owners’. Each has run 90 days with no lost order or payment. Both owners pay the full price. A new install takes under 20 hours. | Stay at three. Keep it as a family tool with a small income, and stop selling. |
-| 4. December 2030 | Eight restaurants are paying and ten more owners have signed with deposits. Support takes under ten hours a week. The payment margin is 0.30% or more in practice. | Stay a side business of about eight restaurants. That is a good outcome, not a failure. |
+| 2. December 2028 | Your restaurant has run 30 straight days on the new system with no lost order or payment. The staff prefer it to Chowbus. | Extend once, by six months. After that, license a system, or shrink the product to an add-on that runs beside Chowbus. |
+| 3. September 2030 | Three restaurants are live: yours and the two owners’. Each has run 90 days with no lost order or payment, and all-you-can-eat has run 90 days where it is needed. Both owners pay the full price. A new install takes under 20 hours. | Stay at three. Keep it as a family tool with a small income, and stop selling. |
+| 4. September 2031 | Eight restaurants are paying and ten more owners have signed with deposits. Support takes under ten hours a week. The payment margin is 0.30% or more in practice. | Stay a side business of about eight restaurants. That is a good outcome, not a failure. |
 
 Passing Gate 4 is the signal for one of you to go full-time. Until then, nobody quits a job.
 
@@ -529,7 +544,7 @@ For a self-built side project the first risk is time. The hours may not appear, 
 
 | Risk | Why it matters | What to do about it |
 | --- | --- | --- |
-| The hours do not appear | A build planned at 25 hours a week takes twice as long at 12. Side projects usually end this way, quietly. | Commit hours in writing at Gate 1 and log them weekly. If you run under half for three months, stop building and resell instead. |
+| The hours do not appear | A build planned at 20 hours a week takes twice as long at 10. Side projects usually end this way, quietly. | Commit hours in writing at Gate 1 and log them weekly. If you run under half for three months, stop building and resell instead. |
 | Support while you hold other jobs | Restaurants need help at 8pm on a Saturday, when you may be on shift or at work. A staffed 24-hour desk costs more than 30 restaurants bring in. | Design for offline use and keep spare hardware on site. Sign only restaurants you can reach on a Friday night, and hold at about eight. |
 | Thin payment margin | At public prices Stripe leaves a platform nothing. A margin of 0.25–0.65% depends on a deal you do not yet have, and three restaurants give you little to bargain with. | Get three written quotes before building. Start with full-service restaurants. Walk away from the build if the best quote is under 0.30%. |
 | Friends who do not switch | Exit fees, leased hardware and menu re-entry keep owners in place. Goodwill is not a purchase. | Ask for deposits with every letter of intent. Keep a calendar of contract end dates. Do the switching work for them. |
@@ -537,6 +552,7 @@ For a self-built side project the first risk is time. The hours may not appear, 
 | One builder leaves | With two or three people, losing one can stop the product. | Make sure two people can deploy and fix it. Keep the code, accounts and passwords in the company’s name. |
 | A small niche | There are about 250–280 local restaurants, and most are under contract with funded rivals. | That is enough for eight customers. Choose the second niche before Phase 4. |
 | Rivals respond | Chowbus has $81M of new funding and has recruited in Denver. Incumbents have paid switching bonuses of $5,000. | Do not fight on bonuses or feature lists. Lock founding customers’ prices for three years and out-serve everyone locally. |
+| All three first restaurants use Chowbus | One retention offer or contract clause from Chowbus could stall all three. All-you-can-eat is also where Chowbus is strongest. | Read all three contracts in Phase 0. Sell on service and fit, not on price alone. Match Chowbus’s all-you-can-eat controls before that restaurant switches. |
 | A failure during service | One lost Friday night spreads through a close community as fast as a recommendation does. | Hold the 30-day pilot gate. Release updates outside service hours, to your own restaurant first. |
 | Restaurants close | Expect 15–25% of customers to leave each year. Denver’s restaurant count has also slipped. | Never subsidize hardware. With eight customers one closure is an eighth of revenue, so keep fixed costs low. |
 | Hardware financing | Letting owners pay monthly means someone funds the equipment up front. At eight restaurants that could reach about $32,000. | Use a leasing partner, or keep to low-cost readers and tablets the owner already has. |
@@ -551,9 +567,9 @@ For a self-built side project the first risk is time. The hours may not appear, 
 January is for evidence, with one small exception for a prototype. These nine steps cost time and under $2,000, and together they decide Gate 1.
 
 1. **Pull your own numbers.** Take three months of card statements for the family restaurant. Divide total fees by card sales to get your real rate.
-2. **Read your Chowbus contract.** Note the end date, any exit cost, who owns the hardware and whether every card sale must go through Chowbus.
-3. **Write the pain list.** Record the ten worst moments on Clover and the ten worst on Chowbus, each with what it cost. Add what the sushi bar needs that neither handled well.
-4. **Sit down with the two owners.** Check a statement for each and note their system and contract end date. Ask each for a letter of intent and a small deposit.
+2. **Read your Chowbus contract.** Chowbus says it requires no long-term contract, so check what yours says. Note any exit cost, who owns the tablets and what data you can export. Check whether every card sale must go through Chowbus.
+3. **Write the pain list.** Record the ten worst moments on Clover and the ten worst on Chowbus, each with what it cost. Add what the sushi bar needs that neither handled well. List what Chowbus does well too, because the two owners will not give those things up.
+4. **Sit down with the two owners.** Check a Chowbus statement for each and read their contract terms with them. Ask each for a letter of intent and a small deposit.
 5. **Mark up the restaurant list.** Go through the spreadsheet of local sushi and Japanese restaurants with your father. Mark every owner the family knows.
 6. **Hold up to ten more conversations.** Ask what they pay, when their contract ends, what broke last month and what would make them switch.
 7. **Request quotes.** Ask Stripe, Finix, Tilled and one local processor for platform pricing. Ask one white-label vendor for wholesale terms, so the fallback has a price.
@@ -570,7 +586,7 @@ Every claim is linked where it appears. Most figures come from search-result sum
 
 Seven research threads ran on December 23, 2026 and produced about 69,000 words of notes. Three were cut short by a usage limit after saving their notes. Their open questions were not followed up.
 
-A second round followed your answers the same day. It covered the sushi and Japanese niche with 18 web searches, one page read in full and a pull of open map data for the Denver and Boulder area.
+A second round followed your answers the same day. It covered the sushi and Japanese niche with 18 web searches, one page read in full and a pull of open map data for the Denver and Boulder area. A third update on December 24 used your next three answers and the notes already gathered, with no new research.
 
 ### How much weight each kind of evidence can bear
 
@@ -589,7 +605,7 @@ A second round followed your answers the same day. It covered the sushi and Japa
 - Wholesale terms from any white-label vendor.
 - A verified case of a one-to-three person team supplying dozens of US restaurants.
 - How often a warm introduction becomes a switch.
-- Public prices or card rates for Chowbus.
+- Public prices, card rates or contract terms for Chowbus, beyond its own claims.
 - A count of Denver restaurants by owner background, or by cuisine beyond sushi and Japanese.
 - A published count of Japanese restaurants in Colorado.
 - A register referral deal at any Japanese food distributor.

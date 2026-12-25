@@ -2,7 +2,7 @@
   <title>Each phase must pass a gate before the next one starts</title>
   <rect width="760" height="316" rx="10" fill="#ffffff"/>
   <text x="24" y="34" font-size="15" font-weight="600" fill="#1f2328">Each phase must pass a gate before the next one starts</text>
-  <text x="24" y="54" fill="#59636e">The highlighted phase starts now. Dates assume 25 building hours a week.</text>
+  <text x="24" y="54" fill="#59636e">The highlighted phase starts now. Dates assume 20 building hours a week.</text>
   <g id="phase-prove-demand">
     <rect x="24" y="76" width="136" height="152" rx="8" fill="#0969da" fill-opacity="0.12" stroke="#0969da" stroke-width="2"/>
     <line x1="36" x2="148" y1="130" y2="130" stroke="#d1d9e0"/>
@@ -17,7 +17,7 @@
     <rect x="168" y="76" width="136" height="152" rx="8" fill="none" stroke="#8c959f" stroke-width="1.25"/>
     <line x1="180" x2="292" y1="130" y2="130" stroke="#d1d9e0"/>
     <text x="180" y="102" font-size="13" font-weight="600" fill="#1f2328">Pilot at home</text>
-    <text x="180" y="120" fill="#59636e">Apr 2027–Sep 2028</text>
+    <text x="180" y="120" fill="#59636e">Apr 2027–Dec 2028</text>
     <text x="180" y="152" fill="#1f2328">Takeout first, then</text>
     <text x="180" y="168" fill="#1f2328">the dining room,</text>
     <text x="180" y="184" fill="#1f2328">then all of it</text>
@@ -27,17 +27,17 @@
     <rect x="312" y="76" width="136" height="152" rx="8" fill="none" stroke="#8c959f" stroke-width="1.25"/>
     <line x1="324" x2="436" y1="130" y2="130" stroke="#d1d9e0"/>
     <text x="324" y="102" font-size="13" font-weight="600" fill="#1f2328">The two owners</text>
-    <text x="324" y="120" fill="#59636e">Oct 2028–Dec 2029</text>
-    <text x="324" y="152" fill="#1f2328">Make it installable,</text>
-    <text x="324" y="168" fill="#1f2328">then switch each</text>
-    <text x="324" y="184" fill="#1f2328">at contract end</text>
+    <text x="324" y="120" fill="#59636e">Jan 2029–Sep 2030</text>
+    <text x="324" y="152" fill="#1f2328">Installable, with</text>
+    <text x="324" y="168" fill="#1f2328">all-you-can-eat,</text>
+    <text x="324" y="184" fill="#1f2328">then switch both</text>
     <text x="324" y="212" font-weight="600" fill="#1f2328">3 restaurants</text>
   </g>
   <g id="phase-up-to-eight">
     <rect x="456" y="76" width="136" height="152" rx="8" fill="none" stroke="#8c959f" stroke-width="1.25"/>
     <line x1="468" x2="580" y1="130" y2="130" stroke="#d1d9e0"/>
     <text x="468" y="102" font-size="13" font-weight="600" fill="#1f2328">Up to eight</text>
-    <text x="468" y="120" fill="#59636e">2030</text>
+    <text x="468" y="120" fill="#59636e">Oct 2030–Sep 2031</text>
     <text x="468" y="152" fill="#1f2328">Referrals among</text>
     <text x="468" y="168" fill="#1f2328">sushi owners,</text>
     <text x="468" y="184" fill="#1f2328">still part-time</text>
@@ -47,7 +47,7 @@
     <rect x="600" y="76" width="136" height="152" rx="8" fill="none" stroke="#8c959f" stroke-width="1.25"/>
     <line x1="612" x2="724" y1="130" y2="130" stroke="#d1d9e0"/>
     <text x="612" y="102" font-size="13" font-weight="600" fill="#1f2328">Go full-time</text>
-    <text x="612" y="120" fill="#59636e">2031–2032</text>
+    <text x="612" y="120" fill="#59636e">From Oct 2031</text>
     <text x="612" y="152" fill="#1f2328">One founder goes</text>
     <text x="612" y="168" fill="#1f2328">full-time, then a</text>
     <text x="612" y="184" fill="#1f2328">support hire</text>
@@ -61,19 +61,19 @@
   </g>
   <g id="gate-2">
     <path d="M308 219l9 9l-9 9l-9 -9z" fill="#ffffff" stroke="#8c959f" stroke-width="1.25"/>
-    <text x="308" y="258" text-anchor="middle" font-weight="600" fill="#1f2328">Gate 2 · Sep 2028</text>
+    <text x="308" y="258" text-anchor="middle" font-weight="600" fill="#1f2328">Gate 2 · Dec 2028</text>
     <text x="308" y="274" text-anchor="middle" fill="#59636e">30 days with no lost</text>
     <text x="308" y="290" text-anchor="middle" fill="#59636e">order or payment</text>
   </g>
   <g id="gate-3">
     <path d="M452 219l9 9l-9 9l-9 -9z" fill="#ffffff" stroke="#8c959f" stroke-width="1.25"/>
-    <text x="452" y="258" text-anchor="middle" font-weight="600" fill="#1f2328">Gate 3 · Dec 2029</text>
+    <text x="452" y="258" text-anchor="middle" font-weight="600" fill="#1f2328">Gate 3 · Sep 2030</text>
     <text x="452" y="274" text-anchor="middle" fill="#59636e">3 restaurants live</text>
     <text x="452" y="290" text-anchor="middle" fill="#59636e">90 clean days each</text>
   </g>
   <g id="gate-4">
     <path d="M596 219l9 9l-9 9l-9 -9z" fill="#ffffff" stroke="#8c959f" stroke-width="1.25"/>
-    <text x="596" y="258" text-anchor="middle" font-weight="600" fill="#1f2328">Gate 4 · Dec 2030</text>
+    <text x="596" y="258" text-anchor="middle" font-weight="600" fill="#1f2328">Gate 4 · Sep 2031</text>
     <text x="596" y="274" text-anchor="middle" fill="#59636e">8 paying, 10 signed</text>
     <text x="596" y="290" text-anchor="middle" fill="#59636e">light support load</text>
   </g>
