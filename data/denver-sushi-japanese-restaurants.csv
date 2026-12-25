@@ -1,0 +1,503 @@
+﻿group,name,also_listed_as,address,city,zip,phone,website,map_category,map_confidence,check_first,latitude,longitude
+1 Sushi or Japanese restaurant (target),Mika Sushi,,12650 W 64th Ave B2,Arvada,80004,(303) 432-1938,http://www.mikasushirestaurant.com/,sushi_restaurant,0.99,,39.81137,-105.14046
+1 Sushi or Japanese restaurant (target),Mt Fuji Hibachi & Sushi Bar Arvada,,12322 W 64th Ave,Arvada,80004,(303) 421-8088,http://Mtfujiarvada.com/,sushi_restaurant,0.99,,39.81174,-105.13574
+1 Sushi or Japanese restaurant (target),Namiko's Japanese Restaurant & Sushi Bar,,7310 W 52nd Ave  Unit R,Arvada,80002,(303) 420-3600,https://namikos.com,japanese_restaurant,0.95,,39.79075,-105.07756
+1 Sushi or Japanese restaurant (target),Sushi Aji,,14807 W 64th Ave,Arvada,80007,(303) 515-2569,http://www.sushiaji.com,sushi_restaurant,0.99,,39.81286,-105.16603
+1 Sushi or Japanese restaurant (target),Sushi Neko,,6620 Wadsworth Blvd,Arvada,80003,(720) 878-9992,http://sushineko.hrpos.heartland.us/,sushi_restaurant,0.99,,39.81744,-105.08099
+1 Sushi or Japanese restaurant (target),Sushi YaYa,,8025 Sheridan Blvd,Arvada,80003,(303) 426-7669,http://www.sushiyaya.com/,sushi_restaurant,0.94,Same address as 303 Ramen (may be a renamed or closed listing),39.84330,-105.05384
+1 Sushi or Japanese restaurant (target),Umai-Ya,,7450 W 52nd Ave Ste 100,Arvada,80002,(720) 328-9942,https://www.umaiyaco.com/,japanese_restaurant,0.99,,39.79019,-105.08068
+1 Sushi or Japanese restaurant (target),Chicken Terriaki,,2225 S Peoria St,Aurora,80014,(303) 337-1921,http://calendar.denverpost.com,japanese_restaurant,0.92,,39.67617,-104.84814
+1 Sushi or Japanese restaurant (target),Fuyu Sushi,,16911 E Quincy Ave Unit A5,Aurora,80015,,,sushi_restaurant,0.77,Same address as Hana Sushi (may be a renamed or closed listing),39.64030,-104.79114
+1 Sushi or Japanese restaurant (target),Han Sushi,,12201 E Mississippi Ave,Aurora,80012,(720) 400-6228,http://www.aurorasushi.com,sushi_restaurant,0.77,Same address as The Pork.Let (may be a renamed or closed listing),39.69765,-104.84640
+1 Sushi or Japanese restaurant (target),Hana Sushi,,16911 E Quincy Ave Unit A4,Aurora,80015,(303) 680-6099,http://www.aurorasushi.com,sushi_restaurant,0.96,Same address as Fuyu Sushi,39.64014,-104.79100
+1 Sushi or Japanese restaurant (target),Hiro Japanese Buffet,,2797 S Parker Rd,Aurora,80014,(303) 873-9999,http://www.hirojapanesebuffet.com/,japanese_restaurant,0.98,,39.66611,-104.86143
+1 Sushi or Japanese restaurant (target),Leezakaya,,2710 S Havana St,Aurora,80014,(720) 769-6595,http://www.leezakaya.com/,sushi_restaurant,0.99,,39.66659,-104.86554
+1 Sushi or Japanese restaurant (target),Lemongrass by Misaki @ Stanley,Misaki Sushi,2501 Dallas St Ste 184,Aurora,80010,(720) 295-8811,,sushi_restaurant,1.00,Same address as Chi Lin Asian Eatery,39.75305,-104.87738
+1 Sushi or Japanese restaurant (target),Mikaku Ramen & Temaki,,14302 E Cedar Ave unit B,Aurora,80012,,,japanese_restaurant,0.99,,39.71265,-104.82152
+1 Sushi or Japanese restaurant (target),Mt. Fuji Sushi & Hibachi,,6100 S Main St H101,Aurora,80016,(720) 809-8994,http://www.mtfujico.com/,japanese_restaurant,0.97,,39.60561,-104.70835
+1 Sushi or Japanese restaurant (target),Saigon Tokyo,,700 S Buckley Rd,Aurora,80017,(303) 671-8888,http://www.saigontokyo.us/,sushi_restaurant,0.98,,39.70380,-104.78988
+1 Sushi or Japanese restaurant (target),"Sakura Hibachi ,sushi & Lounge",MtFuji Hibachi Sushi & Lounge Aurora(E Evans）; Shinjuku,14045 E Evans Ave,Aurora,80014,(303) 750-7979,https://sakuracolorado.com,japanese_restaurant,0.97,,39.67993,-104.82637
+1 Sushi or Japanese restaurant (target),Sho Sushi & Izakaya,,6330 S Parker Rd,Aurora,80016,(303) 353-4192,https://sushishoco.com/,sushi_restaurant,0.98,,39.60178,-104.80445
+1 Sushi or Japanese restaurant (target),Shoyu Sushi,,3571 S Tower Rd  Unit G,Aurora,80013,(720) 726-5168,https://shoyudenver.com,japanese_restaurant,0.93,,39.65172,-104.77305
+1 Sushi or Japanese restaurant (target),Sonoda's Aurora,,3108 S Parker Rd D1,Aurora,80014,(303) 337-3800,http://aurorasonodassushi.com/,japanese_restaurant,0.99,,39.66065,-104.85273
+1 Sushi or Japanese restaurant (target),Sumo Sushi,,2353 S Havana St,Aurora,80014,(303) 695-7787,,sushi_restaurant,0.77,,39.67452,-104.86764
+1 Sushi or Japanese restaurant (target),Sushi Katsu,,2222 S Havana St,Aurora,80014,(303) 368-8778,https://sushikatsudenver.com/,sushi_restaurant,0.99,Same address as Menya On Havana,39.67618,-104.86510
+1 Sushi or Japanese restaurant (target),Sushi Totoro,,4243 S Buckley Rd,Aurora,80013,(252) 429-5869,http://www.sushitotoro.net,sushi_restaurant,0.99,,39.64000,-104.79318
+1 Sushi or Japanese restaurant (target),Sushi-Rama Fitzsimons Aurora,,13650 E Colfax Ave,Aurora,80011,(303) 364-1990,http://sushi-rama.com,japanese_restaurant,0.77,,39.73942,-104.82994
+1 Sushi or Japanese restaurant (target),The Pork.Let,,12201 E Mississippi Ave,Aurora,80012,(303) 364-1287,https://theporklet.com/,japanese_restaurant,0.97,Same address as Han Sushi,39.69755,-104.84598
+1 Sushi or Japanese restaurant (target),Umami Sushi Bar & Pho Inc,,14110 E Iliff Ave,Aurora,80014,(720) 460-6006,http://www.Umamisushibars.com/,sushi_restaurant,0.98,,39.67402,-104.82354
+1 Sushi or Japanese restaurant (target),Zo Sushi & Thai,,12101 E Iliff Ave,Aurora,80014,(720) 566-0140,,sushi_restaurant,0.77,,39.67535,-104.84659
+1 Sushi or Japanese restaurant (target),AOI Sushi and Izakaya,,3303 30th St,Boulder,80301,(303) 449-5394,http://Aoisushiandizakaya.com/,japanese_restaurant,0.99,,40.03516,-105.25442
+1 Sushi or Japanese restaurant (target),Bento-ria,,1325 Broadway,Boulder,80302,,,japanese_restaurant,0.77,,40.00988,-105.27699
+1 Sushi or Japanese restaurant (target),Blofish Sushi,,1932 14th St,Boulder,80302,(720) 708-2991,https://www.blo.fish/,sushi_restaurant,0.99,,40.01805,-105.27715
+1 Sushi or Japanese restaurant (target),Hapa Sushi Grill and Sake Bar,,1117 Pearl St,Boulder,80302,(303) 473-4730,https://hapasushi.com/pages/pearl-street-in-boulder,sushi_restaurant,0.98,Same address as Wellness Counter • Sushi & Japanese Dining,40.01753,-105.28170
+1 Sushi or Japanese restaurant (target),Izakaya Amu,,1221 Spruce St,Boulder,80302,(303) 440-0807,http://www.izakayaamu.com/,japanese_restaurant,0.99,Same address as Sushi Zanmai,40.01912,-105.27984
+1 Sushi or Japanese restaurant (target),Japango,,1136 Pearl St,Boulder,80302,(303) 938-0330,https://www.japangosushi.com/,japanese_restaurant,0.99,,40.01772,-105.28039
+1 Sushi or Japanese restaurant (target),Kasa Japanese Grill & Bar,,1468 Pearl St,Boulder,80302,(303) 938-8888,http://www.kasasushiboulder.com/,sushi_restaurant,0.79,,40.01863,-105.27589
+1 Sushi or Japanese restaurant (target),My Sushi & Ramen Izakaya,,3280 28th St  Unit 2,Boulder,80301,(303) 545-2222,https://www.clover.com,sushi_restaurant,1.00,,40.03433,-105.25817
+1 Sushi or Japanese restaurant (target),Odd Rabbit,,5863 Arapahoe Avenue,Boulder,80303,,,sushi_restaurant,0.77,,40.01548,-105.21543
+1 Sushi or Japanese restaurant (target),Okigiri,,1629 28th St,Boulder,80301,,,japanese_restaurant,0.77,,40.01562,-105.25915
+1 Sushi or Japanese restaurant (target),Osaka's,,2460 Canyon Blvd Ste 1,Boulder,80302,(720) 398-9115,http://www.osakasrestaurant.com/,japanese_restaurant,0.99,,40.01689,-105.26259
+1 Sushi or Japanese restaurant (target),Sushi Hana,,1220 Pennsylvania Ave,Boulder,80302,(303) 447-9883,http://sushihanaboulder.com/,sushi_restaurant,1.00,,40.00861,-105.27676
+1 Sushi or Japanese restaurant (target),Sushi Tora,,2014 10th St,Boulder,80302,(303) 444-2280,https://www.sushitoraboulder.com,sushi_restaurant,0.92,,40.01770,-105.28239
+1 Sushi or Japanese restaurant (target),Sushi Zanmai,,1221 Spruce St,Boulder,80302,(303) 440-0733,http://www.sushizanmai.com/,sushi_restaurant,0.97,Same address as Izakaya Amu (may be a renamed or closed listing),40.01916,-105.27976
+1 Sushi or Japanese restaurant (target),Tasuki,,1575 Folsom St #201,Boulder,80302,(303) 447-9718,https://www.clover.com/online-ordering/sushi-bistro-tasuki-boulder,sushi_restaurant,0.99,,40.01520,-105.26338
+1 Sushi or Japanese restaurant (target),Temaki Joint,,"2900 Baseline Rd Unit 3, 2314",Boulder,80303,(720) 663-0667,https://temakijoint.com/,sushi_restaurant,0.94,,39.99982,-105.25575
+1 Sushi or Japanese restaurant (target),Wellness Counter • Sushi & Japanese Dining,,1117 Pearl St,Boulder,80302,(720) 729-8330,http://hapasushi.com/location/boulder-pearl-street,japanese_restaurant,0.85,Same address as Hapa Sushi Grill and Sake Bar (may be a renamed or closed listing),40.01784,-105.28076
+1 Sushi or Japanese restaurant (target),Yurihana Sushi Bar,,6525 Gunpark Dr #330,Boulder,80301,(303) 530-0499,http://www.yurihanaboulder.com/,sushi_restaurant,0.99,,40.07026,-105.20049
+1 Sushi or Japanese restaurant (target),American Samurai Grill & Sushi Bar,,245 Pavilions Pl Unit F,Brighton,80601,(303) 659-2230,http://www.hibachigrill.net,sushi_restaurant,0.92,,39.98303,-104.82401
+1 Sushi or Japanese restaurant (target),Sunrise Sushi Cuisine,,245F Pavilions Pl,Brighton,80601,(303) 498-0934,http://www.sunrisesushibrighton.com/,sushi_restaurant,0.99,,39.98279,-104.82395
+1 Sushi or Japanese restaurant (target),Yamato Sushi All You Can Eat,,50 N Main St,Brighton,80601,(720) 512-4936,http://yamatosushiayce.com/,sushi_restaurant,0.84,,39.98767,-104.82110
+1 Sushi or Japanese restaurant (target),Go Fish Sushi Broomfield,,2055 W 136th Ave  # B106,Broomfield,80023,(720) 593-1888,http://www.gofishsushi.com,sushi_restaurant,0.98,Same address as Kira Sushi,39.94425,-105.01243
+1 Sushi or Japanese restaurant (target),Kira Sushi,,2055 W 136th Ave Ste 106,Broomfield,80023,,,sushi_restaurant,0.77,Same address as Go Fish Sushi Broomfield (may be a renamed or closed listing),39.94425,-105.01204
+1 Sushi or Japanese restaurant (target),Ooka Sushi & Asian Cuisine,,6485 W 120th Ave,Broomfield,80020,(303) 438-6666,http://www.ookasushi666.com/,sushi_restaurant,0.99,,39.91470,-105.06858
+1 Sushi or Japanese restaurant (target),Taigun Sushi,,535 Zang St,Broomfield,80021,(720) 887-0306,http://www.taigun.com/,sushi_restaurant,0.92,,39.92768,-105.13383
+1 Sushi or Japanese restaurant (target),Zo Sushi and Thai,,1275 E 1st Ave,Broomfield,80020,(720) 566-0161,http://www.zosushithai.com/,sushi_restaurant,0.92,,39.91549,-105.05625
+1 Sushi or Japanese restaurant (target),Mt Fuji Japanese Sushi & Steakhouse,,4714 Milestone Ln,Castle Rock,80104,(303) 660-2618,,sushi_restaurant,0.77,,39.37790,-104.85963
+1 Sushi or Japanese restaurant (target),Mt. Fuji,,4714 Milestone Ln,Castle Rock,80104,(303) 660-2618,http://www.mtfujicastlerock.com/,japanese_restaurant,0.99,,39.40868,-104.86192
+1 Sushi or Japanese restaurant (target),Sawara Sushi,,312 Metzler Dr,Castle Rock,80108,(303) 660-5328,http://www.theSawara.com/,sushi_restaurant,0.97,,39.40889,-104.85971
+1 Sushi or Japanese restaurant (target),Sushi Castle,,729 Barranca Drive,Castle Rock,80104,(720) 689-7411,http://www.sushicastlecr.com/,sushi_restaurant,0.96,,39.40611,-104.85513
+1 Sushi or Japanese restaurant (target),Asaka Sushi | Centennial,,9623 E County Line Rd C,Centennial,80112,(303) 649-2279,https://www.asakasushicentennial.com/,sushi_restaurant,0.96,Same address as Sonoda's Sushi,39.56772,-104.87465
+1 Sushi or Japanese restaurant (target),Denma Sushi & Ramen,,8283 S Akron St #160,Centennial,80112,(303) 799-7716,http://www.denmasushi.com/,sushi_restaurant,0.96,,39.56711,-104.88337
+1 Sushi or Japanese restaurant (target),Fontana Sushi,,19741 E Smoky Hill Rd,Centennial,80015,(303) 680-8080,,sushi_restaurant,0.98,,39.61500,-104.75753
+1 Sushi or Japanese restaurant (target),Kinoya Sushi & Izakaya,,9393 E Dry Creek Rd,Centennial,80112,(720) 661-7431,,japanese_restaurant,0.97,,39.58106,-104.87964
+1 Sushi or Japanese restaurant (target),Koi Japanese Cuisine,,5230 E Arapahoe Rd Ste F6,Centennial,80122,(720) 866-8216,http://koijapanesecuisine.com/,japanese_restaurant,0.96,,39.59374,-104.92652
+1 Sushi or Japanese restaurant (target),Land of Sushi,,2412 E Arapahoe Rd,Centennial,80122,(303) 779-0608,http://www.landofsushi.net/,sushi_restaurant,0.99,,39.59428,-104.95912
+1 Sushi or Japanese restaurant (target),Mito sushi,,20239 E Smoky Hill Rd C,Centennial,80015,(303) 955-5791,https://www.mitosushitogo.com,sushi_restaurant,0.98,,39.61221,-104.75182
+1 Sushi or Japanese restaurant (target),Mt Fuji Sushi & Hibachi,,6851 S Gaylord St #262,Centennial,80122,(303) 997-0888,https://www.instagram.com/mountfujicentennial?igsh=MTh4OHcxeWlsc2pmZw%3D%3D&utm_source=qr,sushi_restaurant,0.99,,39.59173,-104.96401
+1 Sushi or Japanese restaurant (target),Sho Sushi and Izakaya,,6583 S Parker Rd,Centennial,80016,(303) 353-4192,http://shosushico.com/,sushi_restaurant,1.00,,39.59674,-104.80399
+1 Sushi or Japanese restaurant (target),Sonoda's Sushi,,9623 East County Line Road,Centennial,80112,(303) 708-8800,https://sushibayparkmeadows.com,sushi_restaurant,0.77,Same address as Asaka Sushi | Centennial (may be a renamed or closed listing),39.56780,-104.87593
+1 Sushi or Japanese restaurant (target),Sushi Bay,,9623 E County Line Rd,Centennial,80112,(303) 792-7082,http://www.sushibaydenver.com/,sushi_restaurant,0.79,,39.56621,-104.87771
+1 Sushi or Japanese restaurant (target),Sushi Kazu,,12201 E Arapahoe Rd,Centennial,80112,(720) 295-7980,http://www.sushikazu.com,sushi_restaurant,0.99,,39.59555,-104.84699
+1 Sushi or Japanese restaurant (target),Sushi Terrace,,8162 S Holly St,Centennial,80122,(303) 779-7931,,sushi_restaurant,0.77,,39.56819,-104.92250
+1 Sushi or Japanese restaurant (target),Taku Sushi,,7530 S University Blvd Unit 100,Centennial,80122,(303) 771-4433,https://www.beyondmenu.com/57298/centennial/taku-sushi-centennial-80122/info.aspx,sushi_restaurant,0.99,,39.58038,-104.95986
+1 Sushi or Japanese restaurant (target),The Sushi Man,,6920 S Jordan Rd Ste A,Centennial,80112,(303) 808-6818,http://www.thesushiman.com,sushi_restaurant,0.92,,39.59112,-104.81809
+1 Sushi or Japanese restaurant (target),Cherry Hills Sushi Co.,,1400 E Hampden Ave,Cherry Hills Village,80113,(303) 761-1559,https://cosushico.com/,sushi_restaurant,0.99,,39.65274,-104.97097
+1 Sushi or Japanese restaurant (target),Taku Sushi Commerce City,,12433 E 104th Ave,Commerce City,80022,(720) 923-5866,https://takusushicolorado.fronteats.com/#/pos/home/home?mid=762836,japanese_restaurant,0.89,,39.88686,-104.84284
+1 Sushi or Japanese restaurant (target),Oyama Sushi & Ramen,,25587 Conifer Rd,Conifer,80433,(303) 838-5511,,japanese_restaurant,0.96,,39.54424,-105.28919
+1 Sushi or Japanese restaurant (target),Aoba Japanese Fusion Cuisine,,1520 Blake St,Denver,80202,(720) 242-7002,,japanese_restaurant,0.77,,39.74997,-104.99994
+1 Sushi or Japanese restaurant (target),Asa Sushi,,1535 Central St,Denver,80211,,,sushi_restaurant,0.77,,39.75822,-105.00977
+1 Sushi or Japanese restaurant (target),Banzai Sushi,,6655 Leetsdale Dr,Denver,80224,(303) 329-3366,http://www.100rolls.com/,sushi_restaurant,0.99,,39.70189,-104.91108
+1 Sushi or Japanese restaurant (target),Berkeley Park Sushi Co,,4404 Yates St,Denver,80212,(720) 379-5261,http://bpsushico.com,sushi_restaurant,0.96,Same address as Kin Nori Bar (may be a renamed or closed listing),39.77674,-105.05079
+1 Sushi or Japanese restaurant (target),BlueFin Sushi Bar & Restaurant,,7303 E 29th Ave,Denver,80238,(303) 333-4006,http://www.bluefindenver.com/,sushi_restaurant,0.99,,39.75816,-104.90270
+1 Sushi or Japanese restaurant (target),Departure,,249 Columbine St,Denver,80206,(720) 772-5020,http://www.departuredenver.com/,sushi_restaurant,0.80,,39.72071,-104.95716
+1 Sushi or Japanese restaurant (target),Domo Japanese Country Food Restaurant,,1365 Osage St,Denver,80204,(303) 595-3666,http://www.domorestaurant.com/,japanese_restaurant,0.95,,39.73825,-105.00553
+1 Sushi or Japanese restaurant (target),Domo Restaurant,,1365 Osage St,Denver,80204,(303) 595-3666,http://domorestaurant.com,japanese_restaurant,0.77,,39.72014,-105.02150
+1 Sushi or Japanese restaurant (target),Ebisu Ramen and Sushi,,2000 S Colorado Blvd,Denver,80222,(720) 441-4532,http://www.junctionfoodanddrink.com,sushi_restaurant,0.92,,39.68038,-104.93858
+1 Sushi or Japanese restaurant (target),Ebisu Sushi and Ramen Star,,4044 Tejon St,Denver,80211,(303) 455-3787,http://ramenstar.net/,japanese_restaurant,1.00,,39.77259,-105.01112
+1 Sushi or Japanese restaurant (target),Fontana Sushi,,701 E 6th Ave,Denver,80203,(303) 861-2555,,sushi_restaurant,0.99,Same address as Uoki Japanese Restaurant,39.72571,-104.97863
+1 Sushi or Japanese restaurant (target),Fontana Sushi,,534 E Alameda Ave,Denver,80209,(303) 778-8818,http://fontana-sushi.com/,sushi_restaurant,0.99,,39.71104,-104.98090
+1 Sushi or Japanese restaurant (target),Fujiyama Grill and Sushi,,8101 E Belleview Ave,Denver,80237,(303) 741-1688,,japanese_restaurant,0.77,,39.62433,-104.89422
+1 Sushi or Japanese restaurant (target),Genroku Japanese Restaurant,,2188 S Colorado Blvd,Denver,80222,(303) 758-2772,,japanese_restaurant,0.77,,39.67690,-104.94035
+1 Sushi or Japanese restaurant (target),Ginza Sushi & Grill,,2104 S University Blvd,Denver,80210,(303) 778-1111,http://www.ginzadenver.com/,sushi_restaurant,0.99,,39.67812,-104.95920
+1 Sushi or Japanese restaurant (target),Go Fish Sushi - Denver,,1 Broadway b108,Denver,80203,(303) 733-8881,http://gofishsushi.com/,sushi_restaurant,0.99,,39.71684,-104.98765
+1 Sushi or Japanese restaurant (target),Golden Bay,,2243 S Monaco Street Pkwy,Denver,80222,(720) 726-4379,http://goldenbaysushi.fronteats.com,sushi_restaurant,0.77,,39.67677,-104.91464
+1 Sushi or Japanese restaurant (target),Hapa Sushi Grill and Sake Bar,,1514 Blake St,Denver,80202,(720) 354-5058,http://hapasushi.com/,sushi_restaurant,1.00,,39.74978,-104.99995
+1 Sushi or Japanese restaurant (target),Hapa Sushi Grill and Sake Bar,,3030 E 2nd Ave #105,Denver,80206,(303) 322-9554,https://hapasushi.com/pages/cherry-creek,sushi_restaurant,0.98,,39.71932,-104.95125
+1 Sushi or Japanese restaurant (target),Hasu Sushi & Grill,,250 Steele St #104,Denver,80206,(303) 722-9968,http://hasudenver.com/,sushi_restaurant,0.95,,39.72043,-104.94968
+1 Sushi or Japanese restaurant (target),Hida | Japanese Sizzling Skillet & Vegetarian Sushi,,10195 E 29th Dr,Denver,80238,(720) 508-4937,http://www.instagram.com/hida_at_eastbridge,japanese_restaurant,0.84,,39.75937,-104.86858
+1 Sushi or Japanese restaurant (target),Hwaro Premium Sushi Bar,,2100 16th St,Denver,80202,(303) 862-4790,http://www.hwarosushi.com,sushi_restaurant,0.90,,39.75436,-105.00469
+1 Sushi or Japanese restaurant (target),Ikazaya,,1518 S Pearl St,Denver,80210,,,japanese_restaurant,0.77,,39.68905,-104.98017
+1 Sushi or Japanese restaurant (target),Ikigai Sushi,,939 Bannock St,Denver,80204,(480) 773-0321,,sushi_restaurant,0.75,,39.73117,-104.99041
+1 Sushi or Japanese restaurant (target),Izakaya Ronin,,3053 Brighton Blvd,Denver,80216,(303) 953-1602,http://www.izakayaronin.com/,sushi_restaurant,0.92,,39.76566,-104.98565
+1 Sushi or Japanese restaurant (target),Izu Sushi,,1528 E Colfax Ave,Denver,80218,(303) 284-7981,http://orderizusushi.com/,sushi_restaurant,0.97,,39.73987,-104.96889
+1 Sushi or Japanese restaurant (target),Japon,,1028 S Gaylord St,Denver,80209,(303) 744-0330,http://japonsushi.com/,sushi_restaurant,0.92,,39.69781,-104.96153
+1 Sushi or Japanese restaurant (target),Japon,,3550 E Colfax Ave,Denver,80206,(720) 390-7416,https://www.japonco.com,japanese_restaurant,0.88,,39.73989,-104.94553
+1 Sushi or Japanese restaurant (target),Jett Sushi,,5007 E Colfax Ave,Denver,80220,(303) 333-5007,http://www.jettsushi.com/,sushi_restaurant,0.98,,39.74029,-104.92945
+1 Sushi or Japanese restaurant (target),Jp Nori Sushi Ii,,1407 Krameria St,Denver,80220,,,sushi_restaurant,0.77,,39.73839,-104.91636
+1 Sushi or Japanese restaurant (target),Kassai Sushi,,731 Quebec St,Denver,80220,(303) 320-0833,http://www.kassaisushi.com/,sushi_restaurant,0.96,,39.72767,-104.90376
+1 Sushi or Japanese restaurant (target),Katana Sushi Denver,,955 N Lincoln St,Denver,80203,(303) 284-6665,http://www.Katanasushidenver.com/,sushi_restaurant,0.86,,39.73132,-104.98608
+1 Sushi or Japanese restaurant (target),Kawa Ni,,1900 W 32nd Ave,Denver,80211,(303) 455-2984,http://www.kawanidenver.com,japanese_restaurant,0.99,,39.76178,-105.00993
+1 Sushi or Japanese restaurant (target),Kazumi Sushi,,5575 E 3rd Ave # C,Denver,80220,(303) 955-6269,http://www.KazumiSushiCO.com/,sushi_restaurant,0.99,,39.72112,-104.92273
+1 Sushi or Japanese restaurant (target),Kenji Sushi,,1422 E 18th Ave,Denver,80218,(983) 212-3404,http://Kenjisushidenverco.com/,sushi_restaurant,0.97,,39.74474,-104.96919
+1 Sushi or Japanese restaurant (target),Kikis Japanese Casual Dining,,2440 S Colorado Blvd,Denver,80222,(720) 768-8464,http://kikisjapaneserestaurant.com,japanese_restaurant,1.00,,39.67243,-104.94019
+1 Sushi or Japanese restaurant (target),Kin Nori Bar,,4404 Yates St,Denver,80212,(720) 781-8888,http://www.kinnoribar.com,sushi_restaurant,0.99,Same address as Berkeley Park Sushi Co,39.77673,-105.05079
+1 Sushi or Japanese restaurant (target),Kitsune Denver,,2706 Larimer St,Denver,80205,(303) 868-3703,https://www.exploretock.com/kitsunedenver,japanese_restaurant,0.85,,39.75945,-104.98366
+1 Sushi or Japanese restaurant (target),Kizaki,,1551 S Pearl St,Denver,80210,(720) 512-2753,,sushi_restaurant,0.77,,39.68837,-104.98061
+1 Sushi or Japanese restaurant (target),Kobe An,,85 S Union Blvd,Denver,80228,(303) 989-5907,http://kobean.com/,japanese_restaurant,0.92,,39.71385,-105.13402
+1 Sushi or Japanese restaurant (target),Kobe An LoHi,,3400 Osage St,Denver,80211,(303) 284-6342,http://www.kobeandenver.com/,japanese_restaurant,0.99,,39.76456,-105.00522
+1 Sushi or Japanese restaurant (target),Kumi,,400 W 48th Ave,Denver,80216,(800) 498-1872,https://www.getreef.com,japanese_restaurant,0.77,,39.78283,-104.99192
+1 Sushi or Japanese restaurant (target),Kumoya - Denver,,2400 W 32nd Ave,Denver,80211,(303) 862-6664,https://kumoyadenver.com/,sushi_restaurant,0.99,,39.76193,-105.01601
+1 Sushi or Japanese restaurant (target),Kuni Sushi,,2752 Welton St,Denver,80205,(720) 573-8895,http://www.kunisushidenver.com,sushi_restaurant,0.92,,39.75538,-104.97694
+1 Sushi or Japanese restaurant (target),Kyute Kitchen,,810 Vallejo St,Denver,80204,(720) 980-8298,,japanese_restaurant,0.92,Same address as Yoshi sushi (may be a renamed or closed listing),39.72967,-105.01267
+1 Sushi or Japanese restaurant (target),Lava,,2200 Market St,Denver,80205,,,sushi_restaurant,0.77,Same address as iFish+Ramen (may be a renamed or closed listing),39.75548,-104.99072
+1 Sushi or Japanese restaurant (target),Mika Sushi,,2730 Colorado Blvd #118,Denver,80222,(303) 756-6098,http://www.mikasushidenver.com/,sushi_restaurant,0.99,,39.66734,-104.93748
+1 Sushi or Japanese restaurant (target),Mika Sushi,,7400 E Hampden Ave C6,Denver,80231,(720) 389-7631,,sushi_restaurant,0.97,Same address as Miyabi Jr.,39.65212,-104.90316
+1 Sushi or Japanese restaurant (target),Mika Sushi II,,10343 Federal Blvd H,Denver,80260,(720) 639-4971,https://www.sushiwestminster.com/,sushi_restaurant,0.95,,39.88238,-105.02676
+1 Sushi or Japanese restaurant (target),Misaki on Broadway,,950 N Broadway,Denver,80203,(720) 682-2763,http://www.misakionbroadway.com/,sushi_restaurant,0.86,,39.73135,-104.98701
+1 Sushi or Japanese restaurant (target),Miyabi Jr.,,7400 E Hampden Ave,Denver,80231,(303) 993-2529,https://www.miyabijrex.com,japanese_restaurant,0.95,Same address as Mika Sushi (may be a renamed or closed listing),39.65226,-104.90179
+1 Sushi or Japanese restaurant (target),Mizu Izakaya,,1560 Boulder St Suite 100,Denver,80211,(720) 372-7100,http://www.mizudenver.com/,japanese_restaurant,1.00,,39.75905,-105.01058
+1 Sushi or Japanese restaurant (target),Mizu Izakaya Sushi,,8500 Pena Blvd,Denver,80249,,,sushi_restaurant,0.77,,39.85852,-104.67972
+1 Sushi or Japanese restaurant (target),Mt Fuji Hibachi and Sushi,,601 N Grant St,Denver,80203,(303) 860-8088,http://mtfujihibachisushi.shop/,japanese_restaurant,0.99,,39.72584,-104.98404
+1 Sushi or Japanese restaurant (target),Nohana Japanese Restaurant,,2301 E Colfax Ave,Denver,80206,(303) 355-2777,,japanese_restaurant,0.77,Same address as Okinawa Japanese Cuisine (may be a renamed or closed listing),39.74014,-104.95955
+1 Sushi or Japanese restaurant (target),Nozomi,,4100 Tejon St,Denver,80211,(303) 954-9166,http://nozomisushidenver.com,sushi_restaurant,0.99,,39.77305,-105.01086
+1 Sushi or Japanese restaurant (target),Obento,,709 16th St,Denver,80202,(720) 974-1777,https://obentodenver.com/,japanese_restaurant,0.99,,39.74546,-104.99232
+1 Sushi or Japanese restaurant (target),Okinawa Japanese Cuisine,,2301 E Colfax Ave,Denver,80206,(303) 322-8886,https://www.okinawasushitogo.com/,japanese_restaurant,0.98,Same address as Nohana Japanese Restaurant,39.74013,-104.95962
+1 Sushi or Japanese restaurant (target),Okinawa Sushi,,3927 Tennyson St,Denver,80212,(303) 727-8888,http://www.okinawasushitennyson.com/,sushi_restaurant,0.98,,39.77167,-105.04417
+1 Sushi or Japanese restaurant (target),One Two Three Sushi,,"2630 W 38th, Unit B",Denver,80211,(303) 433-4405,https://leeverslocavore.com/restaurants/,sushi_restaurant,0.96,,39.76904,-105.01979
+1 Sushi or Japanese restaurant (target),Opal Restaurant & Lounge,,100 E 9th Ave,Denver,80203,(303) 861-7999,http://www.opalrestaurant.com,sushi_restaurant,0.78,,39.73032,-104.98577
+1 Sushi or Japanese restaurant (target),Osaka Sushi,,3940 E Exposition Ave,Denver,80209,(303) 698-9919,https://osakasushi1.com,sushi_restaurant,0.99,,39.70362,-104.94158
+1 Sushi or Japanese restaurant (target),OTOTO,,1501 S Pearl St,Denver,80210,(303) 942-1416,http://www.ototoden.com/,japanese_restaurant,0.99,,39.68929,-104.98050
+1 Sushi or Japanese restaurant (target),Park Hill Sushi,,4900 E Colfax Ave Unit A,Denver,80220,(303) 953-9581,http://www.parkhillsushico.com,sushi_restaurant,0.92,,39.73991,-104.93009
+1 Sushi or Japanese restaurant (target),Rocky Yama Sushi,,801 Santa Fe Dr,Denver,80204,(303) 954-9562,http://www.Rockyyamasushi.com/,sushi_restaurant,0.99,,39.72916,-104.99871
+1 Sushi or Japanese restaurant (target),Ronin Congress Park,,1160 Madison St,Denver,80206,(720) 216-0190,https://ronincongresspark.com,sushi_restaurant,0.92,Same address as Bamboo Sushi (may be a renamed or closed listing),39.73478,-104.94586
+1 Sushi or Japanese restaurant (target),Sakura House,,1255 19th St,Denver,80202,(303) 292-2323,http://sakurasquare.com/,japanese_restaurant,0.99,,39.75218,-104.99311
+1 Sushi or Japanese restaurant (target),Sankai Sushi,,4906 Tower Rd,Denver,80249,,,sushi_restaurant,0.77,,39.78612,-104.77181
+1 Sushi or Japanese restaurant (target),Sawara,,1699 S Colorado Blvd  Unit D,Denver,80222,(720) 379-5819,https://thesawara.com,japanese_restaurant,0.94,,39.68590,-104.94132
+1 Sushi or Japanese restaurant (target),Sonoda's Downtown,,1620 Market St,Denver,80202,(303) 595-9500,http://www.sonodassushi.com/,sushi_restaurant,0.92,,39.74997,-104.99798
+1 Sushi or Japanese restaurant (target),Sonoda's Sushi,,550 Broadway,Denver,80203,,,sushi_restaurant,0.77,,39.72530,-104.98693
+1 Sushi or Japanese restaurant (target),Sushi 37,,2817 E Third Ave,Denver,80206,(720) 739-9999,,sushi_restaurant,0.77,,39.72128,-104.95427
+1 Sushi or Japanese restaurant (target),Sushi Bay,,3877 Tennyson St #2107,Denver,80212,(303) 477-5489,http://www.denversushibay.com,sushi_restaurant,0.99,,39.77064,-105.04412
+1 Sushi or Japanese restaurant (target),Sushi Bay 17,,1728 E 17th Ave,Denver,80218,(303) 321-1805,http://www.sushibay17.com/,sushi_restaurant,0.99,,39.74310,-104.96650
+1 Sushi or Japanese restaurant (target),Sushi Boat,,3460 S Locust St,Denver,80222,(303) 757-3181,http://www.sushitraindenver.com,sushi_restaurant,0.77,Same address as Sushi Train (may be a renamed or closed listing),39.65405,-104.91510
+1 Sushi or Japanese restaurant (target),Sushi by SYC,,1573 S Colorado Blvd,Denver,80222,(720) 780-9999,http://www.sushibysyc.com/,sushi_restaurant,0.97,,39.68826,-104.94127
+1 Sushi or Japanese restaurant (target),Sushi Den,Den Deli,1487 S Pearl St,Denver,80210,(303) 777-0826,http://www.sushiden.net/,sushi_restaurant,0.99,,39.68958,-104.98064
+1 Sushi or Japanese restaurant (target),Sushi Hai,Origami Den,3600 W 32nd Ave,Denver,80211,(720) 855-0888,http://www.sushihai.com/haibar.shtml,sushi_restaurant,0.99,,39.76195,-105.03480
+1 Sushi or Japanese restaurant (target),Sushi Han,,1512 Larimer St Unit 20R,Denver,80202,(303) 820-3331,,sushi_restaurant,0.77,Same address as Komotodo Sushi Burrito (may be a renamed or closed listing),39.74832,-104.99784
+1 Sushi or Japanese restaurant (target),Sushi Harbor,,4136 E 8th Ave,Denver,80220,(303) 333-6888,http://www.sushiharbordenver.com,sushi_restaurant,0.98,,39.72915,-104.93861
+1 Sushi or Japanese restaurant (target),Sushi Ronin,,2930 Umatilla St Ste 100,Denver,80211,(303) 955-8741,https://sushironindenver.com,sushi_restaurant,0.95,,39.75910,-105.01144
+1 Sushi or Japanese restaurant (target),Sushi Sasa,,2401 15th St  Ste 80,Denver,80202,,https://www.sushisasa.com,sushi_restaurant,0.99,,39.75691,-105.00920
+1 Sushi or Japanese restaurant (target),Sushi Train,,3460 S Locust St,Denver,80222,(303) 756-0708,http://www.sushitraindenver.com/,sushi_restaurant,0.99,Same address as Sushi Boat,39.65407,-104.91517
+1 Sushi or Japanese restaurant (target),Sushi-Rama Belleview,,4960 S Newport St,Denver,80237,(720) 667-1195,https://sushi-rama.com/sushi-restaurants/sushi-dtc,sushi_restaurant,0.92,,39.62467,-104.90680
+1 Sushi or Japanese restaurant (target),Sushi-rama Rino,,2615 Larimer St,Denver,80205,(720) 476-4643,https://sushi-rama.com/sushi-restaurants/sushi-rino,sushi_restaurant,0.96,,39.75899,-104.98503
+1 Sushi or Japanese restaurant (target),Tai Tai Japanese,,5078 E Hampden Ave,Denver,80222,(720) 287-4321,http://taitaijapanese.com/,sushi_restaurant,0.98,,39.65279,-104.92810
+1 Sushi or Japanese restaurant (target),Taki Sushi,,420 E Bayaud Ave,Denver,80209,(303) 282-0111,https://takisushi.com/,sushi_restaurant,0.99,,39.71462,-104.98220
+1 Sushi or Japanese restaurant (target),Taki's Japanese,,341 E Colfax Ave,Denver,80203,(303) 832-8440,,japanese_restaurant,0.77,,39.74017,-104.98256
+1 Sushi or Japanese restaurant (target),Tatsu Izakaya,,2022 S University Blvd,Denver,80210,(303) 777-8388,https://www.tatsuizakaya.com,japanese_restaurant,0.99,,39.67953,-104.95906
+1 Sushi or Japanese restaurant (target),Tazu Sushi & Asian Cuisine,,300 Fillmore St,Denver,80206,(303) 320-1672,http://www.denver-sushi.net,sushi_restaurant,0.92,,39.72109,-104.95314
+1 Sushi or Japanese restaurant (target),Temaki Den,,3350 Brighton Blvd,Denver,80216,(303) 200-0530,http://www.temakiden.com/,sushi_restaurant,0.99,,39.76870,-104.97965
+1 Sushi or Japanese restaurant (target),Tenya,,3901 Tennyson St,Denver,80212,(720) 535-7253,http://www.tenyadenver.com,japanese_restaurant,0.92,,39.77125,-105.04418
+1 Sushi or Japanese restaurant (target),Thai Chili & Sushi,,16221 E 40th Ave,Denver,80239,(720) 519-1161,http://www.panguco.com/,sushi_restaurant,0.92,,39.77345,-104.79870
+1 Sushi or Japanese restaurant (target),Toki Ramen & Sushi,,1390 S Colorado Blvd #120,Denver,80222,(720) 749-4055,,japanese_restaurant,0.91,,39.69140,-104.94036
+1 Sushi or Japanese restaurant (target),Tokio,,2907 Huron St #103,Denver,80202,(720) 639-2911,http://www.mytokio.com/,japanese_restaurant,0.99,,39.75851,-104.99745
+1 Sushi or Japanese restaurant (target),Ukiyo,,1317 14th St Ste 0,Denver,80202,(720) 949-1345,https://ukiyoomakase.com/,sushi_restaurant,0.99,,39.74773,-105.00002
+1 Sushi or Japanese restaurant (target),Umami Sushi,,1468 S Cherokee St,Denver,80223,,,sushi_restaurant,0.77,,39.68993,-104.99075
+1 Sushi or Japanese restaurant (target),Uoki Japanese Restaurant,,701 E 6th Ave,Denver,80203,(303) 837-4380,http://uokirestaurant.com,sushi_restaurant,0.92,Same address as Fontana Sushi (may be a renamed or closed listing),39.72578,-104.97851
+1 Sushi or Japanese restaurant (target),Up market sushi,,801 16th St Mall,Denver,80202,(615) 429-5062,,sushi_restaurant,0.83,,39.74603,-104.99305
+1 Sushi or Japanese restaurant (target),Wellness Sushi,,2504 E Colfax Ave,Denver,80206,(720) 306-4989,http://www.wellnesssushi.com/,sushi_restaurant,0.99,,39.74006,-104.95723
+1 Sushi or Japanese restaurant (target),Wellness Sushi,,,Denver,80204,(720) 306-4989,https://www.wellnesssushi.com,sushi_restaurant,0.77,,39.73112,-104.99044
+1 Sushi or Japanese restaurant (target),Yoshi sushi,King Sushi,810 Vallejo St,Denver,80204,(929) 421-2544,,sushi_restaurant,0.92,Same address as Kyute Kitchen,39.72972,-105.01265
+1 Sushi or Japanese restaurant (target),Zen Restaurant,,9955 E Hampden Ave Ste 10,Denver,80231,(303) 751-3571,http://www.zencenterofdenver.org,japanese_restaurant,0.96,,39.65362,-104.87247
+1 Sushi or Japanese restaurant (target),Lamaiya Japanese kitchen,,2045 Sheridan Blvd E,Edgewater,80214,(720) 588-8912,http://www.lamaiyadenver.com/,japanese_restaurant,0.91,,39.74855,-105.05370
+1 Sushi or Japanese restaurant (target),Roll It Up Sushi,,5469 W 20th Ave,Edgewater,80214,,,sushi_restaurant,0.77,,39.74932,-105.05692
+1 Sushi or Japanese restaurant (target),Shiso Sushi & Oyster Bar,,2255 Sheridan Blvd,Edgewater,80214,(303) 462-0873,https://grubhub.com/restaurant/Shiso-Sushi-&-Oyster-Bar-2255-Sheridan-Blvd-Edgewater/291042,sushi_restaurant,0.99,,39.75054,-105.05359
+1 Sushi or Japanese restaurant (target),Aki Japanese Cuisine,,3484 S Broadway,Englewood,80113,(303) 781-2922,http://akisushi8.com/,sushi_restaurant,0.95,,39.65349,-104.98710
+1 Sushi or Japanese restaurant (target),Miss Yamasaki's Sushi Bar,,7340 S Clinton St Unit B,Englewood,80112,(720) 319-8888,http://www.missyamasakissushibar.com,sushi_restaurant,0.92,,39.58299,-104.87646
+1 Sushi or Japanese restaurant (target),Sakura Sushi,,10111 Inverness Main St,Englewood,80112,(303) 593-2055,https://www.sakurasushienglewood.com/,sushi_restaurant,0.86,,39.57961,-104.87110
+1 Sushi or Japanese restaurant (target),Sunrise 9,,3712 S Broadway,Englewood,80113,(303) 781-2637,,japanese_restaurant,0.76,Same address as Tokayosushi&Ramen (may be a renamed or closed listing),39.64910,-104.98752
+1 Sushi or Japanese restaurant (target),Tokayosushi&Ramen,,3712 S Broadway,Englewood,80113,(303) 781-5576,https://tokayosushi.com/,japanese_restaurant,0.92,Same address as Sunrise 9,39.64926,-104.98736
+1 Sushi or Japanese restaurant (target),Sapporo Sushi,,2930 Arapaho Rd,Erie,80516,,,sushi_restaurant,0.77,,40.01481,-105.10191
+1 Sushi or Japanese restaurant (target),Hana Matsuri Omakase,,658 S Colorado Blvd,Glendale,80246,(303) 600-8477,http://www.hanamatsuridenver.com/,sushi_restaurant,0.99,,39.70544,-104.93871
+1 Sushi or Japanese restaurant (target),Okinawa Sushi,,1301 Washington Ave,Golden,80401,(303) 404-2800,http://www.okinawagolden.com/,sushi_restaurant,0.99,,39.75468,-105.22020
+1 Sushi or Japanese restaurant (target),Sushi Uokura,,815 Nile Ct,Golden,80401,(303) 278-8000,http://www.sushiuokura.com/,sushi_restaurant,0.99,,39.72953,-105.17805
+1 Sushi or Japanese restaurant (target),ASA Sushi,,5302 DTC Blvd #100,Greenwood Village,80111,(720) 242-8349,https://asasushico.com/,sushi_restaurant,0.99,Same address as Sawara Sushi Express,39.61944,-104.88878
+1 Sushi or Japanese restaurant (target),Bara Sushi & Grill,,8000 E Belleview Ave Ste D50,Greenwood Village,80111,(720) 489-5509,,sushi_restaurant,0.90,,39.62364,-104.89719
+1 Sushi or Japanese restaurant (target),Enso Sushi & Grill,,8000 E Belleview Ave D50,Greenwood Village,80111,(303) 955-0868,https://www.enso1gw.com/,sushi_restaurant,1.00,,39.62256,-104.89576
+1 Sushi or Japanese restaurant (target),Fuji Hibachi and Sushi Restaurant,,9632 E Arapahoe Rd,Greenwood Village,80112,(857) 858-2962,https://www.fujirestauranthibachi.com,japanese_restaurant,0.92,,39.59360,-104.87832
+1 Sushi or Japanese restaurant (target),Greenwood Village Sushi,,6575 Greenwood Plaza Blvd,Greenwood Village,80111,,,sushi_restaurant,0.55,Same address as Sushi Mune (may be a renamed or closed listing),39.59732,-104.89578
+1 Sushi or Japanese restaurant (target),Hapa Sushi Grill and Sake Bar,,5380 Greenwood Plaza Blvd #101,Greenwood Village,80111,(303) 267-8744,https://hapasushi.com/,sushi_restaurant,0.99,,39.61902,-104.89991
+1 Sushi or Japanese restaurant (target),Menya Sushi Bar,,5910 S University Blvd,Greenwood Village,80121,(303) 798-1111,http://www.menyasushibar.com/,sushi_restaurant,0.98,,39.60845,-104.95780
+1 Sushi or Japanese restaurant (target),Sushi Katsu,,9555 E Arapahoe Rd,Greenwood Village,80112,(303) 790-8822,http://www.denver-sushi.com,sushi_restaurant,0.99,Same address as Sushi Wave,39.59553,-104.87802
+1 Sushi or Japanese restaurant (target),Sushi Moon,,6585 Greenwood Plaza Blvd,Greenwood Village,80111,(303) 741-0073,https://cosushico.com,sushi_restaurant,0.77,,39.59726,-104.89637
+1 Sushi or Japanese restaurant (target),Sushi Mune,,6575 Greenwood Plaza Blvd,Greenwood Village,80111,,https://menyacolorado.com,sushi_restaurant,0.55,Same address as Greenwood Village Sushi,39.59732,-104.89578
+1 Sushi or Japanese restaurant (target),Sushi Wave,,9555 E Arapahoe Rd,Greenwood Village,80112,,,sushi_restaurant,0.77,Same address as Sushi Katsu (may be a renamed or closed listing),39.59612,-104.87784
+1 Sushi or Japanese restaurant (target),Sushi Mango,,9579 S University Blvd  Unit 150,Highlands Ranch,80126,(720) 348-0773,http://sushi-mango.com,japanese_restaurant,0.99,,39.54255,-104.94018
+1 Sushi or Japanese restaurant (target),Uni Sushi,,3982 Red Cedar Dr Ste A,Highlands Ranch,80126,,,sushi_restaurant,0.77,,39.52591,-104.94202
+1 Sushi or Japanese restaurant (target),Hokkaido Sushi,,2770 Arapahoe Rd #112,Lafayette,80026,(720) 372-7033,http://Hokkaidosushico.com/,sushi_restaurant,0.97,,40.01374,-105.13284
+1 Sushi or Japanese restaurant (target),Kenny Lou's Sushi,,400 W South Boulder Rd  Ste 2200,Lafayette,80026,(303) 926-1676,http://www.buttonrockbakery.com,sushi_restaurant,0.75,,39.98578,-105.09507
+1 Sushi or Japanese restaurant (target),Sushi Aji Lafayette,,489 US-287 Ste 100,Lafayette,80026,(303) 665-9242,http://www.sushiajilafayette.com/,sushi_restaurant,0.95,,40.00182,-105.10390
+1 Sushi or Japanese restaurant (target),Sushi Mara,,1381 Forest Park Cir,Lafayette,80026,(303) 665-0370,http://www.restauranteur.com/sushimara,sushi_restaurant,0.92,,40.01417,-105.12969
+1 Sushi or Japanese restaurant (target),Temaki Tornado,,300 E Geneseo St,Lafayette,80026,,,sushi_restaurant,0.77,,39.99947,-105.08493
+1 Sushi or Japanese restaurant (target),Eeny Meeny Sushi Roll,,3650 S Wadsworth Blvd,Lakewood,80235,(303) 988-0870,https://www.eenymeenysushiroll.com/,sushi_restaurant,0.99,,39.64915,-105.08070
+1 Sushi or Japanese restaurant (target),Ghin Asian Blend & Sushi,,220 Union Blvd,Lakewood,80228,(303) 914-9999,http://tuktukrocks.com,sushi_restaurant,0.92,,39.71867,-105.13204
+1 Sushi or Japanese restaurant (target),Hana Matsuri Sushi,,150 S Union Blvd #103,Lakewood,80228,(303) 284-1278,http://WWW.HMSUSHIANDSTONE.COM/,sushi_restaurant,0.99,,39.71377,-105.13304
+1 Sushi or Japanese restaurant (target),Kazoku Sushi,,10665 W Colfax Ave,Lakewood,80215,(303) 232-1000,http://kazokusushicolorado.com/,sushi_restaurant,0.99,,39.74099,-105.11794
+1 Sushi or Japanese restaurant (target),Mark Sushi,,"14500 West Colfax Avenue until#542, Entrance number 5",Lakewood,80401,(720) 403-1294,https://www.marksushi.com/,sushi_restaurant,0.92,,39.73083,-105.16168
+1 Sushi or Japanese restaurant (target),Orion Sushi,,11068 W Jewell Ave c9,Lakewood,80232,(303) 997-5715,https://orionsushitogo.com/,sushi_restaurant,0.99,,39.68083,-105.12155
+1 Sushi or Japanese restaurant (target),Purple Ginger Asian Fusion,,2610 Youngfield St,Lakewood,80215,(303) 237-1133,http://www.purplegingerasian.com/,sushi_restaurant,0.92,,39.75421,-105.14210
+1 Sushi or Japanese restaurant (target),Sushi Katsu,,1862 S Wadsworth Blvd,Lakewood,80232,(720) 638-0879,http://www.sushikatsudenver.com,sushi_restaurant,0.99,,39.68356,-105.07996
+1 Sushi or Japanese restaurant (target),Wasabi,,433 S Teller St,Lakewood,80226,(303) 935-8888,http://www.wasabicolorado.com,sushi_restaurant,0.99,,39.70847,-105.07706
+1 Sushi or Japanese restaurant (target),Fontana Sushi,,8601 W Cross Dr,Littleton,80123,(303) 933-6788,http://littletonfontanasushi.com,sushi_restaurant,0.99,,39.61583,-105.09362
+1 Sushi or Japanese restaurant (target),Fujiyama Sushi & Hibachi,,1100 Sgt Jon Stiles Dr,Littleton,80129,(303) 470-1888,http://www.fujiyamaco.com/,japanese_restaurant,0.99,,39.54896,-105.00187
+1 Sushi or Japanese restaurant (target),Iwayama Sushi,,5500 S Simms St,Littleton,80127,(303) 948-1199,http://www.iwayamasushi.com/,sushi_restaurant,0.98,,39.61491,-105.12776
+1 Sushi or Japanese restaurant (target),JP Nori Sushi and Asian Cuisine,,5302 S Federal Cir,Littleton,80123,(720) 283-1818,https://jpnori1.com/,sushi_restaurant,0.99,,39.61948,-105.02845
+1 Sushi or Japanese restaurant (target),Makizushico,,5950 S Platte Canyon Rd D23,Littleton,80123,(720) 739-7777,https://www.makizushico.com,sushi_restaurant,0.99,,39.60930,-105.03652
+1 Sushi or Japanese restaurant (target),Mr. Sushi,,8055 W Bowles Ave,Littleton,80123,(720) 922-9385,http://mrsushirestaurant.com,sushi_restaurant,0.92,,39.61118,-105.08740
+1 Sushi or Japanese restaurant (target),Ninja Sushi,,7923 S Broadway,Littleton,80122,(720) 807-9666,https://ninjasushilittleton.com/,sushi_restaurant,1.00,,39.57215,-104.99079
+1 Sushi or Japanese restaurant (target),Sakura Hibachi & Sushi,,7600 W Quincy Ave,Littleton,80123,(720) 463-8146,https://goo.gl/f5Nlya,sushi_restaurant,0.92,,39.63874,-105.08237
+1 Sushi or Japanese restaurant (target),Sawa Sushi,,7470 S Pierce St,Littleton,80128,(720) 922-0123,https://sawasushitogo.com/,sushi_restaurant,0.99,,39.58143,-105.07234
+1 Sushi or Japanese restaurant (target),Sushi Basho,,2700 W Bowles Ave,Littleton,80120,(303) 730-9999,https://www.sushibashoco.com,sushi_restaurant,0.99,,39.61280,-105.02057
+1 Sushi or Japanese restaurant (target),Edo Higan Sushi & Stone,,8439 Park Meadows Center Dr I - 550,Lone Tree,80124,(303) 662-8366,http://edohigansushi.com/,japanese_restaurant,0.95,,39.56176,-104.87874
+1 Sushi or Japanese restaurant (target),Ichiban Japanese Buffet,,9271 Park Meadows Dr,Lone Tree,80124,(303) 799-9888,http://Www.ichibanbuffetco.com/,sushi_restaurant,0.92,,39.55517,-104.88143
+1 Sushi or Japanese restaurant (target),Joy Sushi,,7600 Park Meadows Dr #1000,Lone Tree,80124,(303) 792-3772,http://www.joysushilonetree.com/,sushi_restaurant,0.99,,39.56207,-104.89896
+1 Sushi or Japanese restaurant (target),Moonga Sushi,,9231 E Lincoln Ave,Lone Tree,80124,(303) 706-9999,http://Moongasushi.com/,sushi_restaurant,0.99,,39.53723,-104.88232
+1 Sushi or Japanese restaurant (target),Sushi-Rama Lone Tree/Osaka Ramen,,10012 Commons St,Lone Tree,80124,(303) 537-5250,http://sushi-rama.com/sushi-restaurants/sushi-rama-lone-tree,sushi_restaurant,0.77,,39.53454,-104.88075
+1 Sushi or Japanese restaurant (target),Bowl Izakaya,,1232 S Hover St,Longmont,80501,(303) 834-9158,,japanese_restaurant,0.96,Same address as Teriyaki Madness (may be a renamed or closed listing),40.14741,-105.12968
+1 Sushi or Japanese restaurant (target),Fuku Sushi,,2315 Clover Basin Dr,Longmont,80503,(303) 678-0553,,sushi_restaurant,0.97,Same address as Sushi Cafe,40.14373,-105.13208
+1 Sushi or Japanese restaurant (target),Sachi Sushi,,7980 Niwot Rd Market,Longmont,80503,(303) 652-0238,http://www.sachiniwot.co/,sushi_restaurant,0.93,,40.10101,-105.16725
+1 Sushi or Japanese restaurant (target),Sakura Japanese Cuisine,,600 S Airport Rd Bldg B Ste F,Longmont,80503,(303) 485-9282,http://www.sakuralongmont.com/,japanese_restaurant,0.99,,40.15214,-105.15296
+1 Sushi or Japanese restaurant (target),Sumo Sushi & Grill,,225 Ken Pratt Blvd #140,Longmont,80501,(303) 684-8866,https://sumocolorado.com/,sushi_restaurant,0.99,,40.15197,-105.09688
+1 Sushi or Japanese restaurant (target),Sushi Box,,1844 Hover St,Longmont,80501,(303) 772-2995,http://www.sushiboxlongmont.com/order,sushi_restaurant,0.99,,40.19189,-105.13039
+1 Sushi or Japanese restaurant (target),Sushi Cafe,,2315 Clover Basin Dr,Longmont,80503,(303) 651-6181,,sushi_restaurant,0.50,Same address as Fuku Sushi (may be a renamed or closed listing),40.14378,-105.13198
+1 Sushi or Japanese restaurant (target),Sushi Hana Longmont,,2065 Main St,Longmont,80501,(303) 485-1055,http://www.asushihana.com/,sushi_restaurant,0.96,,40.19539,-105.10268
+1 Sushi or Japanese restaurant (target),Hana Japanese Bistro,,1148 W Dillon Rd,Louisville,80027,(720) 328-8826,http://www.hanajpnbistro.com/,japanese_restaurant,0.95,Same address as Kyashii Sushi Japanese Restaurant,39.96114,-105.16710
+1 Sushi or Japanese restaurant (target),Kyashii Sushi Japanese Restaurant,,1148 W Dillon Rd Ste 6,Louisville,80027,(303) 604-6107,http://www.hanajpnbistro.com,sushi_restaurant,0.77,Same address as Hana Japanese Bistro (may be a renamed or closed listing),39.96098,-105.16716
+1 Sushi or Japanese restaurant (target),Mr. Sake Sushi & Grill,,1387 E South Boulder Rd Unit G,Louisville,80027,(303) 604-9999,http://www.mrsakesushigrill.com/,sushi_restaurant,0.93,,39.98736,-105.12358
+1 Sushi or Japanese restaurant (target),MtFuji at Louisville Colorado,,269 McCaslin Blvd,Louisville,80027,(720) 890-0999,https://www.louisvillemtfuji.com/,japanese_restaurant,1.00,,39.96775,-105.16413
+1 Sushi or Japanese restaurant (target),Shin Yuu Izakaya,,917 Front St Ste 100,Louisville,80027,(303) 661-3009,http://www.shinyuuizayaka.com/,japanese_restaurant,0.99,Same address as Sushi Yoshi,39.97915,-105.13094
+1 Sushi or Japanese restaurant (target),Sushi Yoshi,,917 Front St #100,Louisville,80027,(720) 304-0300,http://www.sushiyoshiboulder.com,sushi_restaurant,0.95,Same address as Shin Yuu Izakaya (may be a renamed or closed listing),39.97916,-105.13112
+1 Sushi or Japanese restaurant (target),Okinawa Sushi,,11985 Washington St,Northglenn,80233,(303) 920-8880,http://www.okinawanorthglenn.com/,sushi_restaurant,0.97,,39.91349,-104.97821
+1 Sushi or Japanese restaurant (target),Junz,,11211 Dransfeldt Rd #100,Parker,80134,(720) 851-1005,http://www.junzparker.com/,japanese_restaurant,1.00,,39.51260,-104.77045
+1 Sushi or Japanese restaurant (target),Kimono Sushi,,10981 S Parker Rd,Parker,80134,(303) 840-3940,http://dottospiesandfries.com,sushi_restaurant,0.83,Same address as Shoyu Sushi (may be a renamed or closed listing),39.51660,-104.76741
+1 Sushi or Japanese restaurant (target),Kurosawa Asian Bistro,,17002 E Mainstreet,Parker,80134,(303) 805-5985,http://www.kurosawagroup.com/,japanese_restaurant,0.98,,39.51453,-104.79168
+1 Sushi or Japanese restaurant (target),Mr. Ramen & Sushi,,9328 Jordan Rd  Ste 105,Parker,80134,(720) 519-0141,https://www.mrramenparker.com,sushi_restaurant,0.95,,39.54690,-104.79277
+1 Sushi or Japanese restaurant (target),Mt Fuji Hibachi & Sushi,,18260 E Lincoln Ave,Parker,80134,(720) 851-8886,http://www.mtfujiparker.com/,japanese_restaurant,0.99,,39.53537,-104.77733
+1 Sushi or Japanese restaurant (target),Shoyu Sushi,,10981 S Parker Rd,Parker,80134,(303) 805-2188,https://www.shoyuparker.com/,sushi_restaurant,0.98,Same address as Kimono Sushi,39.51678,-104.76739
+1 Sushi or Japanese restaurant (target),SuChine Restaurant,,19751 E Main St,Parker,80138,(720) 851-8559,https://www.suchineparker.com/?utm_source=bing&utm_medium=websiteurl&utm_campaign=search,sushi_restaurant,0.97,,39.51858,-104.76042
+1 Sushi or Japanese restaurant (target),Yutaka Japanese Bistro,,11411 S Twenty Mile Rd,Parker,80134,(303) 841-8831,http://www.yutakaparker.com,japanese_restaurant,0.97,,39.50994,-104.76848
+1 Sushi or Japanese restaurant (target),Misaki at Superior,,402 Marshall Rd,Superior,80027,(720) 277-8600,http://www.misakiatsuperior.com/,japanese_restaurant,0.99,,39.95645,-105.17068
+1 Sushi or Japanese restaurant (target),Sushi Yama,,1627 E Colton Rd.,Superior,80027,(303) 494-0199,http://www.sushiyamaco.com,sushi_restaurant,0.77,,39.92963,-105.14978
+1 Sushi or Japanese restaurant (target),Chubby Fish Sushi,,10048 Grant St,Thornton,80229,(720) 907-8888,https://www.chubbyfishsushi.com/,sushi_restaurant,0.99,Same address as Sumo Sushi and Grill,39.87832,-104.98317
+1 Sushi or Japanese restaurant (target),Love Sushi,,9740 Grant St Ste 105,Thornton,80229,(720) 818-9888,https://www.lovesushico.com/,sushi_restaurant,0.82,,39.87322,-104.98182
+1 Sushi or Japanese restaurant (target),Sachi Sushi,,13801 Grant St Unit 570,Thornton,80023,(720) 758-7817,https://sachisushidenver.com/,sushi_restaurant,0.99,,39.94772,-104.98698
+1 Sushi or Japanese restaurant (target),Sumo Sushi and Grill,,10048 Grant St,Thornton,80229,(303) 954-9833,http://sumocolorado.com,sushi_restaurant,0.92,Same address as Chubby Fish Sushi (may be a renamed or closed listing),39.87825,-104.98322
+1 Sushi or Japanese restaurant (target),Sushi Tokoro,,3925 E 120th Ave Ste A,Thornton,80233,(720) 872-1628,https://www.sushitokoroaz.com,sushi_restaurant,0.92,Same address as Yonsei (may be a renamed or closed listing),39.91555,-104.94097
+1 Sushi or Japanese restaurant (target),Yonsei,,3925 E 120th Ave,Thornton,80233,(303) 451-6869,http://www.yonseisushi.com/,sushi_restaurant,0.99,Same address as Sushi Tokoro,39.91553,-104.94118
+1 Sushi or Japanese restaurant (target),Hana Matsuri Sushi,,2821 W 120th Ave,Westminster,80023,(303) 404-9888,http://www.hanamatsurisushi.com/,sushi_restaurant,0.99,,39.91481,-105.02171
+1 Sushi or Japanese restaurant (target),Happy Sumo,,14647 Delaware St,Westminster,80023,(303) 920-4400,http://www.happysumosushi.com,sushi_restaurant,1.00,,39.96154,-104.99174
+1 Sushi or Japanese restaurant (target),Hibachi Steak House and Sushi,,10633 Westminster Blvd,Westminster,80020,(720) 887-3402,http://mtfujihibachi.net,sushi_restaurant,0.92,Same address as Mt. Fuji (may be a renamed or closed listing),39.88931,-105.06992
+1 Sushi or Japanese restaurant (target),I Love Sushi and Poke,,9014 W 88th Ave,Westminster,80005,(303) 420-0495,https://ilovesushi4u.wixsite.com/home,sushi_restaurant,0.96,,39.85584,-105.09849
+1 Sushi or Japanese restaurant (target),Matsumotto Sushi & Grill,,1975 W 120th Ave Unit 600,Westminster,80234,(720) 398-8058,http://www.matsumottosushi.com/,sushi_restaurant,0.99,,39.91543,-105.01027
+1 Sushi or Japanese restaurant (target),Mt Fuji Hibachi,,14643 Orchard Pkwy,Westminster,80023,(720) 887-1188,http://www.mtfujihibachico.com,japanese_restaurant,0.99,,39.96172,-104.99393
+1 Sushi or Japanese restaurant (target),Mt. Fuji,,10633 Westminster Blvd,Westminster,80020,(720) 887-1188,http://mtfujihibachi.net,sushi_restaurant,0.92,Same address as Hibachi Steak House and Sushi,39.88930,-105.06991
+1 Sushi or Japanese restaurant (target),Sakana,,7520 Sheridan Blvd,Westminster,80003,(303) 429-6646,http://www.sakanasushiramen.com/,japanese_restaurant,0.99,,39.83301,-105.05285
+1 Sushi or Japanese restaurant (target),Sushi North,,12010 Melody Dr,Westminster,80234,(303) 452-0202,http://www.sushinorth.net/,sushi_restaurant,0.98,,39.91473,-104.99376
+1 Sushi or Japanese restaurant (target),Sushi Yume,,10350 Federal Blvd,Westminster,80260,(303) 439-7111,http://www.sushiyume.com/,sushi_restaurant,0.93,Same address as Yummy Hot Pot,39.88424,-105.02292
+1 Sushi or Japanese restaurant (target),Taru Sushi & Grill,,5140 W 120th Ave,Westminster,80020,(303) 460-8868,http://tarusushi.com/,sushi_restaurant,0.79,,39.91269,-105.04912
+1 Sushi or Japanese restaurant (target),Tokyo House,,3013 W 104th Ave #100,Westminster,80031,(303) 524-9568,http://www.tokyohouseorder.com/,japanese_restaurant,0.99,,39.88552,-105.02599
+1 Sushi or Japanese restaurant (target),Sushi Moment,,3300 Youngfield St Ste 7a,Wheat Ridge,80033,(720) 970-9988,http://www.sushimomentonline.com/,sushi_restaurant,0.97,,39.76378,-105.14023
+2 Ramen or noodle shop,303 Ramen,,8025 Sheridan Blvd,Arvada,80003,(303) 426-0232,https://303ramen.com/,japanese_restaurant,1.00,Same address as Sushi YaYa,39.84341,-105.05399
+2 Ramen or noodle shop,303 Ramen,,5725 Yukon St,Arvada,80002,(303) 940-3866,https://303ramen.com/,japanese_restaurant,0.95,,39.80164,-105.08275
+2 Ramen or noodle shop,Asuka Ramen Poke - ARVADA,,6156 Simms St Unit B,Arvada,80004,(303) 362-0332,http://www.AsukaDTC.com/,japanese_restaurant,0.92,,39.80862,-105.13025
+2 Ramen or noodle shop,Sasuke Ramen,,7705 Wadsworth Blvd,Arvada,80003,(720) 696-7831,https://arvadasasukeramen.com,japanese_restaurant,0.99,,39.83555,-105.08268
+2 Ramen or noodle shop,Asuka Ramen & Poke,,5580 S Parker Rd,Aurora,80015,,,japanese_restaurant,0.77,,39.61601,-104.81410
+2 Ramen or noodle shop,Fuyu Ramen,,6180 S Gun Club Rd,Aurora,80016,(303) 993-5986,http://www.fuyuramenco.com/,japanese_restaurant,0.99,,39.60347,-104.71581
+2 Ramen or noodle shop,Katsu Ramen,,1930 S Havana St #4,Aurora,80014,(303) 751-2222,http://www.ramendenver.com/,japanese_restaurant,0.99,,39.68157,-104.86508
+2 Ramen or noodle shop,Menya On Havana,Menya Aurora,2222 S Havana St  Unit A2,Aurora,80014,(720) 879-0611,https://mochinutco.com,japanese_restaurant,0.95,Same address as Sushi Katsu (may be a renamed or closed listing),39.67617,-104.86501
+2 Ramen or noodle shop,Jing Ramen,,1650 28th St,Boulder,80301,(303) 444-0255,http://jingramen.com/,japanese_restaurant,0.95,,40.01656,-105.25776
+2 Ramen or noodle shop,Wanna Poke & Ramen,,16748 E Smoky Hill Rd #9b,Centennial,80015,(303) 693-0998,https://www.wannapokeramen.com,japanese_restaurant,1.00,,39.62526,-104.79307
+2 Ramen or noodle shop,Asuka Ramen and Poke,,3103 E Colfax Ave,Denver,80206,(720) 550-6651,http://www.AsukaDTC.com/,japanese_restaurant,0.99,,39.74025,-104.95107
+2 Ramen or noodle shop,Corner Ramen & Poke,,1629 Bruce Randolph Ave,Denver,80205,(240) 377-3208,https://www.cornerramenandpoke.com/,japanese_restaurant,0.99,,39.76460,-104.96747
+2 Ramen or noodle shop,Glo Noodle House,,4450 W 38th Ave #130,Denver,80212,(303) 993-4180,http://glonoodlehouse.com/,japanese_restaurant,0.99,,39.76904,-105.04495
+2 Ramen or noodle shop,iFish+Ramen,,2200 Market St,Denver,80205,(303) 708-1255,http://www.ifishdenver.com,sushi_restaurant,0.93,Same address as Lava,39.75552,-104.99096
+2 Ramen or noodle shop,Kyoto Ramen,Kyoto Express,1617 California St,Denver,80202,(303) 623-3839,https://www.kyotoramendenver.com,japanese_restaurant,0.99,,39.74558,-104.99187
+2 Ramen or noodle shop,Menya Noodle Bar,,951 16th St Mall #104,Denver,80202,(303) 607-8888,http://www.menyacolorado.com,japanese_restaurant,1.00,,39.74716,-104.99429
+2 Ramen or noodle shop,Menya Ramen & Poke,,600 E Colfax Ave,Denver,80203,(303) 353-8497,http://menyacolorado.com/copy-of-poke-bar-reservations,japanese_restaurant,0.94,,39.73988,-104.97977
+2 Ramen or noodle shop,Menya Ramen and Poke,Menya Noodle Bar,1590 Little Raven St,Denver,80202,(720) 696-6769,http://menyacolorado.com,japanese_restaurant,0.99,,39.75468,-105.00474
+2 Ramen or noodle shop,Mizuumi Ramen,,4225 W Colfax Ave,Denver,80204,(303) 353-8158,https://www.mizuumiramendenver.com/menu,japanese_restaurant,0.98,,39.74047,-105.04201
+2 Ramen or noodle shop,Mugi Ramen and Poke,,5979 E Colfax Ave,Denver,80220,(720) 616-7129,,japanese_restaurant,0.84,,39.74034,-104.91914
+2 Ramen or noodle shop,Neko Ramen & Rice,,4030 Colorado Blvd,Denver,80216,(303) 320-5950,https://nekoramenandrice.com/menu,japanese_restaurant,0.99,,39.77356,-104.94010
+2 Ramen or noodle shop,Ninja Ramen,,,Denver,,,,japanese_restaurant,0.55,,39.75808,-104.92832
+2 Ramen or noodle shop,Ninja-Ramen,,5155 E 39th Ave,Denver,80207,,,japanese_restaurant,0.77,,39.77170,-104.92760
+2 Ramen or noodle shop,Oishii Ramen,,1645 Stout St,Denver,80202,(720) 969-2489,http://oishiiramendenver.com/,japanese_restaurant,0.92,,39.74646,-104.99242
+2 Ramen or noodle shop,Sera's Ramen Enclave,,3472 W 32nd Ave,Denver,80211,(303) 455-2858,http://denver.eater.com/2016/4/13/11420568/sera-nguyen-highland-seras-ramen-enclave,japanese_restaurant,0.99,,39.76201,-105.03403
+2 Ramen or noodle shop,Sukiya Ramen,,450 N Broadway,Denver,80203,(720) 398-9324,http://www.sukiyaramen.com/,japanese_restaurant,0.99,,39.72340,-104.98735
+2 Ramen or noodle shop,Tora Ramen,,1601 19th St,Denver,80202,(720) 512-7809,https://www.milepostzero.com,japanese_restaurant,0.87,,39.75448,-104.99660
+2 Ramen or noodle shop,Uncle,,2215 W 32nd Ave,Denver,80211,(303) 433-3263,https://www.uncleramen.com/,japanese_restaurant,0.99,,39.76214,-105.01323
+2 Ramen or noodle shop,Uncle,,95 S Pennsylvania St,Denver,80209,(720) 638-1859,http://www.uncleramen.com/,japanese_restaurant,0.99,,39.71485,-104.98168
+2 Ramen or noodle shop,Yuki Ramen,Taki Sushi 2,3434 W 32nd Ave,Denver,80211,(303) 333-8833,http://www.yukicolorado.com/,japanese_restaurant,0.99,,39.76181,-105.03309
+2 Ramen or noodle shop,Asuka Ramen and Poke,,1931 Sheridan Blvd,Edgewater,80214,(720) 949-0699,https://www.asukadtc.com,japanese_restaurant,0.98,,39.74719,-105.05546
+2 Ramen or noodle shop,Asuka Ramen and Poke,,4011 S Broadway,Englewood,80113,(303) 993-8281,http://AsukaDTC.Com/,japanese_restaurant,0.92,,39.64370,-104.98826
+2 Ramen or noodle shop,Miyako Ramen Spot,,2950 S Broadway St,Englewood,80113,(303) 658-0940,https://www.miyakoramenspot.com/,japanese_restaurant,0.99,,39.66353,-104.98731
+2 Ramen or noodle shop,Nami Ramen & Poke,,11804 E Oswego St,Englewood,80112,(303) 471-2228,http://www.namiramen.us/,japanese_restaurant,0.99,,39.53684,-104.85356
+2 Ramen or noodle shop,Sakura RAMEN,,5050 S Federal Blvd,Englewood,80110,(303) 658-0307,http://sakurasushibuffet8.com/,sushi_restaurant,0.57,,39.62604,-105.02420
+2 Ramen or noodle shop,Nosu Ramen,,700 12th St,Golden,80401,(720) 787-7988,https://www.nosuramen.com/,japanese_restaurant,0.96,,39.75585,-105.22083
+2 Ramen or noodle shop,Asuka Ramen&Poke,,5131 S Yosemite St,Greenwood Village,80111,(303) 779-3668,http://www.AsukaDTC.com/,japanese_restaurant,0.99,,39.62331,-104.88569
+2 Ramen or noodle shop,Sukiya Ramen,,7939 E Arapahoe Rd #110,Greenwood Village,80112,(720) 708-5477,http://www.ramengreenwoodvillage.com/,japanese_restaurant,0.99,,39.59607,-104.89747
+2 Ramen or noodle shop,Sukiya Ramen Park Meadows,,8433 S Park Meadows Center Dr,Lone Tree,80124,,http://www.sukiyaramen.com/,japanese_restaurant,0.97,,39.56228,-104.87748
+2 Ramen or noodle shop,Mugi Ramen and Poke,,1181 W 120th Ave,Westminster,80234,(743) 330-5816,http://mugifood.com/,japanese_restaurant,0.92,,39.91528,-104.99952
+2 Ramen or noodle shop,Volcano ramen,,14697 Delaware St,Westminster,80023,(303) 953-2013,https://www.volcanoramen.com/,japanese_restaurant,0.99,,39.96299,-104.99234
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Kokoro Restaurant,,5535 Wadsworth Blvd,Arvada,80002,(303) 432-0600,http://www.kokororestaurants.com/menu,sushi_restaurant,0.99,,39.79725,-105.07774
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",5280 Hibachi,,15200 E Colfax Ave Unit B,Aurora,80011,(720) 439-1339,http://5280hibachi.com/,japanese_restaurant,0.92,,39.73797,-104.81138
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Goku Hibachi Express,,14107 E Colfax Ave,Aurora,80011,(720) 532-1091,http://Gokuhibachiexpress.com/,japanese_restaurant,0.96,,39.74057,-104.82326
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Sugami Hibachi Express,,15434 E Mississippi Ave,Aurora,80017,(303) 745-2935,http://sugamihibachiexpressaurora.com/,japanese_restaurant,0.99,,39.69611,-104.80787
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Sushi Grab & Go,,7400 S Gartrell Rd,Aurora,80016,(720) 319-9566,,sushi_restaurant,0.77,,39.58108,-104.72165
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Teriyaki Kitchen,,1984 Nome St,Aurora,80010,(720) 536-5206,,japanese_restaurant,0.77,,39.74701,-104.85133
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Wok & Roll Teriyaki,,13001 E 17th Pl,Aurora,80045,(303) 344-0268,http://www.wokandrollteriyaki.com,japanese_restaurant,0.92,,39.74548,-104.83780
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Motomaki - Sushi Burritos & Bowls,,1600 28th St,Boulder,80301,(720) 943-2030,http://www.motomaki.com/,sushi_restaurant,0.99,,40.01585,-105.25783
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Bibi Poke,,12023 E Arapahoe Rd,Centennial,80112,(303) 200-0591,https://bibipoke.biz,sushi_restaurant,0.95,,39.59543,-104.84956
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Chicken Teriyaki,,6603 Leetsdale Dr,Denver,80224,(303) 388-1611,http://chickenteriyakidenver.com/,japanese_restaurant,0.99,,39.70280,-104.91216
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Kokoro Restaurant,,2390 S Colorado Blvd,Denver,80222,(720) 229-1228,https://kokororestaurants.com/,japanese_restaurant,0.99,,39.67348,-104.93991
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Komotodo Sushi Burrito,,1512 Larimer St,Denver,80202,(303) 534-0500,https://www.komotodo.com,sushi_restaurant,0.95,Same address as Sushi Han,39.74844,-104.99759
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Poke 303,,1660 N Lincoln St,Denver,80264,(303) 832-2998,,sushi_restaurant,0.90,,39.74291,-104.98576
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Poke Concept Sherman St,,1730 Sherman St,Denver,80203,(720) 773-9999,http://www.pokeconcept.com/,japanese_restaurant,0.89,,39.74388,-104.98437
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Sizzling Hibachi,,709 W 8th Ave,Denver,80204,(720) 749-6513,http://www.SizzlingHibachi.com/,japanese_restaurant,0.99,,39.72911,-104.99670
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Tokyo Bowl,,2337 E Evans Ave,Denver,80210,(720) 570-0720,http://tokyobowlevans.com,japanese_restaurant,0.97,,39.67862,-104.95989
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Tokyo San Bowl,,727 Colorado Blvd,Denver,80206,(303) 333-0304,,japanese_restaurant,0.77,,39.72794,-104.94115
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Wasabi Roll & Go,,2076 S University Blvd,Denver,80210,,,sushi_restaurant,0.77,,39.67868,-104.95897
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Umai Express,,3480 S Logan St,Englewood,80113,(303) 335-9244,,japanese_restaurant,0.96,,39.65350,-104.98275
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Sakura Sushi Express,,3120 Village Vista Dr,Erie,80516,(720) 353-4518,http://www.sakurasushierie.com/,sushi_restaurant,0.97,,40.00100,-105.02082
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Sawara Sushi Express,,5302 Dtc Blvd,Greenwood Village,80111,(303) 955-7592,http://thesawara.com,sushi_restaurant,0.92,Same address as ASA Sushi (may be a renamed or closed listing),39.61955,-104.88894
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Hibachi KO Broomfield,,515 Zang St,Lakewood,80228,(303) 410-0482,,japanese_restaurant,0.77,,39.72402,-105.14276
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Motomaki,,14650 W Colfax Ave,Lakewood,80401,(720) 262-9400,http://motomaki.com/,sushi_restaurant,0.97,,39.73137,-105.16374
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Soho Hibachi Express,,1990 Wadsworth Blvd #9,Lakewood,80214,(303) 234-1199,https://www.sohohibachiexpress.com,japanese_restaurant,0.99,,39.74719,-105.08048
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Tokyo Hibachi Express and Poke,,1860 S Garrison St,Lakewood,80232,(720) 666-1026,http://www.TokyoHibachiExpress.com/,japanese_restaurant,0.97,,39.68288,-105.09986
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Rice N Roll,,9350 W Cross Dr,Littleton,80123,,,japanese_restaurant,0.77,,39.61175,-105.09647
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Tokyo Teriyaki,,11455 Washington St,Northglenn,80233,(303) 254-6500,http://www.tokyoteriyakicolorado.com/,japanese_restaurant,0.99,,39.90473,-104.97874
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Hiratori Hibachi Express Ramen Yakitori,,18671 Mainstreet D,Parker,80134,(303) 524-9813,https://japaneserestaurantparker.com/,japanese_restaurant,1.00,,39.51908,-104.77137
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Sip N Slurp,,1391 E 120th Ave,Thornton,80233,(720) 573-4307,http://sipnslurptime.cloveronline.com/,japanese_restaurant,0.88,,39.91445,-104.96976
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Kyoto Teryaki,,6050 W 92nd Ave ate 200,Westminster,80031,(303) 428-4455,,japanese_restaurant,0.77,,39.86283,-105.06444
+"3 Counter service (teriyaki, hibachi express, poke, bowls)",Teriyaki Express,,5491 W 88th Ave,Westminster,80031,(303) 426-5588,,japanese_restaurant,0.77,,39.85945,-105.06059
+4 Chain or out-of-state group,Tokyo Joe's,,8770 Wadsworth Blvd,Arvada,80003,(303) 928-8725,http://www.tokyojoes.com/,japanese_restaurant,0.99,,39.85607,-105.07995
+4 Chain or out-of-state group,Tokyo Joe's,,9585 Ralston Rd #300,Arvada,80002,(303) 222-0995,https://tokyojoes.com/location/arvada-ralston-rd/,japanese_restaurant,0.95,,39.80231,-105.10393
+4 Chain or out-of-state group,Tokyo Joe's,,13950 E Mississippi Ave,Aurora,80012,(720) 974-9364,http://www.tokyojoes.com/,japanese_restaurant,0.99,,39.69628,-104.82528
+4 Chain or out-of-state group,Tokyo Joe's,,23955 E Plaza Ave,Aurora,80016,(303) 627-5485,https://www.tokyojoes.com,sushi_restaurant,0.92,,39.60655,-104.70882
+4 Chain or out-of-state group,Tokyo Joe's,,2525 Arapahoe Ave,Boulder,80302,(303) 443-1555,http://www.tokyojoes.com/,japanese_restaurant,0.92,,40.01499,-105.26026
+4 Chain or out-of-state group,Benihana,,515 Zang St,Broomfield,80021,(303) 410-0482,https://www.benihana.com/locations/broomfield/,japanese_restaurant,1.00,,39.92715,-105.13295
+4 Chain or out-of-state group,Sarku Japan,,1 West Flatiron Crossing Drive,Broomfield,80021,(720) 571-9342,http://www.sarkujapan.com,sushi_restaurant,0.92,Same address as Tokyo Joe's (may be a renamed or closed listing),39.93308,-105.13339
+4 Chain or out-of-state group,Teriyaki Madness,,4700 W 121st Ave #200,Broomfield,80020,(720) 573-6921,https://teriyakimadness.com/locations/co-broomfield/,japanese_restaurant,0.99,,39.91467,-105.04858
+4 Chain or out-of-state group,Tokyo Joe's,,1 W Flatiron Crossing Dr Ste 2156,Broomfield,80021,,https://www.tokyojoes.com,sushi_restaurant,0.92,Same address as Sarku Japan,39.93273,-105.13254
+4 Chain or out-of-state group,Tokyo Joe's,,"South of the Outlet Mall, 820 New Memphis Ct",Castle Rock,80108,(303) 660-1999,https://tokyojoes.com/location/castle-rock/,japanese_restaurant,0.97,,39.41225,-104.87170
+4 Chain or out-of-state group,Blue Sushi Sake Grill,,2154 E Commons Ave Ste 326,Centennial,80122,(720) 283-6383,,sushi_restaurant,0.92,,39.59103,-104.96354
+4 Chain or out-of-state group,Tokyo Joe's,,6879 S Vine St # Mall,Centennial,80122,(303) 656-4392,https://www.tokyojoes.com,sushi_restaurant,0.92,,39.59149,-104.96477
+4 Chain or out-of-state group,Bamboo Sushi,,2715 17th St,Denver,80211,(303) 284-6600,https://bamboosushi.com/location/lohi/details,sushi_restaurant,0.99,,39.76159,-105.01060
+4 Chain or out-of-state group,Bamboo Sushi,,1160 Madison St,Denver,80206,(720) 769-8886,https://bamboosushi.com/,sushi_restaurant,0.99,Same address as Ronin Congress Park,39.73479,-104.94603
+4 Chain or out-of-state group,Benihana - Denver,,3295 S Tamarac Dr,Denver,80231,(303) 750-0200,https://www.benihana.com/locations/denver/,japanese_restaurant,0.99,,39.65609,-104.89966
+4 Chain or out-of-state group,Benihana Express - Downtown Denver,,1370 16th St,Denver,80202,(720) 790-2149,https://www.benihanaexpress.com/,japanese_restaurant,0.84,,39.74963,-104.99826
+4 Chain or out-of-state group,Blue Sushi Sake Grill,,1616 16th St,Denver,80202,(303) 640-3655,http://www.bluesushisakegrill.com/,sushi_restaurant,0.99,,39.75137,-105.00039
+4 Chain or out-of-state group,Gyu-Kaku Japanese BBQ,,1998 18th St,Denver,80202,(720) 726-4068,https://www.gyu-kaku.com,japanese_restaurant,1.00,,39.75552,-105.00114
+4 Chain or out-of-state group,Gyu-Kaku Japanese BBQ,,100 Steele St,Denver,80206,(720) 826-3214,https://www.gyu-kaku.com,japanese_restaurant,0.97,,39.71798,-104.94954
+4 Chain or out-of-state group,JINYA Ramen Bar,,1710 Wynkoop St,Denver,80202,(720) 826-8262,https://jinyaramenbar.com,japanese_restaurant,0.99,,39.75303,-104.99919
+4 Chain or out-of-state group,Matsuhisa Denver,,98 Steele St,Denver,80206,(303) 329-6628,https://www.matsuhisarestaurants.com/home/denver,japanese_restaurant,0.99,,39.71762,-104.94966
+4 Chain or out-of-state group,Sushi by Scratch Restaurants: Denver,,1441 Larimer St,Denver,80202,(720) 724-7729,http://www.sushibyscratchrestaurants.com/denver,sushi_restaurant,0.97,,39.74813,-104.99934
+4 Chain or out-of-state group,Tokyo Joe's,,2320 S Parker Rd,Denver,80231,(720) 213-0580,https://www.tokyojoes.com,sushi_restaurant,0.98,,39.67415,-104.86930
+4 Chain or out-of-state group,Tokyo Joe's,,3000 E 1st Ave #110,Denver,80206,(303) 357-8212,https://tokyojoes.com/location/cherry-creek-mall/,japanese_restaurant,0.96,,39.71559,-104.95247
+4 Chain or out-of-state group,Tokyo Joe's,,1001 16th St,Denver,80265,,https://www.tokyojoes.com,sushi_restaurant,0.92,,39.74754,-104.99467
+4 Chain or out-of-state group,Tokyo Joe's,,1360 Grant St,Denver,80203,(303) 830-7277,http://www.tokyojoes.com,japanese_restaurant,0.77,,39.73766,-104.98351
+4 Chain or out-of-state group,Uchi Denver,,2500 Lawrence St,Denver,80205,(303) 444-1922,https://uchi.uchirestaurants.com/location/denver/,sushi_restaurant,0.97,,39.75692,-104.98529
+4 Chain or out-of-state group,Uchiko Denver,,299 Fillmore St,Denver,80206,(303) 444-1922,https://uchiko.uchirestaurants.com/location/sushi-denver/,japanese_restaurant,0.99,,39.72084,-104.95365
+4 Chain or out-of-state group,Teriyaki Madness,,4275 City Centre Rd Unit 500,Firestone,80504,(720) 684-6484,https://teriyakimadness.com/locations/co-firestone/,japanese_restaurant,0.97,,40.15955,-104.97455
+4 Chain or out-of-state group,Tokyo Joe's,,1000 S Colorado Blvd Ste B-102,Glendale,80246,(303) 524-3462,https://www.tokyojoes.com,sushi_restaurant,0.92,,39.69805,-104.94009
+4 Chain or out-of-state group,Kura Revolving Sushi Bar,,8545 East Arapahoe Road,Greenwood Village,80112,(720) 983-1599,https://kurasushi.com/locations/greenwood-village-co,japanese_restaurant,0.99,,39.59634,-104.89184
+4 Chain or out-of-state group,Teriyaki Madness,,8547 E Arapahoe Rd,Greenwood Village,80112,(303) 771-5280,https://teriyakimadness.com/locations/arapahoe-marketplace/,japanese_restaurant,0.99,,39.59624,-104.89152
+4 Chain or out-of-state group,Tokyo Joe's,,4950 S Yosemite St,Greenwood Village,80111,(303) 804-0988,https://www.tokyojoes.com,sushi_restaurant,0.96,,39.62484,-104.88339
+4 Chain or out-of-state group,Tokyo Joe's,,6380 S Fiddlers Green Cir,Greenwood Village,80111,(303) 220-2877,https://www.tokyojoes.com,sushi_restaurant,0.92,,39.60114,-104.88962
+4 Chain or out-of-state group,Hibachi-San,,14500 W Colfax Ave,Lakewood,80401,(303) 271-9996,http://www.hibachisan.com,japanese_restaurant,0.95,Same address as Sarku Japan,39.73202,-105.15836
+4 Chain or out-of-state group,Sarku Japan,,14500 W Colfax Ave,Lakewood,80401,(970) 401-8870,http://www.sarkujapan.com,japanese_restaurant,0.77,Same address as Hibachi-San (may be a renamed or closed listing),39.73182,-105.15828
+4 Chain or out-of-state group,Tokyo Joe's,,14227 W Colfax Ave,Lakewood,80401,(303) 273-5363,http://www.tokyojoes.com/,japanese_restaurant,0.99,,39.73713,-105.16012
+4 Chain or out-of-state group,Tokyo Joe's,,145 Union Blvd,Lakewood,80226,(303) 988-1176,http://www.tokyojoes.com/,japanese_restaurant,0.99,,39.71735,-105.13352
+4 Chain or out-of-state group,Teriyaki Madness,,5866 S Wadsworth Blvd,Littleton,80123,(303) 955-6334,https://teriyakimadness.com/locations/co-littleton/,japanese_restaurant,0.99,,39.61027,-105.09025
+4 Chain or out-of-state group,Tokyo Joe's,,9131 S Broadway,Littleton,80129,(303) 791-9222,http://www.tokyojoes.com/,japanese_restaurant,0.99,,39.55049,-104.99236
+4 Chain or out-of-state group,Tokyo Joe's,,6642 Timberline Rd,Littleton,80130,(303) 683-8217,http://www.tokyojoes.com/,japanese_restaurant,0.99,,39.54299,-104.91163
+4 Chain or out-of-state group,Tokyo Joe's,,8501 W Bowles Ave,Littleton,80123,(303) 904-9201,http://www.tokyojoes.com/,japanese_restaurant,0.95,,39.61236,-105.09699
+4 Chain or out-of-state group,Teriyaki Madness,,1232 S Hover St,Longmont,80501,(303) 532-5232,https://teriyakimadness.com/locations/co-longmont/,japanese_restaurant,0.99,Same address as Bowl Izakaya,40.14768,-105.12959
+4 Chain or out-of-state group,Tokyo Joe's,,15 Ken Pratt Blvd,Longmont,80501,(720) 684-4159,http://www.tokyojoes.com/,japanese_restaurant,0.99,,40.15178,-105.09352
+4 Chain or out-of-state group,Teriyaki Madness,,9700 S Parker Rd Ste 300,Parker,80138,(303) 741-3655,https://teriyakimadness.com/locations/co-parker/,japanese_restaurant,0.99,,39.53885,-104.76845
+4 Chain or out-of-state group,Tokyo Joe's,,19240 E Lincoln Ave,Parker,80138,(720) 450-3180,https://tokyojoes.com/location/parker/,japanese_restaurant,0.99,,39.53624,-104.76729
+4 Chain or out-of-state group,Teriyaki Madness,,3960 River Point Pkwy,Sheridan,80110,(720) 986-8623,https://teriyakimadness.com/locations/co-sheridan/,japanese_restaurant,0.99,,39.64603,-105.00777
+4 Chain or out-of-state group,Tokyo Joe's,,1005 W 120th Ave Ste 300,Westminster,80234,(303) 255-4828,http://www.tokyojoes.com/,japanese_restaurant,0.99,,39.91533,-104.99890
+4 Chain or out-of-state group,Tokyo Joe's,,3753 Wadsworth Blvd,Wheat Ridge,80033,(303) 481-1030,https://tokyojoes.com/location/wheat-ridge/,japanese_restaurant,0.99,,39.76899,-105.08199
+5 Grocery-store sushi counter,SNOWFOX Sushi,,14967 Candelas Parkway,Arvada,80007,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.86144,-105.16777
+5 Grocery-store sushi counter,SNOWFOX Sushi,,8031 Wadsworth Boulevard,Arvada,80003,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.84343,-105.08387
+5 Grocery-store sushi counter,SNOWFOX Sushi,,15200 West 64th Avenue,Arvada,80007,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.81058,-105.17186
+5 Grocery-store sushi counter,SNOWFOX Sushi,,3050 South Peoria Street,Aurora,80014,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.66105,-104.84458
+5 Grocery-store sushi counter,SNOWFOX Sushi,,18211 East Hampden Avenue,Aurora,80013,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.65500,-104.77607
+5 Grocery-store sushi counter,SNOWFOX Sushi,,6412 South Parker Road,Aurora,80016,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.60025,-104.80294
+5 Grocery-store sushi counter,SNOWFOX Sushi,,25159 East Smoky Hill Road,Aurora,80016,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.58852,-104.68982
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,1200 S Buckley Rd,Aurora,80017,(303) 750-6802,https://www.zenshisushi.com/,sushi_restaurant,0.92,,39.69455,-104.78927
+5 Grocery-store sushi counter,Kikka Sushi At Whole Foods Market,,2905 Pearl St,Boulder,80301,,,sushi_restaurant,0.55,,40.02407,-105.25606
+5 Grocery-store sushi counter,SNOWFOX Sushi,,6550 Lokout Rd,Boulder,80301,,https://www.snowfox.com/,sushi_restaurant,0.99,,40.07195,-105.20094
+5 Grocery-store sushi counter,SNOWFOX Sushi,,1650 30th Street,Boulder,80301,,https://www.snowfox.com/,sushi_restaurant,0.92,,40.01579,-105.25185
+5 Grocery-store sushi counter,SNOWFOX Sushi,,3600 Table Mesa Drive,Boulder,80305,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.98359,-105.25111
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,3325 28th St,Boulder,80301,(303) 938-1271,https://www.zenshisushi.com/,sushi_restaurant,0.92,,40.03534,-105.26027
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,2798 Arapahoe Ave,Boulder,80302,(303) 443-5888,https://www.zenshisushi.com/,sushi_restaurant,0.92,,40.01332,-105.25966
+5 Grocery-store sushi counter,SNOWFOX Sushi,,100 North 50th Avenue,Brighton,80601,,https://www.snowfox.com/,sushi_restaurant,1.00,,39.98888,-104.74972
+5 Grocery-store sushi counter,SNOWFOX Sushi,,500 East Bromley Lane,Brighton,80601,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.97021,-104.81609
+5 Grocery-store sushi counter,SNOWFOX Sushi,,2355 West 136th Avenue,Broomfield,80023,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.94451,-105.01443
+5 Grocery-store sushi counter,SNOWFOX Sushi,,12167 Sheridan Boulevard,Broomfield,80020,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.91710,-105.05556
+5 Grocery-store sushi counter,SNOWFOX Sushi,,7284 Lagae Road,Castle Pines,80108,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.46848,-104.87957
+5 Grocery-store sushi counter,Genji Ramen and Sushi Bar At Whole Foods,,6384 Promenade Pkwy,Castle Rock,80108,(720) 673-4700,https://www.genjiweb.com,sushi_restaurant,0.77,,39.42343,-104.87781
+5 Grocery-store sushi counter,SNOWFOX Sushi,,5544 Promenade Parkway,Castle Rock,80108,,https://www.snowfox.com/,sushi_restaurant,1.00,,39.41498,-104.87975
+5 Grocery-store sushi counter,SNOWFOX Sushi,,750 North Ridge Road,Castle Rock,80104,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.37586,-104.82741
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,880 S Perry St,Castle Rock,80104,(303) 688-5028,https://www.zenshisushi.com/,sushi_restaurant,0.92,,39.36199,-104.86097
+5 Grocery-store sushi counter,SNOWFOX Sushi,,19711 E Smokey Hill Rd,Centennial,80015,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.61518,-104.75847
+5 Grocery-store sushi counter,SNOWFOX Sushi,,7575 South University Boulevard,Centennial,80122,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.57855,-104.96143
+5 Grocery-store sushi counter,SNOWFOX Sushi,,8200 South Holly Street,Centennial,80122,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.56767,-104.92080
+5 Grocery-store sushi counter,Southglenn Genji Ramen,,6853 S York St Ste 119,Centennial,80122,(303) 996-3660,,sushi_restaurant,0.90,,39.59203,-104.96215
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,7375 E Arapahoe Rd,Centennial,80112,(303) 771-8707,https://www.zenshisushi.com/,sushi_restaurant,0.92,,39.59638,-104.90349
+5 Grocery-store sushi counter,SNOWFOX Sushi,,15051 East 104th Avenue,Commerce City,80022,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.88769,-104.81153
+5 Grocery-store sushi counter,SNOWFOX Sushi,,25637 Conifer Road,Conifer,80433,,https://www.snowfox.com/,sushi_restaurant,0.99,,39.54420,-105.29208
+5 Grocery-store sushi counter,Hissho Sushi,,3625 E Colfax Ave,Denver,80206,,,sushi_restaurant,0.55,,39.74054,-104.94467
+5 Grocery-store sushi counter,SNOWFOX Sushi,,10406 Martin Luther King Jr Blvd,Denver,80238,,https://www.snowfox.com/,sushi_restaurant,0.95,,39.75952,-104.86644
+5 Grocery-store sushi counter,SNOWFOX Sushi,,2750 South Colorado Boulevard,Denver,80222,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.66676,-104.93688
+5 Grocery-store sushi counter,SNOWFOX Sushi,,3100 South Sheridan Boulevard,Denver,80227,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.65474,-105.05141
+5 Grocery-store sushi counter,SNOWFOX Sushi,,6470 East Hampden Avenue,Denver,80222,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.65186,-104.91426
+5 Grocery-store sushi counter,SNOWFOX Sushi,,18605 Green Valley Ranch Boulevard,Denver,80249,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.78520,-104.77014
+5 Grocery-store sushi counter,SNOWFOX Sushi,,1959 19th Street,Denver,80202,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.75635,-104.99857
+5 Grocery-store sushi counter,SNOWFOX Sushi,,2810 Quebec Street,Denver,80207,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.75658,-104.90138
+5 Grocery-store sushi counter,SNOWFOX Sushi,,1331 Speer Boulevard,Denver,80204,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.73756,-104.99785
+5 Grocery-store sushi counter,SNOWFOX Sushi,,1155 East 9th Avenue,Denver,80218,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.73108,-104.97347
+5 Grocery-store sushi counter,SNOWFOX Sushi,,1355 Krameria Street,Denver,80220,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.73758,-104.91770
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,2150 S Downing St,Denver,80210,(303) 722-6117,https://www.zenshisushi.com/,sushi_restaurant,0.92,,39.67767,-104.97285
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,3800 W 44th Ave,Denver,80211,(303) 458-8418,https://www.zenshisushi.com/,sushi_restaurant,0.92,,39.77621,-105.03698
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,Afc Sushi,2660 N Federal Blvd,Denver,80211,(303) 477-5091,https://www.zenshisushi.com/,sushi_restaurant,0.92,,39.75560,-105.02470
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,757 E 20th Ave,Denver,80205,(303) 861-8169,https://www.zenshisushi.com/,sushi_restaurant,0.92,,39.74872,-104.97729
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,560 Corona St,Denver,80218,(303) 777-1231,https://www.zenshisushi.com/,sushi_restaurant,0.92,,39.72500,-104.97329
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,6220 E 14th Ave,Denver,80220,(303) 242-3526,https://www.zenshisushi.com/,sushi_restaurant,0.92,,39.73722,-104.91560
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,323 S Broadway,Denver,80209,(303) 744-8531,https://www.zenshisushi.com/,sushi_restaurant,0.92,,39.71064,-104.98881
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,200 Quebec St,Denver,80230,(303) 340-4455,https://www.zenshisushi.com/,sushi_restaurant,0.92,,39.72029,-104.90087
+5 Grocery-store sushi counter,SNOWFOX Sushi,,1725 Sheridan Boulevard,Edgewater,80214,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.74488,-105.05611
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,220 S Elizabeth St,Elizabeth,80107,(303) 646-0336,https://www.zenshisushi.com/,sushi_restaurant,0.92,,39.35996,-104.61003
+5 Grocery-store sushi counter,SNOWFOX Sushi,,3495 South University Boulevard,Englewood,80113,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.65373,-104.96071
+5 Grocery-store sushi counter,SNOWFOX Sushi,,5050 South Federal Boulevard,Englewood,80110,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.62505,-105.02381
+5 Grocery-store sushi counter,SNOWFOX Sushi,,1891 E Baseline Rd,Erie,80516,,https://www.snowfox.com/,sushi_restaurant,0.99,,40.00223,-105.00991
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,3333 Arapahoe Rd,Erie,80516,(720) 890-0959,https://www.zenshisushi.com/,sushi_restaurant,0.92,,40.01692,-105.10078
+5 Grocery-store sushi counter,SNOWFOX Sushi,Jfe Sushi,6110 Firestone Blvd,Firestone,80504,,https://www.snowfox.com/,sushi_restaurant,0.92,,40.15888,-104.93974
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,1300 Dexter St,Fort Lupton,80621,(303) 857-0136,https://www.zenshisushi.com/,sushi_restaurant,0.92,,40.07895,-104.80261
+5 Grocery-store sushi counter,SNOWFOX Sushi,,4600 South Leetsdale Drive,Glendale,80246,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.70795,-104.93248
+5 Grocery-store sushi counter,SNOWFOX Sushi,,17171 South Golden Road,Golden,80401,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.73941,-105.19297
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,1701 Jackson St,Golden,80401,(303) 278-1861,https://www.zenshisushi.com/,sushi_restaurant,0.92,,39.75221,-105.21555
+5 Grocery-store sushi counter,SNOWFOX Sushi,,4910 South Yosemite Street,Greenwood Village,80111,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.62657,-104.88405
+5 Grocery-store sushi counter,SNOWFOX Sushi,,6000 South Holly Street,Greenwood Village,80111,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.60764,-104.92082
+5 Grocery-store sushi counter,SNOWFOX Sushi,,4000 Red Cedar Drive,Highlands Ranch,80126,,https://www.snowfox.com/,sushi_restaurant,1.00,,39.52517,-104.94016
+5 Grocery-store sushi counter,SNOWFOX Sushi,,8673 South Quebec Street,Highlands Ranch,80130,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.55881,-104.90767
+5 Grocery-store sushi counter,SNOWFOX Sushi,,9551 South University Boulevard,Highlands Ranch,80126,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.54225,-104.94427
+5 Grocery-store sushi counter,SNOWFOX Sushi,,2205 Wildcat Reserve Parkway,Highlands Ranch,80129,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.53640,-105.01364
+5 Grocery-store sushi counter,Hissho Sushi,,555 W South Boulder Rd Ste A,Lafayette,80026,,,sushi_restaurant,0.55,,39.98830,-105.09680
+5 Grocery-store sushi counter,SNOWFOX Sushi,,480 Highway 287,Lafayette,80026,,https://www.snowfox.com/,sushi_restaurant,0.99,,40.00185,-105.10174
+5 Grocery-store sushi counter,SNOWFOX Sushi,,1545 South Kipling Parkway,Lakewood,80232,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.69043,-105.11944
+5 Grocery-store sushi counter,SNOWFOX Sushi,,12043 West Alameda Parkway,Lakewood,80228,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.70863,-105.13732
+5 Grocery-store sushi counter,SNOWFOX Sushi,,7984 West Alameda Avenue,Lakewood,80226,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.70949,-105.08483
+5 Grocery-store sushi counter,SNOWFOX Sushi,,100 East Littleton Boulevard,Littleton,80120,,https://www.snowfox.com/,sushi_restaurant,0.99,,39.61225,-104.98990
+5 Grocery-store sushi counter,SNOWFOX Sushi,,9800 West Belleview Avenue,Littleton,80123,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.62342,-105.10747
+5 Grocery-store sushi counter,SNOWFOX Sushi,,6760 South Pierce Street,Littleton,80128,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.59350,-105.07209
+5 Grocery-store sushi counter,SNOWFOX Sushi,,11747 West Ken Caryl Avenue,Littleton,80127,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.58212,-105.13086
+5 Grocery-store sushi counter,SNOWFOX Sushi,,8126 South Wadsworth Boulevard,Littleton,80128,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.56845,-105.08143
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,9255 S Broadway,Littleton,80129,(303) 683-6895,https://www.zenshisushi.com/,sushi_restaurant,0.92,,39.54778,-104.99419
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,8355 N Rampart Range Rd,Littleton,80125,(303) 242-3563,https://www.zenshisushi.com/,sushi_restaurant,0.92,,39.48327,-105.07538
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,9229 Lincoln Ave,Lone Tree,80124,(303) 649-9111,https://www.zenshisushi.com/,sushi_restaurant,0.92,,39.53787,-104.88317
+5 Grocery-store sushi counter,Hissho Sushi,,1101 S Hover St,Longmont,80501,,,sushi_restaurant,0.55,,40.14574,-105.13343
+5 Grocery-store sushi counter,SNOWFOX Sushi,Jfe Sushi,1611 Pace Street,Longmont,80504,,https://www.snowfox.com/,sushi_restaurant,0.92,,40.18658,-105.07594
+5 Grocery-store sushi counter,SNOWFOX Sushi,Jfe Sushi,995 South Hover Street,Longmont,80501,,https://www.snowfox.com/,sushi_restaurant,0.92,,40.15051,-105.13412
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,1632 Hover St,Longmont,80501,(303) 776-0506,https://www.zenshisushi.com/,sushi_restaurant,0.92,,40.18803,-105.12937
+5 Grocery-store sushi counter,SNOWFOX Sushi,Jfe Sushi,1375 East South Boulder Road,Louisville,80027,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.98834,-105.12423
+5 Grocery-store sushi counter,SNOWFOX Sushi,,17761 Cottonwood Drive,Parker,80134,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.56002,-104.78286
+5 Grocery-store sushi counter,SNOWFOX Sushi,,17031 Lincoln Avenue,Parker,80134,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.53598,-104.79073
+5 Grocery-store sushi counter,SNOWFOX Sushi,,12959 South Parker Road,Parker,80134,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.47974,-104.76066
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,11051 S Parker Rd,Parker,80134,(303) 840-1604,https://www.zenshisushi.com/,sushi_restaurant,0.92,,39.51606,-104.76659
+5 Grocery-store sushi counter,SNOWFOX Sushi,,13700 Colorado Boulevard,Thornton,80602,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.94460,-104.93775
+5 Grocery-store sushi counter,SNOWFOX Sushi,,13525 Quebec Street,Thornton,80602,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.94152,-104.90569
+5 Grocery-store sushi counter,SNOWFOX Sushi,,3801 East 120th Avenue,Thornton,80233,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.91467,-104.94354
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,3840 E 104th Ave,Thornton,80233,(303) 255-0596,https://www.zenshisushi.com/,sushi_restaurant,0.92,,39.88330,-104.94259
+5 Grocery-store sushi counter,ZENSHI Handcrafted Sushi,,771 Thornton Pkwy,Thornton,80229,(303) 280-2245,https://www.zenshisushi.com/,sushi_restaurant,0.92,,39.87247,-104.97595
+5 Grocery-store sushi counter,SNOWFOX Sushi,,10351 Federal Boulevard,Westminster,80260,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.88338,-105.02780
+5 Grocery-store sushi counter,SNOWFOX Sushi,,3400 Youngfield Street,Wheat Ridge,80023,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.76448,-105.13995
+5 Grocery-store sushi counter,SNOWFOX Sushi,,5301 West 38th Avenue,Wheat Ridge,80212,,https://www.snowfox.com/,sushi_restaurant,0.92,,39.77035,-105.05428
+6 Probably not Japanese (map label looks wrong),Chi Lin Asian Eatery,,2501 Dallas St Ste 104,Aurora,80010,(720) 288-0011,http://www.chilindenver.com/,japanese_restaurant,0.99,Same address as Lemongrass by Misaki @ Stanley (may be a renamed or closed listing),39.75252,-104.87757
+6 Probably not Japanese (map label looks wrong),Hangang Ramen,,2281 S Peoria St,Aurora,80014,(303) 955-0921,,japanese_restaurant,0.99,,39.67578,-104.84859
+6 Probably not Japanese (map label looks wrong),Green Rush Cafe,,2018 Broadway,Boulder,80302,(720) 550-7979,http://greenrushcafe.com,japanese_restaurant,0.92,,40.01835,-105.28006
+6 Probably not Japanese (map label looks wrong),Ichigo Matcha,,1319 College Ave,Boulder,80302,,,japanese_restaurant,0.77,,40.00739,-105.27582
+6 Probably not Japanese (map label looks wrong),A'plebes Sushi Culichi Town,,401 Federal Blvd,Denver,80219,(720) 416-9584,http://aplebessushi.com,sushi_restaurant,0.92,,39.72320,-105.02548
+6 Probably not Japanese (map label looks wrong),Yummy Hot Pot,,10350 Federal Boulevard #400,Federal Heights,80260,,,japanese_restaurant,0.77,Same address as Sushi Yume (may be a renamed or closed listing),39.88424,-105.02290
+6 Probably not Japanese (map label looks wrong),Aplebesculichitown,,5201 W Mississippi Ave,Lakewood,80226,(303) 353-8338,http://www.aplebesculichitown.com/location.html,sushi_restaurant,0.57,,39.69702,-105.05352
+6 Probably not Japanese (map label looks wrong),Malee Thai,The Kazoku,2939 17th Ave,Longmont,80503,(303) 485-6000,http://www.maleethailongmont.net,japanese_restaurant,0.92,,40.18838,-105.14239
