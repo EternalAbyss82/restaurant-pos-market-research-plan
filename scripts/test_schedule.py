@@ -88,10 +88,60 @@ class HoursLog(unittest.TestCase):
                 for day, hours in weekly(dt.date(2027, 4, 4), 16, 9):
                     f.write(f'{day},A,{hours},building\n')
             out = io.StringIO()
-            schedule.main(['--log', path, '--pledged', '20'], out)
+            schedule.main(['--log', path, '--pledged', '20', '--as-of', '2027-07-18'], out)
             text = out.getvalue()
             self.assertIn('October 2027', text)
+            self.assertIn('From the hours log (2027-04-04 to 2027-07-18)', text)
+            self.assertIn('Logged so far: 144 hours. Recent pace: 9.0 hours a week over the last 8 weeks.', text)
             self.assertIn('STOP RULE', text)
+
+
+class JudgingTheLog(unittest.TestCase):
+    def report(self, rows, *more):
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, 'hours.csv')
+            with open(path, 'w', encoding='utf-8') as f:
+                f.write('date,person,hours,what\n')
+                for day, hours in rows:
+                    f.write(f'{day},A,{hours},work\n')
+            out = io.StringIO()
+            schedule.main(['--log', path, *more], out)
+            return out.getvalue()
+
+    def test_hours_before_the_start_month_are_kept_apart(self):
+        january = weekly(dt.date(2027, 1, 9), 3, 12)                  # the prototype: 36 hours in three weekends
+        april = weekly(dt.date(2027, 4, 4), 4, 20)
+        text = self.report(january + april, '--as-of', '2027-04-25')
+        self.assertIn('Before the building starts (2027-01-09 to 2027-03-31): 36 hours logged, 3.1 a week against 20 pledged.', text)
+        self.assertIn('They do not count towards the milestones.', text)
+        self.assertIn('From the hours log (2027-04-04 to 2027-04-25)', text)
+        self.assertIn('Logged so far: 80 hours.', text)
+        self.assertIn('420 hours left', text)                          # 500 less April's 80, not less January's 36
+
+    def test_a_january_log_shows_the_pace_kept_so_far(self):
+        text = self.report(weekly(dt.date(2027, 1, 9), 3, 12), '--as-of', '2027-01-29')
+        self.assertIn('Before the building starts (2027-01-09 to 2027-01-29): 36 hours logged, 12.0 a week against 20 pledged.', text)
+        self.assertIn('No building hours logged yet. Building is set to start in April 2027', text)
+        self.assertNotIn('hours left', text)
+
+    def test_the_start_month_can_be_moved(self):
+        text = self.report(weekly(dt.date(2027, 1, 9), 3, 12), '--start', '2027-01', '--as-of', '2027-01-23')
+        self.assertNotIn('Before the building starts', text)
+        self.assertIn('Logged so far: 36 hours.', text)
+
+    def test_weeks_with_nothing_logged_count_against_the_pace(self):
+        rows = weekly(dt.date(2027, 4, 4), 12, 20)                      # steady until late June, then nothing
+        while_working = self.report(rows, '--as-of', '2027-06-20')
+        self.assertIn('Recent pace: 20.0 hours a week', while_working)
+        self.assertNotIn('STOP RULE', while_working)
+        after_a_quiet_summer = self.report(rows, '--as-of', '2027-10-15')
+        self.assertIn('Recent pace: 0.0 hours a week', after_a_quiet_summer)
+        self.assertIn('no hours logged lately', after_a_quiet_summer)
+        self.assertIn('STOP RULE: 0 hours in the last three months', after_a_quiet_summer)
+
+    def test_a_day_before_the_last_entry_is_not_used(self):
+        text = self.report(weekly(dt.date(2027, 4, 4), 4, 20), '--as-of', '2027-04-05')
+        self.assertIn('From the hours log (2027-04-04 to 2027-04-25)', text)
 
 
 if __name__ == '__main__':

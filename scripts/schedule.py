@@ -19,6 +19,11 @@ The hours log is a CSV file with the columns date, person, hours, what.
 Dates are written 2027-04-18. Count building hours only: design, code, testing
 and hardware. Python 3.8 or later, no other packages.
 
+Hours dated before the start month are shown apart. They test the pledge, and
+they do not count towards the milestones: log the January prototype that way.
+The log is judged as of today, so weeks with nothing logged count against the
+pace. Use --as-of 2027-06-30 to judge it as of another day.
+
 The hour totals are the plan's estimates, not measurements. Reset them after
 the first two months of real work.
 """
@@ -128,6 +133,13 @@ def projected(summary):
     return rows
 
 
+def parse_day(text):
+    try:
+        return dt.date.fromisoformat(text)
+    except ValueError:
+        raise argparse.ArgumentTypeError('write the day like 2027-04-18')
+
+
 def parse_start(text):
     try:
         year, month = text.split('-')[:2]
@@ -145,6 +157,7 @@ def main(argv=None, out=sys.stdout):
     p.add_argument('--start', type=parse_start, default=(2027, 4), help='month the building starts (default 2027-04)')
     p.add_argument('--log', help='hours log to project from, such as hours-log.csv')
     p.add_argument('--pledged', type=float, default=20.0, help='hours a week you pledged, for the stop rule (default 20)')
+    p.add_argument('--as-of', type=parse_day, help='judge the log as of this day, such as 2027-06-30 (default today)')
     a = p.parse_args(argv)
     if a.hours <= 0:
         p.error('--hours must be more than zero')
@@ -163,7 +176,22 @@ def main(argv=None, out=sys.stdout):
         if not entries:
             w(f'\n{a.log} has no hours yet.\n')
             return
-        s = log_summary(entries, a.pledged)
+        today = a.as_of or dt.date.today()
+        build_from = dt.date(a.start[0], a.start[1], 1)
+        early = [e for e in entries if e[0] < build_from]
+        build = entries[len(early):]                     # the entries are in date order
+        if early:
+            first = early[0][0]
+            last = min(max(today, early[-1][0]), build_from - dt.timedelta(days=1))
+            total = sum(h for _, h in early)
+            weeks = max(1.0, ((last - first).days + 1) / 7)
+            w(f'\nBefore the building starts ({first} to {last}): {total:,.0f} hours logged, '
+              f'{total / weeks:.1f} a week against {a.pledged:g} pledged.\n'
+              'These hours test the pledge. They do not count towards the milestones.\n')
+        if not build:
+            w(f'\nNo building hours logged yet. Building is set to start in {month_name(*a.start)}; change that with --start.\n')
+            return
+        s = log_summary(build, a.pledged, as_of=max(today, build[-1][0]))
         w(f'\nFrom the hours log ({s["first"]} to {s["as_of"]}):\n\n')
         w(f'  Logged so far: {s["total"]:,.0f} hours. Recent pace: {s["pace"]:.1f} hours a week over the last {s["weeks_used"]:.0f} weeks.\n\n')
         for name, hours, left, when in projected(s):

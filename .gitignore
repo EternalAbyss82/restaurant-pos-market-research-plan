@@ -2,6 +2,14 @@
 # This repository is public: nothing in private/ is ever committed.
 private/
 
+# Keys never go in the repository. The prototype reads its Stripe test key from the environment.
+.env
+.env.*
+
+# Output of the prototype scripts
+phase-0/09-prototype/ticket*.bin
+phase-0/09-prototype/ticket*.png
+
 # Python, Node and editor leftovers
 __pycache__/
 *.pyc

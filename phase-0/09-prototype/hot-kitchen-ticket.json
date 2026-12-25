@@ -1,0 +1,13 @@
+{
+  "station": "HOT KITCHEN",
+  "order": "#0147",
+  "table": "Table 12",
+  "server": "Server: A",
+  "time": "Fri 7:42 PM",
+  "items": [
+    {"qty": 1, "name": "Chicken katsu curry", "ja": "チキンカツカレー", "zh": "炸鸡排咖喱饭", "mods": ["mild", "extra rice"]},
+    {"qty": 1, "name": "Vegetable tempura", "ja": "野菜天ぷら", "zh": "蔬菜天妇罗", "mods": []}
+  ],
+  "allergy": "ALLERGY: SHELLFISH (seat 3)",
+  "note": "Sushi bar has 3 items for this table"
+}
