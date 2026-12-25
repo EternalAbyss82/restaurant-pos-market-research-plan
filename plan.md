@@ -419,7 +419,7 @@ You know this system from the inside, so correct this list against your own expe
 
 For the pilot, your restaurant can use an ordinary Stripe account. It pays [Stripe’s public rate](https://stripe.com/us/payments/pricing) of 2.7% + 5¢ on each card payment, about 2.8% on a $45 ticket, with no platform fees. Compare that with your Chowbus statements before slice 3.
 
-One hardware question is worth settling early. [MenuSifu says](https://www.menusifu.com/blog/menusifu-vs-chowbus-vs-zbs-vs-beyondmenu) Chowbus runs only on Apple tablets, and you can confirm that at work. If the three restaurants own their tablets, an iPad app could reuse them and cut the cost of switching.
+One hardware question is worth settling early. [Chowbus says](https://www.chowbus.com/blog/restaurant-payment-processing-software-contract-questions) its system “runs on iOS devices”, and [MenuSifu says](https://www.menusifu.com/blog/menusifu-vs-chowbus-vs-zbs-vs-beyondmenu) it runs only on Apple tablets. If the three restaurants own their tablets, an iPad app could reuse them and cut the cost of switching.
 
 ### If the build stalls
 
@@ -566,6 +566,8 @@ For a self-built side project the first risk is time. The hours may not appear, 
 
 January is for evidence, with one small exception for a prototype. These nine steps cost time and under $2,000, and together they decide Gate 1.
 
+Each step has a working file in the phase-0 folder of the [project repository](phase-0/): checklists, drafts, calculators and a starter for the prototype.
+
 1. **Pull your own numbers.** Take three months of card statements for the family restaurant. Divide total fees by card sales to get your real rate.
 2. **Read your Chowbus contract.** Chowbus says it requires no long-term contract, so check what yours says. Note any exit cost, who owns the tablets and what data you can export. Check whether every card sale must go through Chowbus.
 3. **Write the pain list.** Record the ten worst moments on Clover and the ten worst on Chowbus, each with what it cost. Add what the sushi bar needs that neither handled well. List what Chowbus does well too, because the two owners will not give those things up.
@@ -586,7 +588,7 @@ Every claim is linked where it appears. Most figures come from search-result sum
 
 Seven research threads ran on December 23, 2026 and produced about 69,000 words of notes. Three were cut short by a usage limit after saving their notes. Their open questions were not followed up.
 
-A second round followed your answers the same day. It covered the sushi and Japanese niche with 18 web searches, one page read in full and a pull of open map data for the Denver and Boulder area. A third update on December 24 used your next three answers and the notes already gathered, with no new research.
+A second round followed your answers the same day. It covered the sushi and Japanese niche with 18 web searches, one page read in full and a pull of open map data for the Denver and Boulder area. A third update on December 24 used your next three answers and the notes already gathered, with no new research. A fourth pass on December 24 prepared the working files for the first 30 days. It read one Chowbus article in full and took Colorado’s company-forming fees from search summaries.
 
 ### How much weight each kind of evidence can bear
 

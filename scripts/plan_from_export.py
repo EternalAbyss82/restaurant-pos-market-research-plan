@@ -8,6 +8,7 @@ cannot carry the doc's chart or diagram, so this script:
   - removes the author's name from the byline, because the repository is public
   - replaces the chart placeholder with a table of the same numbers
   - replaces the diagram placeholder with the image assets/roadmap.svg
+  - turns links into this repository into relative links, so they work in any copy
 The script needs Python 3 and no other packages.
 """
 import pathlib, re, sys
@@ -52,6 +53,11 @@ while i < len(lines):
         i += 1
 text = '\n'.join(lines)
 if not text.endswith('\n'): text += '\n'
+HERE = r'\]\(https://github\.com/[^/\s)]+/restaurant-pos-market-research-plan/'
+text, folders = re.subn(HERE + r'tree/main/([^)\s]*?)/?\)', r'](\1/)', text)
+text, files = re.subn(HERE + r'blob/main/([^)\s]*)\)', r'](\1)', text)
+if folders + files:
+    notes.append('%d links into this repository made relative' % (folders + files))
 open(dst, 'w', encoding='utf-8').write(text)
 print('; '.join(notes))
 print('lines', len(lines), 'bytes', len(text.encode()))
