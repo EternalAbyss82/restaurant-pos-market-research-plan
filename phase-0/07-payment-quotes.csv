@@ -1,0 +1,5 @@
+partner,model,pct,per_payment,share_pct,payout_pct,per_payout,per_restaurant_monthly,platform_monthly,quoted_on,source,notes
+"Stripe, public prices",flat,2.70,0.05,,0.25,0.25,2.00,,2026-12-23,https://stripe.com/terminal and https://stripe.com/connect/pricing,Public prices for a platform. Not a quote.
+"Finix, public prices",cost_plus,0.30,0.15,,,0.50,2.50,,2026-12-23,https://finix.com/pricing/platforms,Public prices. Also $5 per restaurant once and $30 per dispute. Not a quote.
+"Tilled, public 70% share",share,,,70,,,,500,2026-12-23,https://www.tilled.com/pricing,Public prices under $5M of card sales a month. How the share is worked out is not confirmed. Not a quote.
+"Target: cost + 0.10% + 5¢",cost_plus,0.10,0.05,,,,,,,,Not a quote. A buy rate that would clear the gate.

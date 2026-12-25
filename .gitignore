@@ -1,0 +1,9 @@
+# Real names, statements, contracts and signed letters stay on your own machine.
+# This repository is public: nothing in private/ is ever committed.
+private/
+
+# Python, Node and editor leftovers
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store

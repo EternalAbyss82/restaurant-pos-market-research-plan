@@ -12,6 +12,15 @@ Market research and a long-term plan for building and selling a point-of-sale (P
 | [`data/denver-sushi-japanese-restaurants.csv`](data/denver-sushi-japanese-restaurants.csv) | 502 sushi and Japanese places around Denver and Boulder, grouped for calling |
 | [`data/raw/`](data/raw/) | The 540 open map records the list was built from |
 | [`scripts/build_restaurant_list.py`](scripts/build_restaurant_list.py) | Rebuilds the list from the raw records |
+| [`phase-0/`](phase-0/) | Working files for the first steps, January to March 2027 |
+| [`phase-0/01-statement-check/`](phase-0/01-statement-check/) | A browser tool that turns a restaurant's card statements into a one-page check |
+| [`phase-0/07-payment-quotes.csv`](phase-0/07-payment-quotes.csv) | Payment partners' prices, one row per quote |
+| [`scripts/payment_margin.py`](scripts/payment_margin.py) | Works out what each payment quote would leave you |
+| [`scripts/schedule.py`](scripts/schedule.py) | Turns building hours into dates, from the plan or from your hours log |
+| [`hours-log.csv`](hours-log.csv) | Your building hours, one row per session or week |
+| [`scripts/roadmap.py`](scripts/roadmap.py) and [`assets/roadmap.json`](assets/roadmap.json) | Rebuild the roadmap diagram from its words and dates |
+| [`scripts/plan_from_export.py`](scripts/plan_from_export.py) | Rebuilds `plan.md` from an export of the plan document |
+| [`research-notes/calculations/`](research-notes/calculations/) | The working arithmetic behind the plan's estimates |
 
 ## Start here
 
@@ -38,13 +47,31 @@ Read the first section of [`plan.md`](plan.md), "Bottom line". It gives the conc
 
 The notes were written before the plan narrowed to sushi and Japanese restaurants, so they cover the wider market.
 
-## Rebuild the restaurant list
+## Private details stay out
+
+This repository is public. Real statements, owners' names, contract terms and signed letters do not belong in it.
+
+Keep them in a folder named `private/` at the top of the repository. Git ignores that folder, so nothing in it is uploaded. To keep those files on GitHub as well, make the repository private first.
+
+## Run the tools
+
+Everything runs with Python 3 or Node.js and needs no other packages.
 
 ```
-python3 scripts/build_restaurant_list.py
+python3 scripts/build_restaurant_list.py     # rebuild the restaurant list
+python3 scripts/payment_margin.py            # what each payment quote leaves you
+python3 scripts/schedule.py --hours 20       # building hours into dates
+python3 scripts/roadmap.py                   # redraw assets/roadmap.svg
 ```
 
-The script needs Python 3 and no other packages. Edit the name lists at the top of the script to move a place between groups.
+To move a place between groups in the restaurant list, edit the name lists at the top of `build_restaurant_list.py`.
+
+Check the arithmetic after any change:
+
+```
+python3 -m unittest discover -s scripts -p "test_*.py"
+node --test phase-0/01-statement-check/calc.test.js
+```
 
 ## How this was made
 

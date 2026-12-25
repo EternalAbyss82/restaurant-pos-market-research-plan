@@ -1,0 +1,53 @@
+{
+  "restaurant": "Example Sushi (made-up numbers)",
+  "system": "Chowbus",
+  "preparedBy": "",
+  "date": "2026-12-25",
+  "months": [
+    {
+      "label": "Sep 2026",
+      "cardSales": "61,400",
+      "payments": "1,420",
+      "processingFees": "1,838",
+      "softwareFees": "199",
+      "otherFees": "45",
+      "wholesaleFees": ""
+    },
+    {
+      "label": "Oct 2026",
+      "cardSales": "66,900",
+      "payments": "1,530",
+      "processingFees": "2,012",
+      "softwareFees": "199",
+      "otherFees": "45",
+      "wholesaleFees": ""
+    },
+    {
+      "label": "Nov 2026",
+      "cardSales": "63,200",
+      "payments": "1,465",
+      "processingFees": "1,897",
+      "softwareFees": "199",
+      "otherFees": "45",
+      "wholesaleFees": ""
+    }
+  ],
+  "averagePayment": "",
+  "contract": {
+    "ends": "No fixed term",
+    "notice": "30 days in writing",
+    "exitCost": "None stated",
+    "hardware": "The provider",
+    "exclusive": "Yes",
+    "notes": ""
+  },
+  "showOffer": true,
+  "company": "",
+  "offer": {
+    "softwareMonthly": "150",
+    "otherMonthly": "0",
+    "markupPct": "0.30",
+    "markupPerPayment": "0.10",
+    "wholesalePct": "1.90"
+  }
+}

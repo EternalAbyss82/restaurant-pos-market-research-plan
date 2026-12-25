@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Card statement check</title>
+<style>
+  :root {
+    color-scheme: light;
+    --ink: #191919; --quiet: #5c6166; --line: #d9dcdf; --wash: #f4f5f6; --surface: #ffffff;
+    --part-1: #257de0; --part-2: #f47230; --focus: #257de0;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: var(--wash); }
+  h1, h2, h3, p { margin: 0; }
+  button, input, textarea { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+  .layout { display: grid; grid-template-columns: minmax(300px, 430px) minmax(0, 1fr); gap: 24px; padding: 24px; align-items: start; max-width: 1400px; margin: 0 auto; }
+  @media (max-width: 980px) { .layout { grid-template-columns: minmax(0, 1fr); padding: 14px; gap: 18px; } }
+  .inputs, .preview { min-width: 0; }
+
+  /* ---- the form ---- */
+  .inputs h1 { font-size: 22px; line-height: 1.2; }
+  .inputs .lede { color: var(--quiet); margin-top: 6px; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 4px; }
+  .toolbar button, .add { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 7px 12px; cursor: pointer; }
+  .toolbar button:hover, .add:hover { border-color: #9aa0a6; }
+  .toolbar .primary { background: var(--ink); color: #fff; border-color: var(--ink); }
+  fieldset { border: 1px solid var(--line); background: var(--surface); border-radius: 12px; padding: 14px 16px 16px; margin: 16px 0 0; min-width: 0; }
+  legend { font-weight: 600; padding: 0 6px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 12px; }
+  .grid .wide { grid-column: 1 / -1; }
+  label { display: block; font-size: 13px; color: var(--quiet); }
+  label span.name { display: block; color: var(--ink); font-weight: 500; margin-bottom: 3px; }
+  label small { display: block; margin-top: 3px; font-size: 12px; line-height: 1.3; }
+  input[type="text"], input[type="date"], textarea { width: 100%; border: 1px solid #b9bec4; border-radius: 8px; padding: 7px 9px; background: #fff; }
+  textarea { min-height: 58px; resize: vertical; }
+  .month { border-top: 1px solid var(--line); padding-top: 12px; margin-top: 14px; }
+  .month:first-of-type { border-top: 0; padding-top: 0; margin-top: 0; }
+  .month-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; }
+  .month-head b { font-weight: 600; }
+  .month-head button { border: 0; background: none; color: var(--quiet); text-decoration: underline; cursor: pointer; padding: 0; font-size: 13px; }
+  .add { margin-top: 14px; }
+  details { border: 1px solid var(--line); background: var(--surface); border-radius: 12px; padding: 12px 16px; margin-top: 16px; }
+  details summary { font-weight: 600; cursor: pointer; }
+  details .grid { margin-top: 12px; }
+  .check { display: flex; gap: 8px; align-items: flex-start; color: var(--ink); font-size: 14px; }
+  .check input { margin-top: 3px; }
+  .notes { margin-top: 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); padding: 12px 16px; }
+  .notes h2 { font-size: 15px; }
+  .notes ul { margin: 6px 0 0; padding-left: 18px; }
+  .notes li { margin-top: 3px; }
+  .notes p { margin-top: 6px; }
+  .notes .small { color: var(--quiet); font-size: 13px; }
+
+  /* ---- the one-page check ---- */
+  .sheet { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; box-shadow: 0 1px 3px rgba(0,0,0,.08); max-width: 8.5in; padding: 0.55in 0.6in; font-size: 14px; line-height: 1.42; }
+  @media (max-width: 640px) { .sheet { padding: 20px 16px; } }
+  .sheet header { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; border-bottom: 2px solid var(--ink); padding-bottom: 8px; }
+  .sheet header h2 { font-size: 22px; line-height: 1.2; }
+  .sheet header .who { font-size: 16px; font-weight: 600; }
+  .sheet .based { color: var(--quiet); margin-top: 8px; }
+  .figures { display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 20px; margin-top: 18px; align-items: end; }
+  @media (max-width: 640px) { .figures { grid-template-columns: 1fr; gap: 12px; } }
+  .figure .value { font-weight: 600; line-height: 1.05; }
+  .figure .label { color: var(--quiet); margin-top: 4px; }
+  .figure.hero .value { font-size: 52px; letter-spacing: -0.01em; }
+  .figure.tile .value { font-size: 28px; }
+  .sheet h3 { font-size: 14px; font-weight: 600; margin-top: 20px; margin-bottom: 6px; }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+  th, td { text-align: right; padding: 4px 0 4px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; padding-left: 0; }
+  thead th { font-weight: 500; color: var(--quiet); font-size: 12.5px; border-bottom-color: #9aa0a6; }
+  tr.total td { font-weight: 600; border-bottom-color: #9aa0a6; }
+  tr.year td { color: var(--quiet); border-bottom: 0; }
+  sup { font-size: 0.75em; line-height: 0; }
+  .split-bar { display: flex; gap: 2px; height: 8px; margin: 8px 0 8px; }
+  .split-bar span { display: block; height: 8px; min-width: 2px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .split-bar span:first-child { background: var(--part-1); border-radius: 4px 0 0 4px; }
+  .split-bar span:last-child { background: var(--part-2); border-radius: 0 4px 4px 0; }
+  .split-bar span:only-child { border-radius: 4px; }
+  .split-list { list-style: none; margin: 0; padding: 0; }
+  .split-list li { display: grid; grid-template-columns: 14px minmax(0, 1fr) auto auto; gap: 8px; align-items: baseline; padding: 2px 0; }
+  .split-list i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .split-list li:nth-child(1) i { background: var(--part-1); }
+  .split-list li:nth-child(2) i { background: var(--part-2); }
+  .split-list .amount, .split-list .share { font-variant-numeric: tabular-nums; text-align: right; }
+  .split-list .share { color: var(--quiet); min-width: 13ch; }
+  dl.contract { display: grid; grid-template-columns: max-content 1fr; gap: 3px 16px; margin: 0; }
+  dl.contract dt { color: var(--quiet); }
+  dl.contract dd { margin: 0; }
+  @media screen and (max-width: 640px) {
+    dl.contract { grid-template-columns: 1fr; gap: 0; }
+    dl.contract dd { margin-bottom: 6px; }
+    .split-list li { grid-template-columns: 14px minmax(0, 1fr) auto; }
+    .split-list li > span:nth-child(2) { grid-column: 2 / -1; }
+    .split-list .amount { grid-column: 2; text-align: left; }
+    .split-list .share { grid-column: 3; min-width: 0; }
+  }
+  .compare td.gain, .compare th.gain { font-weight: 600; }
+  .verdict { margin-top: 8px; font-size: 15px; }
+  .verdict b { font-weight: 600; }
+  .fine { color: var(--quiet); font-size: 12px; line-height: 1.4; margin-top: 6px; }
+  .sheet footer { margin-top: 18px; border-top: 1px solid var(--line); padding-top: 8px; }
+  .empty { color: var(--quiet); padding: 40px 0; text-align: center; }
+
+  /* Print: tighter type and spacing, so six statements, the contract and the comparison fit on one Letter page. */
+  @page { size: Letter; margin: 0.5in 0.6in; }
+  @media print {
+    body { background: #fff; }
+    .no-print { display: none !important; }
+    .layout { display: block; padding: 0; max-width: none; }
+    .sheet { border: 0; box-shadow: none; padding: 0; max-width: none; font-size: 9.5pt; line-height: 1.34; }
+    .sheet header { padding-bottom: 5px; }
+    .sheet header h2 { font-size: 16pt; }
+    .sheet header .who { font-size: 11.5pt; }
+    .sheet .based { margin-top: 6px; }
+    .figures { margin-top: 10px; gap: 16px; }
+    .figure.hero .value { font-size: 38px; }
+    .figure.tile .value { font-size: 22px; }
+    .figure .label { margin-top: 2px; }
+    .sheet h3 { font-size: 9.5pt; margin-top: 12px; margin-bottom: 3px; }
+    th, td { padding: 2.5px 0 2.5px 10px; }
+    thead th { font-size: 8.5pt; }
+    .split-bar { margin: 5px 0 5px; }
+    .split-list li { padding: 1px 0; }
+    dl.contract { gap: 1px 16px; }
+    .verdict { font-size: 10.5pt; margin-top: 6px; }
+    .fine { font-size: 8pt; margin-top: 4px; }
+    .sheet footer { margin-top: 10px; padding-top: 6px; }
+    .scroll { overflow: visible; }
+    .sheet h3, .figures, table, .split-list, dl.contract { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<main class="layout">
+  <section class="inputs no-print" aria-label="Numbers from the statements">
+    <h1>Card statement check</h1>
+    <p class="lede">Copy a few numbers from each monthly statement. Nothing you type leaves this device.</p>
+    <div class="toolbar">
+      <button type="button" class="primary" id="print">Print the one-page check</button>
+      <button type="button" id="save">Save to a file</button>
+      <button type="button" id="open">Open a file</button>
+      <button type="button" id="example">Show an example</button>
+      <button type="button" id="clear">Clear</button>
+      <input type="file" id="file" accept="application/json,.json" hidden>
+    </div>
+    <div id="form"></div>
+    <div class="notes" id="warnings" hidden></div>
+    <div class="notes" id="internal" hidden></div>
+  </section>
+  <section class="preview" aria-label="The one-page check">
+    <article class="sheet" id="report"></article>
+  </section>
+</main>
+
+<script src="calc.js"></script>
+<script>
+(function () {
+  'use strict';
+  var SC = window.StatementCheck;
+  var DRAFT = 'statement-check-draft';
+
+  var MONTH_FIELDS = [
+    ['label', 'Month', 'Oct 2026', '', 'text'],
+    ['cardSales', 'Card sales', '', 'Total charged to cards, with tax and tips', 'decimal'],
+    ['payments', 'Card payments', '', 'How many card payments were taken', 'numeric'],
+    ['processingFees', 'Processing fees', '', 'Every fee charged for taking cards', 'decimal'],
+    ['softwareFees', 'Software fees', '', 'The monthly plan and add-ons', 'decimal'],
+    ['otherFees', 'Other fees', '', 'Hardware rental and anything else', 'decimal'],
+    ['wholesaleFees', 'Bank and network fees', '', 'Optional. Only if the statement lists interchange and assessments', 'decimal']
+  ];
+  var CONTRACT_FIELDS = [
+    ['ends', 'Contract ends', 'No fixed term, or a date'],
+    ['notice', 'Notice needed to leave', '30 days in writing'],
+    ['exitCost', 'Cost of leaving early', '$0, or the fee'],
+    ['hardware', 'Who owns the hardware', 'The restaurant, or the provider'],
+    ['exclusive', 'Must every card sale go through them?', 'Yes or no']
+  ];
+  var OFFER_FIELDS = [
+    ['softwareMonthly', 'Software, $ a month'],
+    ['otherMonthly', 'Other monthly charges, $'],
+    ['markupPct', 'Markup, % of card sales'],
+    ['markupPerPayment', 'Markup, $ a payment'],
+    ['wholesalePct', 'Bank and network fees, % (estimate)']
+  ];
+
+  function today() {
+    var d = new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+  function blankMonth() { return { label: '', cardSales: '', payments: '', processingFees: '', softwareFees: '', otherFees: '', wholesaleFees: '' }; }
+  function blank() {
+    return {
+      restaurant: '', system: '', preparedBy: '', date: today(),
+      months: [blankMonth(), blankMonth(), blankMonth()], averagePayment: '',
+      contract: { ends: '', notice: '', exitCost: '', hardware: '', exclusive: '', notes: '' },
+      showOffer: true, company: '',
+      offer: { softwareMonthly: '150', otherMonthly: '0', markupPct: '0.30', markupPerPayment: '0.10', wholesalePct: '1.90' }
+    };
+  }
+  function example() {
+    var s = blank();
+    s.restaurant = 'Example Sushi (made-up numbers)';
+    s.system = 'Chowbus';
+    s.preparedBy = '';
+    s.months = [
+      { label: 'Sep 2026', cardSales: '61,400', payments: '1,420', processingFees: '1,838', softwareFees: '199', otherFees: '45', wholesaleFees: '' },
+      { label: 'Oct 2026', cardSales: '66,900', payments: '1,530', processingFees: '2,012', softwareFees: '199', otherFees: '45', wholesaleFees: '' },
+      { label: 'Nov 2026', cardSales: '63,200', payments: '1,465', processingFees: '1,897', softwareFees: '199', otherFees: '45', wholesaleFees: '' }
+    ];
+    s.contract = { ends: 'No fixed term', notice: '30 days in writing', exitCost: 'None stated', hardware: 'The provider', exclusive: 'Yes', notes: '' };
+    return s;
+  }
+  // Fill a loaded file into a fresh blank, so a hand-edited or older file cannot break the page.
+  function adopt(data) {
+    var s = blank();
+    if (!data || typeof data !== 'object') return s;
+    ['restaurant', 'system', 'preparedBy', 'date', 'averagePayment', 'company'].forEach(function (k) { if (data[k] !== undefined && data[k] !== null) s[k] = String(data[k]); });
+    if (typeof data.showOffer === 'boolean') s.showOffer = data.showOffer;
+    ['contract', 'offer'].forEach(function (group) {
+      Object.keys(s[group]).forEach(function (k) { if (data[group] && data[group][k] !== undefined && data[group][k] !== null) s[group][k] = String(data[group][k]); });
+    });
+    if (Array.isArray(data.months) && data.months.length) {
+      s.months = data.months.slice(0, 24).map(function (m) {
+        var row = blankMonth();
+        Object.keys(row).forEach(function (k) { if (m && m[k] !== undefined && m[k] !== null) row[k] = String(m[k]); });
+        return row;
+      });
+    }
+    return s;
+  }
+
+  var state;
+  try { state = adopt(JSON.parse(sessionStorage.getItem(DRAFT))); } catch (e) { state = blank(); }
+
+  function remember() { try { sessionStorage.setItem(DRAFT, JSON.stringify(state)); } catch (e) { /* private browsing: carry on */ } }
+
+  // ---------- small helpers ----------
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function money(n) { return (n < 0 ? '-' : '') + '$' + Math.abs(Math.round(n)).toLocaleString('en-US'); }
+  function count(n) { return Math.round(n).toLocaleString('en-US'); }
+  function pct(fraction) { return (100 * fraction).toFixed(2) + '%'; }
+  function field(name, value, onInput, opts) {
+    opts = opts || {};
+    var label = document.createElement('label');
+    if (opts.wide) label.className = 'wide';
+    var title = document.createElement('span');
+    title.className = 'name';
+    title.textContent = name;
+    var input = document.createElement(opts.area ? 'textarea' : 'input');
+    if (!opts.area) input.type = opts.type || 'text';
+    if (opts.mode) input.inputMode = opts.mode;
+    if (opts.placeholder) input.placeholder = opts.placeholder;
+    input.value = value;
+    input.autocomplete = 'off';
+    input.addEventListener('input', function () { onInput(input.value); remember(); draw(); });
+    label.appendChild(title);
+    label.appendChild(input);
+    if (opts.hint) { var small = document.createElement('small'); small.textContent = opts.hint; label.appendChild(small); }
+    return label;
+  }
+  function box(legend) {
+    var f = document.createElement('fieldset');
+    var l = document.createElement('legend');
+    l.textContent = legend;
+    f.appendChild(l);
+    return f;
+  }
+  function grid() { var g = document.createElement('div'); g.className = 'grid'; return g; }
+
+  // ---------- the form ----------
+  function drawForm() {
+    var form = document.getElementById('form');
+    form.textContent = '';
+
+    var who = box('Restaurant');
+    var g = grid();
+    g.appendChild(field('Restaurant', state.restaurant, function (v) { state.restaurant = v; }, { wide: true }));
+    g.appendChild(field('Current system', state.system, function (v) { state.system = v; }, { placeholder: 'Chowbus' }));
+    g.appendChild(field('Date', state.date, function (v) { state.date = v; }, { type: 'date' }));
+    g.appendChild(field('Prepared by', state.preparedBy, function (v) { state.preparedBy = v; }, { wide: true }));
+    who.appendChild(g);
+    form.appendChild(who);
+
+    var months = box('Statements, one per month');
+    state.months.forEach(function (m, i) {
+      var wrap = document.createElement('div');
+      wrap.className = 'month';
+      var head = document.createElement('div');
+      head.className = 'month-head';
+      var b = document.createElement('b');
+      b.textContent = 'Statement ' + (i + 1);
+      head.appendChild(b);
+      if (state.months.length > 1) {
+        var rm = document.createElement('button');
+        rm.type = 'button';
+        rm.textContent = 'Remove';
+        rm.setAttribute('aria-label', 'Remove statement ' + (i + 1));
+        rm.addEventListener('click', function () { state.months.splice(i, 1); remember(); drawForm(); draw(); });
+        head.appendChild(rm);
+      }
+      wrap.appendChild(head);
+      var mg = grid();
+      MONTH_FIELDS.forEach(function (f) {
+        mg.appendChild(field(f[1], m[f[0]], function (v) { m[f[0]] = v; }, { placeholder: f[2], hint: f[3], mode: f[4], wide: f[0] === 'wholesaleFees' }));
+      });
+      wrap.appendChild(mg);
+      months.appendChild(wrap);
+    });
+    var add = document.createElement('button');
+    add.type = 'button';
+    add.className = 'add';
+    add.textContent = 'Add a statement';
+    add.addEventListener('click', function () { state.months.push(blankMonth()); remember(); drawForm(); draw(); });
+    months.appendChild(add);
+    var fg = grid();
+    fg.style.marginTop = '14px';
+    fg.appendChild(field('Average card payment, $', state.averagePayment, function (v) { state.averagePayment = v; }, { wide: true, mode: 'decimal', hint: 'Only used for a statement that does not show how many card payments were taken' }));
+    months.appendChild(fg);
+    form.appendChild(months);
+
+    var contract = box('Contract');
+    var cg = grid();
+    CONTRACT_FIELDS.forEach(function (f) { cg.appendChild(field(f[1], state.contract[f[0]], function (v) { state.contract[f[0]] = v; }, { placeholder: f[2], wide: f[0] === 'exclusive' })); });
+    cg.appendChild(field('Notes', state.contract.notes, function (v) { state.contract.notes = v; }, { wide: true, area: true }));
+    contract.appendChild(cg);
+    form.appendChild(contract);
+
+    var offer = document.createElement('details');
+    var summary = document.createElement('summary');
+    summary.textContent = 'Our price and assumptions';
+    offer.appendChild(summary);
+    var og = grid();
+    var show = document.createElement('label');
+    show.className = 'check wide';
+    var tick = document.createElement('input');
+    tick.type = 'checkbox';
+    tick.checked = state.showOffer;
+    tick.addEventListener('change', function () { state.showOffer = tick.checked; remember(); draw(); });
+    show.appendChild(tick);
+    show.appendChild(document.createTextNode('Show the comparison with our price on the printed page. Leave it off when the visit is only a check.'));
+    og.appendChild(show);
+    og.appendChild(field('Our company name', state.company, function (v) { state.company = v; }, { wide: true, hint: 'Shown above the comparison. Leave blank until the company has a name.' }));
+    OFFER_FIELDS.forEach(function (f) { og.appendChild(field(f[1], state.offer[f[0]], function (v) { state.offer[f[0]] = v; }, { mode: 'decimal', wide: f[0] === 'wholesalePct' })); });
+    offer.appendChild(og);
+    form.appendChild(offer);
+  }
+
+  // ---------- the one-page check ----------
+  function contractRows() {
+    var rows = CONTRACT_FIELDS.map(function (f) { return [f[1], state.contract[f[0]].trim()]; }).filter(function (r) { return r[1]; });
+    if (state.contract.notes.trim()) rows.push(['Notes', state.contract.notes.trim()]);
+    return rows;
+  }
+
+  function draw() {
+    var r = SC.check(state);
+    var report = document.getElementById('report');
+    var warn = document.getElementById('warnings');
+    var internal = document.getElementById('internal');
+
+    if (r.warnings.length) {
+      warn.hidden = false;
+      warn.innerHTML = '<h2>Check before you print</h2><ul>' + r.warnings.map(function (w) { return '<li>' + esc(w) + '</li>'; }).join('') + '</ul>';
+    } else { warn.hidden = true; warn.textContent = ''; }
+
+    if (!r.ok) {
+      internal.hidden = true;
+      report.innerHTML = '<header><h2>Card statement check</h2></header><p class="empty">Enter card sales, card payments and processing fees for at least one statement.</p>';
+      return;
+    }
+
+    var p = r.period, y = r.year, w = r.wholesale, o = r.ours;
+    var provider = state.system.trim() || 'your provider';
+    var labels = r.rows.map(function (row) { return row.label; }).join(', ');
+    var estimatedMark = r.rows.some(function (row) { return row.paymentsEstimated; });
+    var h = '';
+
+    h += '<header><h2>Card statement check</h2>' + (state.restaurant.trim() ? '<span class="who">' + esc(state.restaurant.trim()) + '</span>' : '') + '</header>';
+    h += '<p class="based">Based on ' + p.months + (p.months === 1 ? ' statement' : ' statements') + ': ' + esc(labels) + '.'
+      + (state.date ? ' Prepared ' + esc(niceDate(state.date)) : '') + (state.preparedBy.trim() ? (state.date ? ' by ' : ' Prepared by ') + esc(state.preparedBy.trim()) : '') + (state.date || state.preparedBy.trim() ? '.' : '') + '</p>';
+
+    h += '<div class="figures">'
+      + '<div class="figure hero"><div class="value">' + pct(p.rate) + '</div><div class="label">Card processing, as a share of card sales</div></div>'
+      + '<div class="figure tile"><div class="value">' + pct(p.allInRate) + '</div><div class="label">With software and other monthly fees</div></div>'
+      + '<div class="figure tile"><div class="value">' + money(y.allIn) + '</div><div class="label">A year, if other months look like these</div></div>'
+      + '</div>';
+
+    h += '<h3>What the statements show</h3><div class="scroll"><table><thead><tr><th>Month</th><th>Card sales</th><th>Payments</th><th>Processing fees</th><th>Rate</th><th>Software</th><th>Other</th><th>Total</th></tr></thead><tbody>';
+    r.rows.forEach(function (row) {
+      h += '<tr><td>' + esc(row.label) + '</td><td>' + money(row.cardSales) + '</td><td>' + count(row.payments) + (row.paymentsEstimated ? '<sup>*</sup>' : '') + '</td><td>' + money(row.processingFees) + '</td><td>' + pct(row.rate) + '</td><td>' + money(row.softwareFees) + '</td><td>' + money(row.otherFees) + '</td><td>' + money(row.allIn) + '</td></tr>';
+    });
+    if (r.rows.length > 1) {
+      h += '<tr class="total"><td>Total</td><td>' + money(p.cardSales) + '</td><td>' + count(p.payments) + '</td><td>' + money(p.processingFees) + '</td><td>' + pct(p.rate) + '</td><td>' + money(p.softwareFees) + '</td><td>' + money(p.otherFees) + '</td><td>' + money(p.allIn) + '</td></tr>';
+    }
+    h += '<tr class="year"><td>A year at this pace</td><td>' + money(y.cardSales) + '</td><td>' + count(y.payments) + '</td><td>' + money(y.processingFees) + '</td><td>' + pct(p.rate) + '</td><td>' + money(y.softwareFees) + '</td><td>' + money(y.otherFees) + '</td><td>' + money(y.allIn) + '</td></tr>';
+    h += '</tbody></table></div>';
+    h += '<p class="fine">The average card payment is $' + p.averagePayment.toFixed(2) + '.' + (estimatedMark ? ' * Estimated from the average card payment.' : '') + '</p>';
+
+    // Where the processing fees go: a two-part split, read beside its figures.
+    var keeps = Math.max(0, w.providerKeepsYear);
+    var whole = w.costYear + keeps;
+    var a = whole > 0 ? 100 * w.costYear / whole : 100;
+    var partA = 'Banks and card networks: ' + money(w.costYear) + ' a year, ' + w.pct.toFixed(2) + '% of card sales';
+    var partB = 'Kept by ' + provider + ': ' + money(w.providerKeepsYear) + ' a year, ' + w.providerKeepsPct.toFixed(2) + '% of card sales';
+    h += '<h3>Where the processing fees go</h3>';
+    if (w.providerKeepsYear >= 0) {
+      h += '<div class="split-bar" role="img" aria-label="' + esc(partA + '. ' + partB + '.') + '"><span style="flex:' + a.toFixed(2) + '" title="' + esc(partA) + '"></span>' + (keeps > 0 ? '<span style="flex:' + (100 - a).toFixed(2) + '" title="' + esc(partB) + '"></span>' : '') + '</div>';
+    }
+    h += '<ul class="split-list">'
+      + '<li><i></i><span>Banks and card networks' + (w.fromStatement ? '' : ' (estimate)') + '</span><span class="amount">' + money(w.costYear) + ' a year</span><span class="share">' + w.pct.toFixed(2) + '% of sales</span></li>'
+      + '<li><i></i><span>Kept by ' + esc(provider) + (w.fromStatement ? '' : ' (estimate)') + '</span><span class="amount">' + money(w.providerKeepsYear) + ' a year</span><span class="share">' + w.providerKeepsPct.toFixed(2) + '% of sales</span></li>'
+      + '</ul>';
+    h += '<p class="fine">Banks and card networks charge every restaurant about the same. The second line is the part a provider sets.</p>';
+
+    var rows = contractRows();
+    h += '<h3>Contract</h3>';
+    if (rows.length) {
+      h += '<dl class="contract">' + rows.map(function (row) { return '<dt>' + esc(row[0]) + '</dt><dd>' + esc(row[1]) + '</dd>'; }).join('') + '</dl>';
+    } else {
+      h += '<p class="fine">Not read yet. The contract says when you can leave, what leaving costs and who owns the hardware.</p>';
+    }
+
+    if (state.showOffer) {
+      var name = state.company.trim();
+      h += '<h3>' + (name ? 'At ' + esc(name) + '’s planned price' : 'At our planned price') + '</h3>';
+      h += '<div class="scroll"><table class="compare"><thead><tr><th>A year</th><th>Today</th><th class="gain">Planned price</th></tr></thead><tbody>'
+        + '<tr><td>Card processing</td><td>' + money(y.processingFees) + '</td><td class="gain">' + money(o.processingYear) + '</td></tr>'
+        + '<tr><td>Software</td><td>' + money(y.softwareFees) + '</td><td class="gain">' + money(o.softwareYear) + '</td></tr>'
+        + '<tr><td>Other monthly fees</td><td>' + money(y.otherFees) + '</td><td class="gain">' + money(o.otherYear) + '</td></tr>'
+        + '<tr class="total"><td>Total</td><td>' + money(y.allIn) + '</td><td class="gain">' + money(o.allInYear) + '</td></tr>'
+        + '<tr class="year"><td>As a share of card sales</td><td>' + pct(p.allInRate) + '</td><td>' + pct(o.allInRate) + '</td></tr>'
+        + '</tbody></table></div>';
+      h += '<p class="verdict">' + (o.savingYear >= 0
+        ? 'That is <b>' + money(o.savingYear) + ' less a year</b>, or ' + Math.abs(o.savingPct).toFixed(0) + '% of what you pay today.'
+        : 'That is <b>' + money(-o.savingYear) + ' more a year</b> than you pay today.') + '</p>';
+      h += '<p class="fine">Planned price: bank and network fees at cost, plus ' + r.offer.markupPct.toFixed(2) + '% and ' + Math.round(100 * r.offer.markupPerPayment) + '¢ a payment, and $' + count(r.offer.softwareMonthly) + ' a month for software'
+        + (r.offer.otherMonthly ? ', and $' + count(r.offer.otherMonthly) + ' a month of other charges' : '') + '. Hardware is sold at cost and is not in this comparison. A plan, not a quote.</p>';
+    }
+
+    h += '<footer><p class="fine">How this was worked out. The card rate is processing fees divided by card sales. Yearly figures scale ' + p.months + (p.months === 1 ? ' month' : ' months') + ' to twelve, so a busy or slow season shifts them. Bank and network fees are '
+      + (w.fromStatement ? 'taken from the statements' : 'an estimate of ' + w.pct.toFixed(2) + '% of card sales for a full-service restaurant') + '. This page is an estimate from the statements listed above.</p></footer>';
+
+    report.innerHTML = h;
+
+    internal.hidden = false;
+    internal.innerHTML = '<h2>For us only (not printed)</h2>'
+      + '<p>' + (o.saves ? 'At our price this owner saves ' + money(o.savingYear) + ' a year. That counts toward Gate 1.' : 'At our price this owner pays ' + money(-o.savingYear) + ' more a year. That does not count toward Gate 1.') + '</p>'
+      + '<p>The restaurant would bring in about ' + money(r.income.totalYear) + ' a year: ' + money(r.income.markupYear) + ' from the card markup (' + r.income.markupPct.toFixed(2) + '% of card sales) and ' + money(r.income.softwareYear) + ' from software.</p>'
+      + '<p class="small">That is before the payment partner takes its share. Step 7 works out what is left.</p>';
+  }
+
+  function niceDate(iso) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso);
+    if (!m) return iso;
+    var names = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+    return names[parseInt(m[2], 10) - 1] + ' ' + parseInt(m[3], 10) + ', ' + m[1];
+  }
+
+  // ---------- buttons ----------
+  document.getElementById('print').addEventListener('click', function () { window.print(); });
+  document.getElementById('example').addEventListener('click', function () { state = example(); remember(); drawForm(); draw(); });
+  document.getElementById('clear').addEventListener('click', function () {
+    if (!window.confirm('Clear every number on this page?')) return;
+    state = blank(); remember(); drawForm(); draw();
+  });
+  document.getElementById('save').addEventListener('click', function () {
+    var slug = (state.restaurant.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')) || 'restaurant';
+    var blob = new Blob([JSON.stringify(state, null, 2) + '\n'], { type: 'application/json' });
+    var link = document.createElement('a');
+    link.href = URL.createObjectURL(blob);
+    link.download = 'statement-check-' + slug + '.json';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(function () { URL.revokeObjectURL(link.href); }, 1000);
+  });
+  document.getElementById('open').addEventListener('click', function () { document.getElementById('file').click(); });
+  document.getElementById('file').addEventListener('change', function (event) {
+    var file = event.target.files[0];
+    if (!file) return;
+    var reader = new FileReader();
+    reader.onload = function () {
+      try { state = adopt(JSON.parse(reader.result)); remember(); drawForm(); draw(); }
+      catch (e) { window.alert('That file could not be read. Choose a file saved from this page.'); }
+    };
+    reader.readAsText(file);
+    event.target.value = '';
+  });
+
+  drawForm();
+  draw();
+})();
+</script>
+</body>
+</html>

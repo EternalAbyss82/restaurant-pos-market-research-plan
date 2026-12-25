@@ -1,0 +1,92 @@
+{
+  "title": "Each phase must pass a gate before the next one starts",
+  "subtitle": "The highlighted phase starts now. Dates assume 20 building hours a week.",
+  "current": 0,
+  "phases": [
+    {
+      "anchor": "phase-prove-demand",
+      "name": "Prove demand",
+      "dates": "Jan–Mar 2027",
+      "lines": [
+        "Statement checks,",
+        "payment quotes,",
+        "two deposits"
+      ],
+      "count": "0 restaurants"
+    },
+    {
+      "anchor": "phase-pilot",
+      "name": "Pilot at home",
+      "dates": "Apr 2027–Dec 2028",
+      "lines": [
+        "Takeout first, then",
+        "the dining room,",
+        "then all of it"
+      ],
+      "count": "1 restaurant"
+    },
+    {
+      "anchor": "phase-two-owners",
+      "name": "The two owners",
+      "dates": "Jan 2029–Sep 2030",
+      "lines": [
+        "Installable, with",
+        "all-you-can-eat,",
+        "then switch both"
+      ],
+      "count": "3 restaurants"
+    },
+    {
+      "anchor": "phase-up-to-eight",
+      "name": "Up to eight",
+      "dates": "Oct 2030–Sep 2031",
+      "lines": [
+        "Referrals among",
+        "sushi owners,",
+        "still part-time"
+      ],
+      "count": "8 restaurants"
+    },
+    {
+      "anchor": "phase-full-time",
+      "name": "Go full-time",
+      "dates": "From Oct 2031",
+      "lines": [
+        "One founder goes",
+        "full-time, then a",
+        "support hire"
+      ],
+      "count": "25, then 50"
+    }
+  ],
+  "gates": [
+    {
+      "name": "Gate 1 · Mar 2027",
+      "lines": [
+        "2 owners signed",
+        "0.3% margin quoted"
+      ]
+    },
+    {
+      "name": "Gate 2 · Dec 2028",
+      "lines": [
+        "30 days with no lost",
+        "order or payment"
+      ]
+    },
+    {
+      "name": "Gate 3 · Sep 2030",
+      "lines": [
+        "3 restaurants live",
+        "90 clean days each"
+      ]
+    },
+    {
+      "name": "Gate 4 · Sep 2031",
+      "lines": [
+        "8 paying, 10 signed",
+        "light support load"
+      ]
+    }
+  ]
+}
