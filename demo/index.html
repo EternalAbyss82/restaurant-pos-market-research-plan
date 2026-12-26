@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sushi POS concept demo</title>
+<meta name="claude:search" content="A clickable concept demo of a point-of-sale system for a sushi restaurant. Open a table, add dishes, send them to the sushi bar and the hot kitchen, read the kitchen tickets in English with Japanese or Chinese, run an all-you-can-eat table and take a pretend card payment. A dark top bar, table tiles, a menu grid and paper-style tickets, for tablets and phones. Also called a restaurant register mock-up, a POS prototype or an ordering screen demo.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bar">
+  <div class="brand">
+    <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+      <rect x="4" y="17" width="24" height="9" rx="4.5" fill="#F1F4F9"/>
+      <path d="M3 16c2-7 7-10 13-10s11 3 13 10c-4 2-8 3-13 3S7 18 3 16z" fill="#F0895F"/>
+      <path d="M10 9.5l3 8M16 8.5l1.5 9.5M21.5 9.5l-.5 8.5" fill="none" stroke="#F8C4AE" stroke-width="1.6" stroke-linecap="round"/>
+    </svg>
+    <span class="brand-name" id="brand-name">Demo Sushi House</span>
+    <span class="tag">Concept demo</span>
+  </div>
+  <nav class="tabs" aria-label="Screens">
+    <a href="#tables" id="tab-tables" data-act="go" data-value="tables">Tables</a>
+    <a href="#tickets" id="tab-tickets" data-act="go" data-value="tickets">Tickets <span class="badge" id="ticket-count" hidden>0</span></a>
+    <a href="#today" id="tab-today" data-act="go" data-value="today">Today</a>
+  </nav>
+  <div class="bar-end">
+    <span class="net" id="net">Online</span>
+    <span class="clock" id="clock" aria-label="Demo clock">6:42 PM</span>
+  </div>
+</header>
+
+<div id="notice"></div>
+
+<main id="main" tabindex="-1">
+  <noscript><p>This demo needs JavaScript. Turn it on, or open the page in another browser.</p></noscript>
+</main>
+
+<footer class="strip">
+  <p><strong>Concept demo.</strong> The menu and prices are made up. Nothing is saved, printed or charged.</p>
+  <div class="strip-controls" role="group" aria-label="Demo controls">
+    <button class="btn" type="button" id="demo-net" data-act="net">Turn the internet off</button>
+    <button class="btn" type="button" id="demo-jump" data-act="jump">Jump ahead 10 minutes</button>
+    <button class="btn" type="button" id="demo-reset" data-act="reset">Start over</button>
+  </div>
+</footer>
+
+<dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="data.js"></script>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -15,6 +15,7 @@ Market research and a long-term plan for building and selling a point-of-sale (P
 | [`phase-0/`](phase-0/) | The nine first steps, January to March 2027: a file for each, and the Gate 1 scorecard. [Start at its README](phase-0/README.md). |
 | [`phase-0/01-statement-check/`](phase-0/01-statement-check/) | A browser tool that turns a restaurant's card statements into a one-page check |
 | [`phase-0/09-prototype/`](phase-0/09-prototype/) | A starter for the weekend prototype: print a kitchen ticket, take a test payment |
+| [`demo/`](demo/) | A clickable concept demo of the register's screens, on a made-up menu. It is a mock-up to look at and to show, not the product. [Its README](demo/README.md) says how to open it. |
 | [`phase-0/07-payment-quotes.csv`](phase-0/07-payment-quotes.csv) | Payment partners' prices, one row per quote |
 | [`scripts/payment_margin.py`](scripts/payment_margin.py) | Works out what each payment quote would leave you |
 | [`scripts/owner_tracker.py`](scripts/owner_tracker.py) | Makes a private tracker of owners from the restaurant list |
@@ -79,6 +80,7 @@ Check the arithmetic after any change:
 python3 -m unittest discover -s scripts -p "test_*.py"
 python3 -m unittest discover -s phase-0/09-prototype -p "test_*.py"
 node --test phase-0/01-statement-check/calc.test.js
+node --test demo/logic.test.js
 ```
 
 ## How this was made

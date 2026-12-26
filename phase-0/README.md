@@ -70,6 +70,8 @@ python3 phase-0/09-prototype/print_ticket.py --dry-run ticket.bin
 
 The statement check is a web page. Open `phase-0/01-statement-check/index.html` in a browser.
 
+There is also a [clickable concept demo](../demo/) of the register's screens, on a made-up menu. It is a mock-up to look at and to show. It is not one of the nine steps, and Gate 1 does not count it.
+
 ## What is done, and what is yours
 
 | Done here | Only you can do |

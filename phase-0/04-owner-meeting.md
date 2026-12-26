@@ -89,6 +89,16 @@ At 20 building hours a week, the plan has the system ready for other owners in 2
 
 What they get for waiting is the locked price, a direct line to you and a say in what gets built.
 
+## If you show the demo
+
+There is a [clickable concept demo](../demo/) of the register's screens. It is optional. If you use it, use it here, after the statement check and the listening, and not before.
+
+- Say first that it is a mock-up, and that nothing behind it is built.
+- Let the owner tap. Write down what they try first, what they ask for and what they shrug at.
+- Then say the timing, as above. A demo that looks finished makes a 2029 date easy to forget.
+
+A kind word about a demo is not evidence. Gate 1 still turns on the statement check, the letter and the deposit.
+
 ## The second sitting: the letter and the deposit
 
 Bring two printed copies of the [letter of intent](letter-of-intent.md), as your lawyer has approved it.
